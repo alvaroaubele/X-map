@@ -14,6 +14,7 @@ const posts = new Map(); const coverage = [];
 const expand = (s, urls) => (urls || []).reduce((a, u) => (u.url && u.expanded_url ? a.split(u.url).join(u.expanded_url) : a), s || '');
 
 for (const run of fs.existsSync(RAW) ? fs.readdirSync(RAW).sort() : []) {
+  if (!fs.existsSync(path.join(RAW, run, 'run.json'))) continue; // still running
   const man = JSON.parse(fs.readFileSync(path.join(RAW, run, 'run.json'), 'utf8'));
   const ids = new Set();
   const walk = (o, top) => {
