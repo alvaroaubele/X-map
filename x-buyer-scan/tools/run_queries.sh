@@ -6,7 +6,7 @@
 set -uo pipefail
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 tsv="${1:?tsv}"; max="${2:-300}"
-SUFFIX='lang:en -filter:retweets min_faves:10 since:2026-01-01'
+SUFFIX="${SUFFIX:-lang:en -filter:retweets min_faves:10 since:2026-01-01}"
 while IFS=$'\t' read -r id q; do
   [ -z "$id" ] && continue
   xvfb-run -a -s "-screen 0 1280x1400x24" node "$here/search.mjs" "$id" "$q $SUFFIX" --max "$max" --max-minutes 15

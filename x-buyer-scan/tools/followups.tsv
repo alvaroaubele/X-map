@@ -1,0 +1,7 @@
+F1	(ADMET OR DMPK) (dataset OR "assay data" OR "experimental data" OR "proprietary data" OR "data quality")
+F2	(OpenADMET OR "ADMET benchmark" OR "ADMET leaderboard" OR "ADMET challenge" OR "Polaris benchmark" OR "polaris hub")
+F3	(TuneLab OR Apheris OR "AISB" OR "AI Structural Biology" OR "ADMET Network" OR "federated ADMET")
+F4	("proprietary data" OR "proprietary dataset" OR "data moat" OR "data generation") ("drug discovery" OR techbio OR "small molecule")
+F5	(hERG OR "microsomal stability" OR "CYP inhibition" OR "metabolic stability" OR "hepatotoxicity" OR "DILI") ("machine learning" OR model OR AI) (data OR dataset)
+F6	("held-out" OR "blind challenge" OR "prospective validation" OR "out-of-distribution" OR "data leakage") (ADMET OR potency OR "binding affinity" OR "drug discovery")
+F7	(hiring OR "we're hiring" OR "join us") ("data partnerships" OR "business development" OR "head of data" OR "data acquisition") (biotech OR techbio OR "drug discovery")
