@@ -39,12 +39,13 @@ test('entities', () => {
 });
 
 // Render a saved page at its x.com URL (so relative links resolve as on X) with every other request aborted.
-async function extractFixture(file) {
+async function extractFixture(file, mutate) {
   const { chromium } = createRequire(import.meta.url)('playwright');
   const browser = await chromium.launch();
   const page = await browser.newPage();
   await page.route('**/*', r => (r.request().url().startsWith('https://x.com/astridwilde') ? r.fulfill({ contentType: 'text/html; charset=utf-8', body: fs.readFileSync(path.join(here, 'fixtures', file), 'utf8') }) : r.abort()));
   await page.goto('https://x.com/astridwilde');
+  if (mutate) await page.evaluate(mutate);
   const snap = await page.evaluate(fs.readFileSync(path.join(here, '../tools/xmap/extract.js'), 'utf8'));
   await browser.close();
   return snap;
@@ -428,4 +429,23 @@ test('triage-sample is reproducible per seed; cited lists each cited post with t
   assert.ok(pinned.lines.length >= 9 && pinned.lines.every(l => l.text.includes('[p:1926763616964899185]')));
   assert.equal(c.find(x => x.id === '111').post, null, 'a citation with no captured post is shown as such');
   assert.deepEqual(cited('astridwilde', 'Themes').map(x => x.id), ['1926763616964899185']);
+});
+
+test('page signals read X chrome only: a post saying "rate limiters" is not a block, X\'s own notice is', async () => {
+  // Seen 2026-11-29: a search result reading "pk/pd/tox aren't really rate limiters" stopped a run as blocked:rate_limited.
+  const inPost = () => {
+    const a = document.querySelector('article [lang]');
+    a.textContent = "with biologics pk/pd/tox aren't really rate limiters. Try again later, you are over the daily limit";
+  };
+  const clean = await extractFixture('profile-signed-in.html', inPost);
+  assert.equal(clean.signals.rate_limited, false);
+  assert.ok(clean.posts.some(p => /rate limiters/.test(p.text)), 'the post itself is still read');
+  const notice = () => {
+    const d = document.createElement('div');
+    d.textContent = 'Something went wrong. Try again later.';
+    document.querySelector('main').appendChild(d);
+  };
+  const blocked = await extractFixture('profile-signed-in.html', notice);
+  assert.equal(blocked.signals.rate_limited, true);
+  assert.equal(blocked.signals.error, true);
 });

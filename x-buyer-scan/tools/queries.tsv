@@ -1,0 +1,7 @@
+Q1	("assay variability" OR "noisy labels" OR "inter-lab variability" OR "data quality") (ADMET OR toxicity OR "drug discovery") -filter:replies
+Q2	("looking for" OR "anyone have" OR "need more") (dataset OR "experimental data" OR "assay data") ("drug discovery" OR ADMET OR "small molecule")
+Q3	("data licensing" OR "data partnership" OR "proprietary data" OR "licenses data") ("drug discovery" OR pharma) filter:links
+Q4	("data partnerships" OR "data acquisition" OR "external data" OR "data strategy") (hiring OR "join us" OR role) (biotech OR "drug discovery" OR pharma)
+Q5	(benchmark OR leaderboard) (leakage OR contaminated OR overfit) (ADMET OR molecular OR "drug discovery")
+Q6	("Genesis Molecular" OR "Chai Discovery" OR Apheris OR Iambic OR Recursion OR Insilico OR OpenADMET OR BEACON) (data OR dataset OR assay)
+Q7	("federated learning" OR "ADMET Network" OR consortium) (pharma OR ADMET)

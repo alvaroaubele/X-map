@@ -162,7 +162,14 @@
     };
   };
 
-  const body = clean(document.body ? document.body.innerText : '').slice(0, 20000);
+  // Page signals read X's own chrome only: the body without its posts. Post text is the account's speech, and a post
+  // that says "rate limiters" or "try again later" is not X refusing the session (seen 2026-11-29 on a search page).
+  // Signals do not change post rows, so EXTRACTOR_VERSION (which drives normalize's re-parse) stays as it is.
+  // Rendered text (innerText: no scripts, no hidden nodes) with each top-level post's own rendered text cut out.
+  const tops = [...document.querySelectorAll('article')].filter(a => !a.parentElement.closest('article'));
+  let rendered = document.body ? document.body.innerText : '';
+  for (const a of tops) { const t = a.innerText; if (t && t.trim()) rendered = rendered.split(t).join('\n'); }
+  const body = clean(rendered).slice(0, 20000);
   const signals = {
     login_flow: /^\/(i\/flow\/login|login|account\/access)/.test(location.pathname),
     challenge: /(unusual activity|verify (you are|you're) human|confirm (it's|it is) you|arkose|captcha)/i.test(body),
@@ -171,7 +178,6 @@
     signin_wall: /(sign in to x|sign up for x|log in to see|see .{1,60}s full profile)/i.test(body),
   };
 
-  const tops = [...document.querySelectorAll('article')].filter(a => !a.parentElement.closest('article'));
   const posts = [];
   for (const a of tops) { const p = parsePost(a); if (p) { p.raw_html = sanitise(a); posts.push(p); } }
   return {
