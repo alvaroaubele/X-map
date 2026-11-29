@@ -13,9 +13,10 @@ const runTime = id => { const m = id.match(/^(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d
 // A run that never wrote run.json (killed mid-capture) still counts: its rows are in articles.jsonl.
 export function readsLast24h(now = Date.now()) {
   const out = []; const accounts = path.join(ROOT, 'accounts');
-  if (!fs.existsSync(accounts)) return out;
-  for (const h of fs.readdirSync(accounts)) {
-    const raw = path.join(accounts, h, 'raw');
+  // Raw roots spent against the same session: every account, plus the x-buyer-scan side project's searches.
+  const roots = (fs.existsSync(accounts) ? fs.readdirSync(accounts).map(h => [h, path.join(accounts, h, 'raw')]) : [])
+    .concat([['x-buyer-scan', path.join(ROOT, 'x-buyer-scan', 'raw', 'search')]]);
+  for (const [h, raw] of roots) {
     if (!fs.existsSync(raw)) continue;
     for (const r of fs.readdirSync(raw)) {
       const t = runTime(r);
