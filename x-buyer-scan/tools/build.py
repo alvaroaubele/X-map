@@ -52,7 +52,7 @@ for r in rows:
     k = r['x_handle'].lower()
     if k not in best or r['score'] > best[k]['score']:
         best[k] = r
-rows = sorted(best.values(), key=lambda r: (-r['score'], r['post_date']), reverse=False)
+rows = sorted(best.values(), key=lambda r: (r['score'], r['post_date']), reverse=True)
 for i, r in enumerate(rows, 1):
     r['rank'] = i
 with open(os.path.join(W, 'leads.csv'), 'w', newline='') as f:
