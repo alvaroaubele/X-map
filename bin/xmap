@@ -4,8 +4,10 @@
 #   bin/xmap normalize <handle>                   raw runs -> posts.jsonl, profile.json
 #   bin/xmap stats     <handle>                   posts.jsonl -> stats.json
 #   bin/xmap triage    <handle> [--review]        posts.jsonl + triage_overrides.jsonl -> triage.jsonl
-#   bin/xmap validate  <handle> [--require-map] [--allow-logged-out]
-#   bin/xmap run       <handle> [capture flags]   capture + normalize + stats + validate
+#   bin/xmap validate  <handle> [--require-map | --data] [--allow-logged-out]
+#   bin/xmap run       <handle> [capture flags]   capture + normalize + stats + validate --data
+#                      (--incremental: read only what the stored runs have not; the daily refresh)
+#   bin/xmap coverage  <handle>                   the stretch the stored runs read, any gap, the next incremental since
 #   bin/xmap start     <handle> [capture flags]   capture, detached from this shell (survives the 2-hour command limit)
 #   bin/xmap status                               is a detached capture running; its last log lines and exit code
 #   bin/xmap budget                               posts read by the session in the last 24 hours vs the daily budget
@@ -50,13 +52,14 @@ case "$cmd" in
   stats)     node "$root/tools/xmap/stats.mjs" "$@" ;;
   triage)    node "$root/tools/xmap/triage.mjs" "$@" ;;
   validate)  node "$root/tools/xmap/validate.mjs" "$@" ;;
+  coverage)  node --input-type=module -e 'const { coverage, incrementalSince } = await import(process.argv[1]); const c = coverage(process.argv[2].replace(/^@/, "")); console.log(JSON.stringify({ ...c, incremental_since: incrementalSince(c) }, null, 2));' "$root/tools/xmap/lib/coverage.mjs" "${1:?usage: bin/xmap coverage <handle>}" ;;
   run)
     handle="${1:?usage: bin/xmap run <handle>}"
     extra=(); for a in "$@"; do [ "$a" = "--allow-logged-out" ] && extra+=("$a"); done
     capture "$@"
     node "$root/tools/xmap/normalize.mjs" "$handle"
     node "$root/tools/xmap/stats.mjs" "$handle"
-    node "$root/tools/xmap/validate.mjs" "$handle" "${extra[@]}"
+    node "$root/tools/xmap/validate.mjs" "$handle" --data "${extra[@]}"
     ;;
-  *) sed -n '2,13p' "$0"; exit 2 ;;
+  *) sed -n '2,15p' "$0"; exit 2 ;;
 esac

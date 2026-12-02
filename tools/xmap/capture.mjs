@@ -2,7 +2,11 @@
 // xmap capture: drive one stock, headed Chromium through one account's profile surfaces at reading pace
 // and append what the page renders to an immutable raw run directory.
 //
-//   node tools/xmap/capture.mjs <handle> [--surfaces posts,replies,reposts,media] [--since YYYY-MM-DD] [--max N] [--max-minutes M] [--allow-logged-out]
+//   node tools/xmap/capture.mjs <handle> [--surfaces posts,replies,reposts,media] [--since YYYY-MM-DD | --incremental] [--max N] [--max-minutes M] [--allow-logged-out]
+//
+// --incremental reads only what the stored runs have not: since = one day before the end of the contiguous stretch
+// they read (lib/coverage.mjs), so the run overlaps the stored posts and stops at reached_since. A stretch left open by
+// an earlier stopped run is read again. It needs a stored signed-in run of the account.
 //
 // Auth: the signed-in session comes from the X_AUTH_TOKEN environment variable (the value of the x.com
 // `auth_token` cookie; X_CT0 optional). It is placed in the browser's cookie jar only: never logged,
@@ -15,9 +19,10 @@ import zlib from 'node:zlib';
 import { createRequire } from 'node:module';
 import { ROOT, TOOL_VERSION, accountDir, readJson, writeJson, snowflakeDate, parseArgs, HANDLE_RE, netOperationKept } from './lib/util.mjs';
 import { budgetState } from './lib/budget.mjs';
+import { coverage, incrementalSince } from './lib/coverage.mjs';
 
 const require = createRequire(import.meta.url);
-const args = parseArgs(process.argv.slice(2), { 'allow-logged-out': 'bool' });
+const args = parseArgs(process.argv.slice(2), { 'allow-logged-out': 'bool', incremental: 'bool' });
 const handle = (args._[0] || '').replace(/^@/, '');
 if (!HANDLE_RE.test(handle)) { console.error('usage: capture.mjs <handle> [--surfaces posts,replies] [--since YYYY-MM-DD] [--max N]'); process.exit(2); }
 
@@ -25,7 +30,15 @@ const dir = accountDir(handle);
 const cfg = readJson(path.join(dir, 'account.json'), {});
 const cap = cfg.capture || {};
 const surfaces = (args.surfaces || (cap.surfaces || ['posts']).join(',')).split(',').filter(Boolean);
-const sinceStr = args.since || cap.since || new Date(Date.now() - (cap.since_days ?? 90) * 864e5).toISOString().slice(0, 10);
+if (args.incremental && args.since) { console.error('--incremental computes --since; pass one or the other'); process.exit(2); }
+let incremental = null;
+if (args.incremental) {
+  const cov = coverage(handle);
+  if (!cov.runs) { console.error(`incremental: accounts/${handle.toLowerCase()} has no stored signed-in run to extend. Run a full capture first (docs/PLAYBOOK.md).`); process.exit(2); }
+  incremental = { since: incrementalSince(cov), stored_through: cov.through, contiguous: cov.contiguous };
+  console.log(`incremental: stored runs read ${cov.window_start}..${cov.through}${cov.contiguous ? '' : ' (then a gap)'}; reading back to ${incremental.since}`);
+}
+const sinceStr = (incremental && incremental.since) || args.since || cap.since || new Date(Date.now() - (cap.since_days ?? 90) * 864e5).toISOString().slice(0, 10);
 const since = new Date(sinceStr + 'T00:00:00Z');
 const maxPosts = Number(args.max || cap.max_posts || 1500);
 const maxMinutes = Number(args['max-minutes'] || cap.max_minutes || 45);
@@ -108,7 +121,7 @@ page.on('response', async r => {
 
 const manifest = {
   run_id: runId, handle, tool_version: TOOL_VERSION, started_at: new Date().toISOString(), ended_at: null,
-  auth: 'none', browser: `chromium ${browser.version()} headed`, since: sinceStr, max_posts: maxPosts,
+  auth: 'none', browser: `chromium ${browser.version()} headed`, since: sinceStr, max_posts: maxPosts, incremental,
   read_budget_left_at_start: Number.isFinite(readsLeft) ? readsLeft : null,
   surfaces: [], posts_captured: 0, profile: null, status: 'running', stop_detail: '',
 };

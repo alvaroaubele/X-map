@@ -14,7 +14,10 @@ bin/xmap stats <handle>       posts.jsonl          -> accounts/<handle>/stats.js
 bin/xmap triage <handle>      posts + overrides    -> accounts/<handle>/triage.jsonl (when account.json sets relevance.rule)
 (account-mapper)              posts + stats        -> accounts/<handle>/map.md
 bin/xmap validate <handle> --require-map           -> one line per check, then pending=<n>
-bin/xmap run <handle>         capture + normalize + stats + validate (data checks)
+bin/xmap validate <handle> --data                  the same, with a map older than the data reported as map.lag
+bin/xmap run <handle>         capture + normalize + stats + validate --data
+bin/xmap run <handle> --incremental   the daily refresh: reads only what the stored runs have not
+bin/xmap coverage <handle>    the stretch the stored runs read without a hole, any gap, the next incremental since
 bin/xmap start <handle>       the same capture, detached; bin/xmap status reports it and its exit code
 bin/xmap budget               posts the session read in the last 24 hours against xmap.json read_budget_per_day
 bin/xmap cited <handle>       every post the map cites, with the post's own date, author, text and quoted post
@@ -37,6 +40,10 @@ npm test                      extractor and pipeline tests against real X markup
   end (`reached_since`, `end_of_timeline`, `surface_cap`), or when a run that stopped early (`blocked:*`,
   `server_error`, `max_posts`, `max_minutes`, `read_budget`) had already been served the account's own posts
   from before the window start.
+- `data.contiguous` checks the runs together: chained newest-first, each run reaching back past the start of
+  the one before, they cover the window start up to the latest run with no hole (`tools/xmap/lib/coverage.mjs`).
+  An incremental run that stops before reaching the stored posts fails it, and the next incremental run starts
+  where the hole starts.
 - `xcheck.*` compares the page reading with the API responses the same pages requested: every own post X
   served inside the window is in `posts.jsonl`, and the page and the API agree on which posts are quotes. A
   failure there is an extractor or capture defect to fix in `tools/xmap/`, never a row to edit by hand.
@@ -81,7 +88,8 @@ The map is the deliverable the operator reads instead of scrolling the account.
 - One capture runs at a time, accounts in sequence, because they share one session and one reading pace.
 - Reads are budgeted. X rate-limits the operator's session by posts served, across all accounts (run 1 was
   blocked after about 6,800 in a day), and every capture reads from the newest post down, so a second run
-  over the same account re-reads all of the first. `capture` stops at the day's remaining budget
+  over the same account re-reads all of the first unless it is `--incremental`, which stops one day into what
+  is stored. `capture` stops at the day's remaining budget
   (`read_budget` stop) and refuses to start when none is left (exit code 5). The first signed-in run of an
   account therefore covers the whole window the operator chose; a wider window later is a full re-read and
   is the operator's decision.
@@ -105,8 +113,17 @@ The map is the deliverable the operator reads instead of scrolling the account.
 Commit each raw run as soon as it finishes, so a lost container costs no capture. Then one commit per
 account: `account.json`, `posts.jsonl`, `profile.json`, `stats.json`, triage files, `map.md`. Push to the
 session's designated branch. Rewriting pushed history needs the operator's go-ahead first.
-Pull requests always target `main` and are merged into `main` once the account's validate and verifier
-checks pass (operator's standing instruction).
+Pull requests always target `main` and are merged into `main` without asking once their checks pass
+(operator's standing instruction). Two kinds keep an account current (operator's choice, 2026-12-02):
+
+- Daily data refresh (`prompts/daily.md`, scheduled 08:00 Europe/Berlin): incremental capture, raw run
+  committed at once, dataset and triage. Merged once `npm test` passes and `validate <handle> --data` prints
+  `pending=0`; the map may lag the data (`map.lag`).
+- Weekly map refresh (`prompts/weekly-map.md`, scheduled Mondays 09:00 Europe/Berlin): `map.md` brought up to
+  the data by the account-mapper, a new map-verifier per round. Merged once `npm test` passes and
+  `validate <handle> --require-map` prints `pending=0` with the verifier's findings resolved.
+
+A first capture or a new map is a full mapping run (`prompts/lead.md`) and merges under `--require-map`.
 
 <operating_doctrine>
 DHT — Do Hard Things. Aim at the center of the problem, not its edge. Identify and fix root causes; a change that suppresses a symptom while the underlying cause survives is a failed outcome — say so rather than shipping it. When investigation reveals the real problem is deeper than the request assumed, surface that finding with evidence and address it (or propose addressing it) instead of quietly patching the surface. Do not manufacture busywork at the periphery of a task to avoid its hard core.
