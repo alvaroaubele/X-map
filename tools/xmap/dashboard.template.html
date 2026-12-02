@@ -75,8 +75,8 @@ main { padding-block: 24px 64px; }
 .who .bio { margin: 6px 0 0; max-width: 70ch; }
 .facts { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--ink-2); font-size: 13px; margin-top: 8px; }
 .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
-.pill { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 2px 10px; font-size: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); }
-.pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--ink-3); }
+.pill { display: inline-block; max-width: 100%; border-radius: 12px; padding: 2px 10px; font-size: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); }
+.pill::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 6px; vertical-align: 1px; border-radius: 50%; background: var(--ink-3); }
 .pill.good::before { background: var(--good); } .pill.warn::before { background: var(--warn); } .pill.bad::before { background: var(--bad); }
 .pill b { color: var(--ink); font-weight: 600; white-space: nowrap; }
 .focus { margin-top: 12px; font-size: 13px; color: var(--ink-2); max-width: 80ch; }
@@ -195,16 +195,16 @@ document.addEventListener('pointermove', e => {
 });
 document.addEventListener('pointerleave', () => { tip.hidden = true; });
 
-function niceMax(v) { if (v <= 0) return 1; const p = 10 ** Math.floor(Math.log10(v)); const m = v / p; return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 5 ? 5 : 10) * p; }
+function niceStep(v) { if (v <= 0) return 1; const p = 10 ** Math.floor(Math.log10(v)); return [1, 2, 2.5, 5, 10].map(m => m * p).find(s => s >= v); }
 
 // Posts per month, stacked by kind.
 function activityChart(a) {
   const rows = a.monthly, W = 1100, H = 240, L = 38, R = 8, T = 10, B = 26;
   const kinds = ['post', 'quote', 'reply'].filter(k => rows.some(r => r[k]));
-  const max = niceMax(Math.max(...rows.map(r => kinds.reduce((s, k) => s + r[k], 0))));
+  const top = Math.max(1, ...rows.map(r => kinds.reduce((s, k) => s + r[k], 0))), step = niceStep(top / 4), max = step * Math.ceil(top / step);
   const bw = (W - L - R) / rows.length, y = v => T + (H - T - B) * (1 - v / max);
   let g = '<g class="grid">';
-  for (let i = 0; i <= 4; i++) { const v = max * i / 4, yy = y(v); g += `<line x1="${L}" x2="${W - R}" y1="${yy}" y2="${yy}"/><text x="${L - 6}" y="${yy + 3}" text-anchor="end">${v}</text>`; }
+  for (let v = 0; v <= max; v += step) { const yy = y(v); g += `<line x1="${L}" x2="${W - R}" y1="${yy}" y2="${yy}"/><text x="${L - 6}" y="${yy + 3}" text-anchor="end">${v}</text>`; }
   g += '</g>';
   let bars = '';
   rows.forEach((r, i) => {
