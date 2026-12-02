@@ -2101,3 +2101,26 @@
 {"id": "1684935329680343040", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1683939169159245828", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2116690570517283203", "keep": false, "reason": "quoted post unavailable; nothing to endorse"}
+{"id": "2127960545525719195", "keep": true, "reason": "endorses dating position"}
+{"id": "2127954998353088952", "keep": false, "reason": "congratulations"}
+{"id": "2127954218770366662", "keep": true, "reason": "endorses $GTLB position"}
+{"id": "2127934604275573071", "keep": false, "reason": "reaction"}
+{"id": "2127907484983783446", "keep": false, "reason": "reaction to news"}
+{"id": "2127898967811960981", "keep": false, "reason": "reaction"}
+{"id": "2127835563772481608", "keep": true, "reason": "endorses AWS forecast"}
+{"id": "2127823423237939458", "keep": true, "reason": "endorses robotics claim"}
+{"id": "2127809691535442245", "keep": false, "reason": "no own words"}
+{"id": "2127553113796313125", "keep": true, "reason": "view on export controls"}
+{"id": "2127515628726890879", "keep": false, "reason": "reaction"}
+{"id": "2127232796985016600", "keep": false, "reason": "reaction"}
+{"id": "2127153058337755259", "keep": true, "reason": "semis market forecast"}
+{"id": "2126904579912827269", "keep": true, "reason": "endorses directness position"}
+{"id": "2126761399187866110", "keep": false, "reason": "joke"}
+{"id": "2126732281574551990", "keep": false, "reason": "reaction"}
+{"id": "2126554238222467451", "keep": true, "reason": "claim, wealth/health range"}
+{"id": "2126453092506091531", "keep": true, "reason": "own model benchmark"}
+{"id": "2126429695126487065", "keep": true, "reason": "own SOTA result"}
+{"id": "2126425895275729307", "keep": false, "reason": "aside"}
+{"id": "2126402607262626083", "keep": true, "reason": "own model progress"}
+{"id": "2126401402344026167", "keep": true, "reason": "own model progress"}
+{"id": "2126400289582485729", "keep": true, "reason": "own SOTA result"}
