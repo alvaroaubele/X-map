@@ -49,7 +49,7 @@ with `bin/xmap budget`. Runtime is reads / 48 minutes; anything above ~2,900 rea
    start without it. Recommended first answers, from run 1:
    - Window: the final start date now. Widening later re-reads everything.
    - Surfaces: `posts`. Add `replies` or `reposts` only if the amplification answer needs them, and say
-     that their first signed-in use is also an extractor test (section 8).
+     that their first signed-in use is also an extractor test (section 11).
    - Relevance: run 1's rule and endorsement clause (`accounts/astridwilde/account.json`) as the default
      wording: skip posts with no substantive content; keep a short quote that only endorses or rejects a
      quoted post carrying a forecast, claim or position, and attribute the claim to the quoted author.
@@ -114,7 +114,25 @@ passed misread data (A2), so `xcheck.*` now compares the page against the API re
 4. Add what the run taught to LESSONS.md under a new run heading, and update this playbook's steps and
    numbers.
 
-## 9. Optional: derived analyses
+## 9. Keep the account current
+
+Once an account's map is merged, two scheduled jobs keep it current (operator's choice, 2026-12-02; LESSONS I1–I4):
+
+| Job | When | Does | Merges when |
+|---|---|---|---|
+| Daily data refresh, [prompts/daily.md](../prompts/daily.md) | 08:00 Europe/Berlin | `bin/xmap capture <handle> --incremental`, raw run committed at once, normalize, stats, triage of the new posts | `npm test` and `validate <handle> --data` pass |
+| Weekly map refresh, [prompts/weekly-map.md](../prompts/weekly-map.md) | Mondays 09:00 Europe/Berlin | account-mapper folds the week's kept posts into `map.md`, new map-verifier per round | `npm test` and `validate <handle> --require-map` pass, findings resolved |
+
+- `--incremental` reads back to one day before the end of the stretch the stored runs read without a hole
+  (`bin/xmap coverage <handle>`). A day of @astridwilde (about 8 posts a day in late 2026) costs roughly 15–25
+  reads, against 200 for the old fixed probe.
+- If a run stops early (read budget, block), `data.contiguous` fails and the next incremental run re-reads from
+  where the hole starts. A backlog larger than one run's budget never closes this way: after two days of
+  `data.contiguous` failing, the operator decides.
+- Between weekly refreshes the map lags the data; `validate --data` reports it as `map.lag`, and the map's
+  Coverage section states the window it was written against.
+
+## 10. Optional: derived analyses
 
 Run 1 added a trade ledger and an IBKR price backtest after the map (PR #6,
 `accounts/astridwilde/backtest/`). Reuse the pattern for any analysis built on the posts:
@@ -127,12 +145,13 @@ Run 1 added a trade ledger and an IBKR price backtest after the map (PR #6,
 - State how much is modelled: run 1 had no full book before 2024-09-30 and 11–59% of each book undisclosed,
   and 70 of 92 claimed returns were uncheckable (`backtest.json` `claims_check`).
 
-## 10. Untested paths: check these on first use
+## 11. Untested paths: check these on first use
 
 | Path | Status after run 1 | First-use check |
 |---|---|---|
 | `replies` surface signed-in | never run | `xcheck.*` ok and replies present in `posts.jsonl` `kind=reply` with other-account targets |
 | `reposts` surface signed-in | never run; capture opens `x.com/<handle>/reposts` | confirm X serves a reposts timeline at that URL before relying on it [verify]; if not, reposts may only appear on the `with_replies` surface |
 | `DependencyError` recovery (Retry / scroll-back, max 3) | the one run with the code (`20261127T122804Z`) met no such error | look in the `bin/xmap start` log for `timeline error (DependencyError); waiting, then Retry control 1/3` (or `scroll back`), and for a stop reason other than `server_error` |
-| Resume a window without re-reading from the top | not built | none; until it exists, a wider window is a full re-read |
+| Resume a window without re-reading from the top | not built for older history; newer posts are read with `--incremental` | none; a wider window (earlier start) is still a full re-read |
+| `--incremental` live | tested offline only (`coverage` test) | first daily run: `data.contiguous` ok, `run.latest_ok` with `posts:reached_since`, reads ≈ new posts + 1 day |
 | Budget of 6,000 | set from one block at ~6,800 | lower it in `xmap.json` if a run is blocked below it |

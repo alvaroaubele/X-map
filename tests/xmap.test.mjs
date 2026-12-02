@@ -429,3 +429,73 @@ test('triage-sample is reproducible per seed; cited lists each cited post with t
   assert.equal(c.find(x => x.id === '111').post, null, 'a citation with no captured post is shown as such');
   assert.deepEqual(cited('astridwilde', 'Themes').map(x => x.id), ['1926763616964899185']);
 });
+
+test('coverage chains runs newest-first, ignores the pinned post, finds a gap, and sets the incremental since', async () => {
+  const { coverage, incrementalSince } = await import('../tools/xmap/lib/coverage.mjs');
+  const { spawnSync } = await import('node:child_process');
+  const h = 'covtest'; const dir = path.join(tmp, 'accounts', h);
+  const idAt = iso => ((BigInt(Date.parse(iso)) - 1288834974657n) << 22n).toString();
+  const mk = (runId, since, stop, dates, auth = 'session') => {
+    const rd = path.join(dir, 'raw', runId); fs.mkdirSync(rd, { recursive: true });
+    fs.writeFileSync(path.join(rd, 'articles.jsonl.gz'), zlib.gzipSync(dates.map((d, i) => JSON.stringify({ run_id: runId, surface: 'posts', seq: i, id: idAt(d), handle: h })).join('\n')));
+    const started = runId.replace(/^(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z$/, '$1-$2-$3T$4:$5:$6.000Z');
+    fs.writeFileSync(path.join(rd, 'run.json'), JSON.stringify({ run_id: runId, auth, since, started_at: started, surfaces: [{ surface: 'posts', stop_reason: stop }] }));
+  };
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'account.json'), JSON.stringify({ handle: h, gate: { confirmed: '2026-11-27' }, capture: { since: '2026-08-29' } }));
+  const run = args => spawnSync(process.execPath, [path.join(here, '../tools/xmap/capture.mjs'), h, ...args], { env: { ...process.env, XMAP_ROOT: tmp, X_AUTH_TOKEN: 'not-a-real-token' }, encoding: 'utf8' });
+
+  let r = run(['--incremental']);
+  assert.equal(r.status, 2);
+  assert.match(r.stderr, /^incremental: .* no stored signed-in run/);
+  assert.equal(run(['--incremental', '--since', '2026-01-01']).status, 2);
+
+  const pinned = '2025-05-25T10:00:00Z';
+  mk('20261127T100000Z', '2026-08-29', 'reached_since', [pinned, '2026-11-27T08:00:00Z', '2026-09-01T00:00:00Z', '2026-08-28T00:00:00Z']);
+  mk('20261127T090000Z', '2026-08-29', 'signin_wall', [pinned, '2026-11-26T08:00:00Z'], 'none'); // signed-out: not counted
+  let c = coverage(h);
+  assert.equal(c.runs, 1);
+  assert.ok(c.contiguous);
+  assert.equal(incrementalSince(c), '2026-11-26');
+
+  // A daily incremental run that reached its since joins the chain.
+  mk('20261202T080000Z', '2026-11-26', 'reached_since', [pinned, '2026-12-01T20:00:00Z', '2026-11-25T00:00:00Z']);
+  c = coverage(h);
+  assert.ok(c.contiguous);
+  assert.equal(c.through, '2026-12-02T08:00:00.000Z');
+  assert.equal(incrementalSince(c), '2026-12-01');
+
+  // A run stopped by the read budget three days later, before reaching what is stored: the pinned post (served first,
+  // older than the next row) does not count as depth, so the days in between are a gap, and the next incremental
+  // since goes back to the end of the contiguous stretch to read them.
+  mk('20261205T080000Z', '2026-12-01', 'read_budget', [pinned, '2026-12-05T07:00:00Z', '2026-12-04T23:00:00Z', '2026-12-04T22:00:00Z']);
+  c = coverage(h);
+  assert.ok(!c.contiguous);
+  assert.equal(c.gap.next_run, '20261205T080000Z');
+  assert.equal(c.gap.after, '2026-12-02T08:00:00.000Z');
+  assert.equal(incrementalSince(c), '2026-12-01');
+
+  // Once a run reads back past the gap, the chain is whole again.
+  mk('20261206T080000Z', '2026-12-01', 'reached_since', [pinned, '2026-12-06T07:00:00Z', '2026-11-30T23:00:00Z']);
+  c = coverage(h);
+  assert.ok(c.contiguous);
+  assert.equal(c.connected, 4);
+  fs.rmSync(dir, { recursive: true });
+});
+
+test('validate --data reports a map behind the data as map.lag, only for a map of an earlier state of this dataset', async () => {
+  const dir = path.join(tmp, 'accounts', 'astridwilde');
+  const md = fs.readFileSync(path.join(dir, 'map.md'), 'utf8');
+  const s = JSON.parse(fs.readFileSync(path.join(dir, 'stats.json'), 'utf8'));
+  // The map from the pipeline test, stamped one post behind the dataset at a stored run.
+  fs.writeFileSync(path.join(dir, 'map.md'), md.replace(/<!-- xmap:[^>]*-->/, `<!-- xmap: posts=${s.posts_total - 1} run=${s.runs[0].run_id} -->`));
+  const names = res => res.filter(x => !x.ok).map(x => x.name);
+  assert.ok(names(validate('astridwilde', { requireMap: true })).includes('map.dataset_stamp_current'));
+  let res = validate('astridwilde', { data: true });
+  assert.ok(res.find(x => x.name === 'map.lag').ok);
+  assert.ok(!res.some(x => x.name === 'map.dataset_stamp_current'));
+  // A stamp naming a run that is not stored is not an earlier state of this dataset.
+  fs.writeFileSync(path.join(dir, 'map.md'), md.replace(/<!-- xmap:[^>]*-->/, '<!-- xmap: posts=1 run=20990101T000000Z -->'));
+  assert.ok(!validate('astridwilde', { data: true }).find(x => x.name === 'map.lag').ok);
+  fs.writeFileSync(path.join(dir, 'map.md'), md);
+});

@@ -1,12 +1,16 @@
 #!/usr/bin/env node
 // xmap validate: the acceptance gate. Prints one line per check and a final `pending=<n>`; exit 0 only at pending=0.
-//   node tools/xmap/validate.mjs <handle> [--require-map] [--allow-logged-out]
+//   node tools/xmap/validate.mjs <handle> [--require-map | --data] [--allow-logged-out]
+// --data is the gate of a daily data refresh: every data, run, xcheck and triage check, and every map check except
+// that the map was written against the current dataset. A map older than the data is reported as map.lag (weekly map
+// refresh), never as a pass of map.dataset_stamp_current.
 // Data checks prove the dataset is internally consistent; map checks prove every citation and quotation in
 // map.md resolves to a captured post, and that the map was written against the current dataset.
 import fs from 'node:fs';
 import path from 'node:path';
 import { accountDir, readJson, readJsonl, snowflakeDate, cmpIdDesc, parseArgs } from './lib/util.mjs';
 import { timelineOwnIds, loadNet } from './lib/net.mjs';
+import { coverage, runInterval, windowStart } from './lib/coverage.mjs';
 
 export const MAP_SECTIONS = ['Identity', 'Coverage', 'Themes', 'Theses and claims', 'Positions and predictions', 'Network', 'Sources and links', 'Signal posts', 'Open questions'];
 const norm = s => s.normalize('NFKC').replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/\s+/g, ' ').trim().toLowerCase();
@@ -54,18 +58,22 @@ export function validate(handle, opts = {}) {
   check('data.stats_current', stats && stats.posts_total === posts.length, stats ? `stats.posts_total=${stats.posts_total}` : 'stats.json missing: run xmap stats');
   const lastRun = stats && stats.runs[stats.runs.length - 1];
   // The latest run passes when every surface was read to its intended end, or when it stopped early (blocked, error,
-  // max_posts, max_minutes, read_budget, server_error) only after X had already served the account's own timeline
-  // past the configured window start: then nothing inside the window is missing.
-  const cap = acct.capture || {};
-  const sinceStr = cap.since || (lastRun && cap.since_days != null ? new Date(Date.parse(lastRun.run_id.replace(/^(\d{4})(\d\d)(\d\d)T.*/, '$1-$2-$3')) - cap.since_days * 864e5).toISOString().slice(0, 10) : null);
+  // max_posts, max_minutes, read_budget, server_error) only after reading back past the configured window start: then
+  // nothing inside the window is missing. How deep a stopped run read comes from lib/coverage.mjs (pinned post excluded).
+  const sinceStr = windowStart(acct, lastRun && lastRun.run_id);
   const since = sinceStr ? new Date(sinceStr + 'T00:00:00Z') : null;
   const complete = lastRun && lastRun.status === 'ok' && lastRun.stops.length > 0 && lastRun.stops.every(x => COMPLETE_STOPS.has(x.slice(x.indexOf(':') + 1)));
   let covered = '';
   if (lastRun && !complete && since) {
-    const older = timelineOwnIds(path.join(dir, 'raw', lastRun.run_id), handle).map(snowflakeDate).filter(d => d && d < since);
-    if (older.length) covered = ` window_covered: timeline served ${older.length} own posts before since=${sinceStr}`;
+    const iv = runInterval(path.join(dir, 'raw', lastRun.run_id), handle);
+    if (iv && iv.lo < since.getTime()) covered = ` window_covered: read back to ${new Date(iv.lo).toISOString().slice(0, 10)}, before since=${sinceStr}`;
   }
   check('run.latest_ok', lastRun && (complete || covered), lastRun ? `run=${lastRun.run_id} status=${lastRun.status} ${lastRun.stops.join(' ')}${covered}${complete || covered ? '' : ' (window not fully read)'}` : 'no run');
+  // The runs together must read the window without a hole: an incremental run that stopped before reaching what was
+  // already stored leaves posts nobody read, and no single-run check can see that.
+  const cov = coverage(handle);
+  if (cov.runs) check('data.contiguous', cov.contiguous, `window=${cov.window_start}..${cov.through} latest_run_start=${cov.latest_run_start} runs=${cov.connected}/${cov.runs}`
+    + (cov.gap ? ` gap after ${cov.gap.after}: ${cov.gap.next_run} reads back only to ${cov.gap.next_reads_from} (bin/xmap run <handle> --incremental re-reads it)` : ''));
   check('run.signed_in', (lastRun && lastRun.auth === 'session') || opts.allowLoggedOut, lastRun ? `auth=${lastRun.auth}` : '');
   const trunc = posts.filter(p => p.truncated).length;
   check('data.full_text', trunc === 0, `truncated=${trunc}`);
@@ -107,8 +115,14 @@ export function validate(handle, opts = {}) {
     const md = fs.existsSync(mapFile) ? fs.readFileSync(mapFile, 'utf8') : '';
     check('map.present', !!md);
     const stamp = md.match(/<!--\s*xmap:\s*posts=(\d+)\s+run=(\S+)\s*-->/);
-    check('map.dataset_stamp_current', stamp && stats && Number(stamp[1]) === stats.posts_total && stamp[2] === stats.latest_run,
-      stamp ? `map posts=${stamp[1]} run=${stamp[2]}; dataset posts=${stats && stats.posts_total} run=${stats && stats.latest_run}` : 'missing <!-- xmap: posts=N run=RUN_ID -->');
+    const current = stamp && stats && Number(stamp[1]) === stats.posts_total && stamp[2] === stats.latest_run;
+    const stampDetail = stamp ? `map posts=${stamp[1]} run=${stamp[2]}; dataset posts=${stats && stats.posts_total} run=${stats && stats.latest_run}` : 'missing <!-- xmap: posts=N run=RUN_ID -->';
+    if (opts.data && stamp && !current) {
+      // A map behind the data is the expected state between weekly map refreshes. It still has to be a map of an
+      // earlier state of this dataset: its run is stored and it counts no more posts than there are now.
+      const known = stats && stats.runs.some(r => r.run_id === stamp[2]) && Number(stamp[1]) <= stats.posts_total;
+      check('map.lag', known, `${stampDetail}; ${stats ? stats.posts_total - Number(stamp[1]) : '?'} posts newer than the map (weekly map refresh)`);
+    } else check('map.dataset_stamp_current', current, stampDetail);
     const heads = [...md.matchAll(/^## (.+)$/gm)].map(m => m[1].trim());
     const missing = MAP_SECTIONS.filter(s => !heads.includes(s));
     check('map.sections', !missing.length, missing.length ? `missing: ${missing.join('; ')}` : '');
@@ -138,9 +152,9 @@ export function validate(handle, opts = {}) {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const a = parseArgs(process.argv.slice(2), { 'require-map': 'bool', 'allow-logged-out': 'bool' });
-  if (!a._[0]) { console.error('usage: validate.mjs <handle> [--require-map] [--allow-logged-out]'); process.exit(2); }
-  const res = validate(a._[0].replace(/^@/, ''), { requireMap: a['require-map'], allowLoggedOut: a['allow-logged-out'] });
+  const a = parseArgs(process.argv.slice(2), { 'require-map': 'bool', 'allow-logged-out': 'bool', data: 'bool' });
+  if (!a._[0] || (a.data && a['require-map'])) { console.error('usage: validate.mjs <handle> [--require-map | --data] [--allow-logged-out]'); process.exit(2); }
+  const res = validate(a._[0].replace(/^@/, ''), { requireMap: a['require-map'], allowLoggedOut: a['allow-logged-out'], data: a.data });
   for (const r of res) console.log(`${r.ok ? 'ok  ' : 'FAIL'} ${r.name}${r.detail ? '  ' + r.detail : ''}`);
   const pending = res.filter(r => !r.ok).length;
   console.log(`pending=${pending}`);

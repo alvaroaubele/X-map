@@ -3,6 +3,18 @@
 Lessons from real runs, each with the evidence behind it and the prompt or tool change it calls for. Read this
 before changing `prompts/lead.md`, `.claude/agents/*.md` or `tools/xmap/`. Add new runs at the top.
 
+## Daily refresh, 2026-12-02
+
+The scheduled "Daily scraper health check" (08:00 Europe/Berlin since 2026-12-01) ran `bin/xmap run astridwilde
+--max 200` in a fresh cloud container with "Do not commit anything" in its prompt.
+
+| # | Lesson | Evidence | Status |
+|---|---|---|---|
+| I1 | A capture in a throwaway container that is not committed is lost. The check read 41 new posts on 2026-12-02 (dataset 3,224 there vs 3,183 in the repo) and discarded them with the raw run, against "commit each raw run as soon as it finishes". | run of 2026-12-02 08:04 Berlin; `posts.jsonl` still ending 2026-11-27 | Fixed: `prompts/daily.md` commits every raw run, then merges the dataset |
+| I2 | A fixed `--max 200` probe re-reads about 160 stored posts to find about 40 new ones and can never pass `run.latest_ok` (`max_posts`). Failures labelled "expected" hide real ones. | same run; `validate` FAIL `run.latest_ok`, `triage.current`, `map.dataset_stamp_current` | Fixed: `capture --incremental` stops at `reached_since` one day into what is stored |
+| I3 | Single-run checks cannot see a hole between runs. `data.contiguous` chains the runs' intervals (pinned post excluded from depth) from the window start to the latest run. | `tools/xmap/lib/coverage.mjs`, test `coverage chains runs` | Fixed, with a test |
+| I4 | `--require-map` fails whenever the data moves, so data could not merge without a full map pass (250k–700k tokens per mapper round, E2). Data and map now merge on separate gates: `validate --data` daily (map lag reported as `map.lag`), `--require-map` weekly. | `validate.mjs` `map.dataset_stamp_current` | Fixed: CLAUDE.md Git, PLAYBOOK §9 |
+
 ## Run 1 follow-ups: ledger, backtest and playbook, 2026-11-27
 
 [PLAYBOOK.md](PLAYBOOK.md) now turns sections A–G into the ordered procedure for a new account, with run 1's
@@ -14,7 +26,7 @@ planning numbers. Points not recorded above:
 | H2 | The budget counts a run from its start time, so capacity returns run by run, 24 h after each run started, not all at once. | `lib/budget.mjs` `runTime(run_id)` | Note |
 | H3 | Two thirds of posts needed a per-post triage judgment (2,103 overrides for 3,183 posts); the first-pass rules decided the rest. Triage is mapper work to budget for, not a filter that runs by itself. | `triage_overrides.jsonl` | Note |
 | H4 | The signed-in profile header reads wrong from the page (name "…’s posts", bio "Click to Unfollow …"), as stored in `run.json`. `profile.json` is built from the `UserByScreenName` response (`source: api`) and is correct. | `run.json` of `101916Z`..`122804Z` vs `profile.json` | Fixed for `profile.json`; `run.json.profile` still holds the page reading |
-| H5 | Analyses built on the posts (trade ledger, price backtest) live under `accounts/<handle>/<analysis>/` with a deterministic build script, stored external data and their own `verify.py`; `validate` does not cover them. | PR #6, `accounts/astridwilde/backtest/` | Pattern, in PLAYBOOK §9 |
+| H5 | Analyses built on the posts (trade ledger, price backtest) live under `accounts/<handle>/<analysis>/` with a deterministic build script, stored external data and their own `verify.py`; `validate` does not cover them. | PR #6, `accounts/astridwilde/backtest/` | Pattern, in PLAYBOOK §10 |
 | H6 | The `reposts` surface opens `x.com/<handle>/reposts`. Whether X serves a reposts timeline at that URL is unverified; it has never run. | `capture.mjs` `SURFACE_URL` | Open: check on first use |
 
 ## Setup changes after run 1, 2026-11-27
@@ -29,7 +41,7 @@ came out of implementing them:
 | G3 | A cloud session picks up an environment variable when it resumes, not only when it starts: the session that could not see `X_AUTH_TOKEN` at 10:00 had it at 16:00. A logged-out test must unset it. | Note |
 
 Still open: the DependencyError recovery (A5) has not met a live error; `replies` and `reposts` have not run
-signed-in; nothing resumes a window without re-reading it from the top.
+signed-in; nothing resumes a window without re-reading it from the top (newer posts: `--incremental`, I2).
 
 ## Run 1: @astridwilde, 2026-11-27
 
