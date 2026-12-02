@@ -42,7 +42,10 @@ pull request into `main`, merged once `npm test` passes and `bin/xmap validate <
    7. Commit `posts.jsonl`, `profile.json`, `stats.json`, `triage.jsonl`, `triage_overrides.jsonl` as
       `<handle>: daily refresh <run_id> (+<new> posts, <kept> kept)` and push.
 4. `bin/xmap dashboard`, then commit `dashboard/index.html` as `dashboard: daily refresh <YYYY-MM-DD>` and push.
-   It prints `unchanged` when no account's files moved; then there is nothing to commit.
+   It prints `unchanged` when no account's files moved; then there is nothing to commit. After the merge in
+   step 5, if this session has the Artifact tool, refresh the operator's private view: `bin/xmap dashboard
+   --fragment <scratch dir>/xmap-accounts.html`, read https://claude.ai/artifact/X72AKFLM7gwdwQZDBicVbk, then
+   publish that file to that `url`. Without the tool, say in the report that the view was not refreshed.
 5. Open one pull request into `main` for the day's commits, titled `Daily refresh <YYYY-MM-DD>`, and merge it
    (merge commit) when every account's step 6 printed `pending=0` and step 2 passed. If any check failed, leave
    the pull request open and say which check.

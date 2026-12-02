@@ -171,5 +171,21 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   fs.writeFileSync(out, html);
   for (const a of data.accounts) console.log(`account=@${a.handle} posts=${a.totals.posts} kept=${a.totals.kept ?? 'all'} explorer=${a.explorer.length} map=${a.map ? `lag ${a.map.lag}` : 'none'} backtest=${a.book ? a.book.as_of : 'none'}`);
   console.log(`wrote ${path.relative(ROOT, out)} bytes=${Buffer.byteLength(html)} accounts=${data.accounts.length} ${before === html ? 'unchanged' : 'changed'}`);
+  // --fragment <file>: the same page without the document wrapper, for publishing as a claude.ai Artifact (which
+  // supplies its own doctype, head and body). Write it outside the repository; it is not committed.
+  const fi = process.argv.indexOf('--fragment');
+  if (fi > 0 && process.argv[fi + 1]) {
+    const frag = pageFragment(html);
+    fs.writeFileSync(process.argv[fi + 1], frag);
+    console.log(`wrote fragment ${process.argv[fi + 1]} bytes=${Buffer.byteLength(frag)}`);
+  }
+}
+
+export function pageFragment(html) {
+  const start = html.indexOf('<!--page-->');
+  if (start < 0) throw new Error('template lacks <!--page--> marker');
+  return html.slice(start + '<!--page-->\n'.length)
+    .replace('</head>\n<body>\n<!--body-->\n', '')
+    .replace('<!--/body-->\n</body>\n</html>\n', '');
 }
 

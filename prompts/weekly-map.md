@@ -28,7 +28,7 @@ reported as such and left alone.
    three rounds and record a decision for any finding left.
 5. Commit `map.md` (and any `triage_overrides.jsonl` change a finding caused, followed by `bin/xmap triage`) as
    `<handle>: weekly map refresh to <run_id> (+<n> posts)`. Run `bin/xmap dashboard` and commit
-   `dashboard/index.html` with it. Push, open a pull request into `main` titled
+   `dashboard/index.html` with it (after the merge, refresh the private view as in `prompts/daily.md` step 4). Push, open a pull request into `main` titled
    `Weekly map refresh <YYYY-MM-DD>`, and merge it (merge commit) once `npm test` passes and
    `validate --require-map` prints `pending=0`.
 </steps>

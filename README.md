@@ -24,7 +24,7 @@ dashboard/index.html  generated overview of every account (activity, positions, 
 | `bin/xmap validate <handle> --require-map` | acceptance gate; ends with `pending=<n>` (`--data`: map may lag the data) |
 | `bin/xmap run <handle> --incremental` | daily refresh: reads only the posts the stored runs have not |
 | `bin/xmap coverage <handle>` | the stretch the stored runs read, any gap, the next incremental since |
-| `bin/xmap dashboard` | rebuilds `dashboard/index.html`, the visual overview of every account, from the files above |
+| `bin/xmap dashboard` | rebuilds `dashboard/index.html`, the visual overview of every account, from the files above (`--fragment <file>`: the same page for publishing as an Artifact) |
 | `npm test` | extractor and pipeline tests against real X markup |
 
 - Sign-in for cloud sessions: [docs/SETUP.md](docs/SETUP.md).
