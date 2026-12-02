@@ -1,3 +1,44 @@
+{"id":"2127960545525719195","keep":true,"reason":"judged keep: endorses dating position"}
+{"id":"2127954998353088952","keep":false,"reason":"judged skip: congratulations"}
+{"id":"2127954218770366662","keep":true,"reason":"judged keep: endorses $GTLB position"}
+{"id":"2127949405223600334","keep":true,"reason":"auto: substantive length"}
+{"id":"2127934604275573071","keep":false,"reason":"judged skip: reaction"}
+{"id":"2127914502838775925","keep":true,"reason":"auto: substantive length"}
+{"id":"2127913963287642590","keep":true,"reason":"auto: substantive length"}
+{"id":"2127910947167830176","keep":true,"reason":"auto: substantive length"}
+{"id":"2127907484983783446","keep":false,"reason":"judged skip: reaction to news"}
+{"id":"2127898967811960981","keep":false,"reason":"judged skip: reaction"}
+{"id":"2127867694972272948","keep":true,"reason":"auto: substantive length"}
+{"id":"2127857959552315770","keep":true,"reason":"auto: substantive length"}
+{"id":"2127846072584446419","keep":true,"reason":"auto: substantive length"}
+{"id":"2127840797462864179","keep":true,"reason":"auto: substantive length"}
+{"id":"2127835563772481608","keep":true,"reason":"judged keep: endorses AWS forecast"}
+{"id":"2127823423237939458","keep":true,"reason":"judged keep: endorses robotics claim"}
+{"id":"2127809691535442245","keep":false,"reason":"judged skip: no own words"}
+{"id":"2127553113796313125","keep":true,"reason":"judged keep: view on export controls"}
+{"id":"2127551231283626156","keep":true,"reason":"auto: substantive length"}
+{"id":"2127544749402058816","keep":true,"reason":"auto: substantive length"}
+{"id":"2127515628726890879","keep":false,"reason":"judged skip: reaction"}
+{"id":"2127232796985016600","keep":false,"reason":"judged skip: reaction"}
+{"id":"2127198766650507773","keep":false,"reason":"auto: stock filler phrase"}
+{"id":"2127153058337755259","keep":true,"reason":"judged keep: semis market forecast"}
+{"id":"2127088559903691163","keep":true,"reason":"auto: substantive length"}
+{"id":"2126904579912827269","keep":true,"reason":"judged keep: endorses directness position"}
+{"id":"2126774491972096039","keep":true,"reason":"auto: substantive length"}
+{"id":"2126761399187866110","keep":false,"reason":"judged skip: joke"}
+{"id":"2126732281574551990","keep":false,"reason":"judged skip: reaction"}
+{"id":"2126577543793062033","keep":true,"reason":"auto: substantive length"}
+{"id":"2126577541310042428","keep":true,"reason":"auto: substantive length"}
+{"id":"2126554238222467451","keep":true,"reason":"judged keep: claim, wealth/health range"}
+{"id":"2126553690282865118","keep":true,"reason":"auto: substantive length"}
+{"id":"2126457733662810260","keep":false,"reason":"auto: stock filler phrase"}
+{"id":"2126456315186950403","keep":true,"reason":"auto: substantive length"}
+{"id":"2126453092506091531","keep":true,"reason":"judged keep: own model benchmark"}
+{"id":"2126429695126487065","keep":true,"reason":"judged keep: own SOTA result"}
+{"id":"2126425895275729307","keep":false,"reason":"judged skip: aside"}
+{"id":"2126402607262626083","keep":true,"reason":"judged keep: own model progress"}
+{"id":"2126401402344026167","keep":true,"reason":"judged keep: own model progress"}
+{"id":"2126400289582485729","keep":true,"reason":"judged keep: own SOTA result"}
 {"id":"2126204678702792894","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id":"2126069848719650891","keep":true,"reason":"judged keep: endorsement:claim"}
 {"id":"2126037238752706979","keep":true,"reason":"judged keep: self-disclosure"}

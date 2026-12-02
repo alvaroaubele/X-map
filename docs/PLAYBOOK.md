@@ -125,7 +125,8 @@ Once an account's map is merged, two scheduled jobs keep it current (operator's 
 
 - `--incremental` reads back to one day before the end of the stretch the stored runs read without a hole
   (`bin/xmap coverage <handle>`). A day of @astridwilde (about 8 posts a day in late 2026) costs roughly 15–25
-  reads, against 200 for the old fixed probe.
+  reads, against 200 for the old fixed probe. First live run (`20261202T104739Z`, 5.2 days after the last
+  stored run): 52 reads for 41 new posts in 61 s, `posts:reached_since`, `data.contiguous` ok (PR #10).
 - If a run stops early (read budget, block), `data.contiguous` fails and the next incremental run re-reads from
   where the hole starts. A backlog larger than one run's budget never closes this way: after two days of
   `data.contiguous` failing, the operator decides.
@@ -153,5 +154,4 @@ Run 1 added a trade ledger and an IBKR price backtest after the map (PR #6,
 | `reposts` surface signed-in | never run; capture opens `x.com/<handle>/reposts` | confirm X serves a reposts timeline at that URL before relying on it [verify]; if not, reposts may only appear on the `with_replies` surface |
 | `DependencyError` recovery (Retry / scroll-back, max 3) | the one run with the code (`20261127T122804Z`) met no such error | look in the `bin/xmap start` log for `timeline error (DependencyError); waiting, then Retry control 1/3` (or `scroll back`), and for a stop reason other than `server_error` |
 | Resume a window without re-reading from the top | not built for older history; newer posts are read with `--incremental` | none; a wider window (earlier start) is still a full re-read |
-| `--incremental` live | tested offline only (`coverage` test) | first daily run: `data.contiguous` ok, `run.latest_ok` with `posts:reached_since`, reads ≈ new posts + 1 day |
 | Budget of 6,000 | set from one block at ~6,800 | lower it in `xmap.json` if a run is blocked below it |
