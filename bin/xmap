@@ -13,6 +13,7 @@
 #   bin/xmap budget                               posts read by the session in the last 24 hours vs the daily budget
 #   bin/xmap triage-sample <handle> [--n 15] [--seed 1]   reproducible sample of triage decisions to audit
 #   bin/xmap cited     <handle> [--section "<name>"]      every post the map cites, with its own date, author and text
+#   bin/xmap dashboard                            every mapped account -> dashboard/index.html (one self-contained page)
 set -euo pipefail
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cmd="${1:-}"; shift || true
@@ -48,6 +49,7 @@ case "$cmd" in
   budget)    node "$root/tools/xmap/lib/budget.mjs" ;;
   triage-sample) node "$root/tools/xmap/sample.mjs" "$@" ;;
   cited)     node "$root/tools/xmap/cited.mjs" "$@" ;;
+  dashboard) node "$root/tools/xmap/dashboard.mjs" "$@" ;;
   normalize) node "$root/tools/xmap/normalize.mjs" "$@" ;;
   stats)     node "$root/tools/xmap/stats.mjs" "$@" ;;
   triage)    node "$root/tools/xmap/triage.mjs" "$@" ;;
@@ -61,5 +63,5 @@ case "$cmd" in
     node "$root/tools/xmap/stats.mjs" "$handle"
     node "$root/tools/xmap/validate.mjs" "$handle" --data "${extra[@]}"
     ;;
-  *) sed -n '2,15p' "$0"; exit 2 ;;
+  *) sed -n '2,16p' "$0"; exit 2 ;;
 esac

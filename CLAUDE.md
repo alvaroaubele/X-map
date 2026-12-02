@@ -22,6 +22,7 @@ bin/xmap start <handle>       the same capture, detached; bin/xmap status report
 bin/xmap budget               posts the session read in the last 24 hours against xmap.json read_budget_per_day
 bin/xmap cited <handle>       every post the map cites, with the post's own date, author, text and quoted post
 bin/xmap triage-sample <handle> --seed <n>   reproducible sample of triage decisions for audit
+bin/xmap dashboard            every account's files      -> dashboard/index.html (visual overview, generated)
 npm test                      extractor and pipeline tests against real X markup
 ```
 
@@ -52,6 +53,10 @@ npm test                      extractor and pipeline tests against real X markup
 - `posts.jsonl` holds one post per line, newest first, upserted by post id. `created_at` is decoded from the
   post id, so it is exact UTC regardless of the relative dates the page displays. `kind` is `post`, `quote`,
   `reply` or `repost` (a repost row is the other author's post).
+- `dashboard/index.html` is generated, never edited: `bin/xmap dashboard` rebuilds it from `posts.jsonl`,
+  `stats.json`, `profile.json`, `account.json`, `triage.jsonl`, `map.md` and `backtest/` of every account, and the
+  same files give the same bytes. A change to the page goes in `tools/xmap/dashboard.template.html` or
+  `tools/xmap/dashboard.mjs`. Every pull request that changes an account's data or map rebuilds and commits it.
 - The extractor (`tools/xmap/extract.js`) anchors on semantic markup: `article`, status permalinks,
   aria-labels, `lang`/`dir`. X's class names change between deploys; do not select on them. When X changes
   its markup, save the new page as a fixture under `tests/fixtures/`, fix the extractor, and extend the test.

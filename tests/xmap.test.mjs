@@ -499,3 +499,53 @@ test('validate --data reports a map behind the data as map.lag, only for a map o
   assert.ok(!validate('astridwilde', { data: true }).find(x => x.name === 'map.lag').ok);
   fs.writeFileSync(path.join(dir, 'map.md'), md);
 });
+
+test('map markdown renders the map contract: sections, nested lists, quotes, tables, escaped text, linked citations', async () => {
+  const { renderMarkdown, mapSections } = await import('../tools/xmap/lib/markdown.mjs');
+  const cite = id => `<a data-id="${id}">${id}</a>`;
+  const html = renderMarkdown([
+    '1. **Theme one.** Intro [p:111].',
+    '',
+    '   Continuation with `code` and *italic*.',
+    '   - nested "quote" <script>x</script> [p:222]',
+    '',
+    '> "verbatim" [p:333]',
+    '',
+    '| Date | Statement |',
+    '|---|---|',
+    '| 2026-01-01 | says [p:444] |',
+  ].join('\n'), cite).replace(/\n/g, '');
+  assert.match(html, /<ol><li><strong>Theme one\.<\/strong> Intro <a data-id="111">111<\/a>\./);
+  assert.match(html, /<p>Continuation with <code>code<\/code> and <em>italic<\/em>\.<\/p>/);
+  assert.match(html, /<ul><li>nested &quot;quote&quot; &lt;script&gt;x&lt;\/script&gt; <a data-id="222">/);
+  assert.match(html, /<blockquote><p>&quot;verbatim&quot; <a data-id="333">333<\/a><\/p><\/blockquote>/);
+  assert.match(html, /<th>Date<\/th><th>Statement<\/th>.*<td>says <a data-id="444">/s);
+  assert.ok(!html.includes('<script>'));
+  const secs = mapSections('# T\n<!-- xmap: posts=1 run=x -->\n\n## Identity\n\nA [p:1].\n\n## Coverage\n\nB.\n', cite);
+  assert.deepEqual(secs.map(s => s.title), ['Identity', 'Coverage']);
+});
+
+test('dashboard builds from the account files, deterministically, with every map citation linked', async () => {
+  const { buildDashboard } = await import('../tools/xmap/dashboard.mjs');
+  const a1 = buildDashboard(tmp), a2 = buildDashboard(tmp);
+  assert.equal(a1.html, a2.html);
+  const acct = a1.data.accounts.find(a => a.handle === 'astridwilde');
+  assert.ok(acct, 'the pipeline-test account is on the dashboard');
+  const posts = fs.readFileSync(path.join(tmp, 'accounts', 'astridwilde', 'posts.jsonl'), 'utf8').trim().split('\n').map(JSON.parse);
+  assert.equal(acct.totals.posts, posts.length);
+  assert.equal(acct.monthly.reduce((n, m) => n + m.post + m.quote + m.reply + m.repost, 0), posts.length);
+  const md = fs.readFileSync(path.join(tmp, 'accounts', 'astridwilde', 'map.md'), 'utf8');
+  const cited = new Set([...md.matchAll(/\[p:(\d+)\]/g)].map(m => m[1]));
+  const linked = new Set(acct.map.sections.flatMap(s => [...s.html.matchAll(/data-id="(\d+)"/g)].map(m => m[1])));
+  assert.deepEqual([...linked].sort(), [...cited].sort());
+  assert.ok(!a1.html.split('const DATA = ')[1].split('\n')[0].includes('</'), 'embedded data cannot close the script tag');
+});
+
+test('the committed dashboard is current with the committed account files (rebuild: bin/xmap dashboard)', async () => {
+  const { buildDashboard } = await import('../tools/xmap/dashboard.mjs');
+  const repo = path.resolve(here, '..');
+  const committed = path.join(repo, 'dashboard', 'index.html');
+  if (!fs.existsSync(path.join(repo, 'accounts'))) return;
+  assert.ok(fs.existsSync(committed), 'dashboard/index.html is missing: run bin/xmap dashboard');
+  assert.ok(fs.readFileSync(committed, 'utf8') === buildDashboard(repo).html, 'dashboard/index.html is stale: run bin/xmap dashboard and commit it');
+});
