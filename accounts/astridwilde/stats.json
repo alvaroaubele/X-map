@@ -1,10 +1,10 @@
 {
   "handle": "astridwilde",
-  "posts_total": 3224,
-  "own_total": 3224,
+  "posts_total": 3229,
+  "own_total": 3229,
   "window": {
     "oldest": "2023-07-14T02:12:47.101Z",
-    "newest": "2026-12-02T02:58:24.305Z"
+    "newest": "2026-12-03T06:12:48.001Z"
   },
   "runs": [
     {
@@ -76,14 +76,24 @@
       "stops": [
         "posts:reached_since"
       ]
+    },
+    {
+      "run_id": "20261203T070500Z",
+      "status": "ok",
+      "auth": "session",
+      "posts_captured": 28,
+      "since": "2026-12-01",
+      "stops": [
+        "posts:reached_since"
+      ]
     }
   ],
-  "latest_run": "20261202T104739Z",
+  "latest_run": "20261203T070500Z",
   "latest_auth": "session",
   "by_kind": {
-    "post": 825,
-    "quote": 2031,
-    "reply": 368
+    "post": 828,
+    "quote": 2032,
+    "reply": 369
   },
   "by_month": {
     "2023-07": 87,
@@ -124,7 +134,7 @@
     "2026-09": 166,
     "2026-10": 138,
     "2026-11": 213,
-    "2026-12": 17
+    "2026-12": 22
   },
   "by_hour_utc": {
     "10": 24,
@@ -145,9 +155,9 @@
     "01": 150,
     "02": 201,
     "03": 219,
-    "04": 202,
-    "05": 170,
-    "06": 129,
+    "04": 203,
+    "05": 173,
+    "06": 130,
     "07": 73,
     "08": 39,
     "09": 25
@@ -155,7 +165,7 @@
   "truncated": 0,
   "engagement_median_own": {
     "likes": 24,
-    "views": 2861,
+    "views": 2870,
     "reposts": 2
   },
   "top_mentions": [
@@ -263,7 +273,7 @@
   "top_reply_targets": [
     {
       "key": "astridwilde",
-      "n": 366
+      "n": 367
     },
     {
       "key": "anthropicai",
@@ -399,6 +409,10 @@
       "n": 19
     },
     {
+      "key": "bit.ly",
+      "n": 5
+    },
+    {
       "key": "anthropic.com",
       "n": 4
     },
@@ -432,10 +446,6 @@
     },
     {
       "key": "alignment.anthropic.com",
-      "n": 2
-    },
-    {
-      "key": "bit.ly",
       "n": 2
     },
     {
