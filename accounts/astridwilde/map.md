@@ -1,9 +1,9 @@
 # @astridwilde: Astrid Wilde 🌞
-<!-- xmap: posts=3183 run=20261127T122804Z -->
+<!-- xmap: posts=3244 run=20261207T070809Z -->
 
 ## Identity
 
-- **Profile** (`profile.json`, the page's own user record at capture, 2026-11-27): handle `astridwilde`, display name "Astrid Wilde 🌞", user id 52549030, blue-verified, San Francisco, CA, joined June 2009, website inheritance.ai. Counts: 20,037 followers, 8,273 following, 42,007 posts. Bio: "male ☼ we will end human menial labor this decade ☼".
+- **Profile** (`profile.json`, the page's own user record at capture, 2026-12-07, run `20261207T070809Z`): handle `astridwilde`, display name "Astrid Wilde 🌞", user id 52549030, blue-verified, San Francisco, CA, joined June 2009, website inheritance.ai. Counts: 20,723 followers, 8,313 following, 42,197 posts. Bio: "male ☼ we will end human menial labor this decade ☼".
 - **Pinned post** (2025-05-25):
 
 > "do less do it well do it for a long time" [p:1926763616964899185]
@@ -17,8 +17,9 @@
   - **2026-01: LearnFromHumans.** The account lists the links http://AstridWilde.com, http://KikiTora.com and http://LearnFromHumans.com [p:2010234935513325949] and writes "Less than a month until we release our first dataset" with a LearnFromHumans link [p:2010775288435917290].
   - **2026-02: posts that name no company.** "Meta spent >$50M on this project over two years and tried to recruit me for it [...] We did it better for <$1.5M in 7 months" [p:2025801127149838456]; "just signed our first Fortune 500 company yesterday" [p:2027412952425582597].
   - **2026-04: Inheritance** (first kept mention 2026-04-15): "Inheritance has the world's largest and richest 4D dataset" [p:2044432449581789483].
+  - **2026-11-27: offers its dataset** (no company named, terms not stated): "hit me up if you want the world's most accurate dataset of human instance segmentation and keypoints for pretraining" and "we have billions of images" [p:2126456315186950403].
   - Interpretation: KikiTora, LearnFromHumans and Inheritance look like one venture under successive names, or a product name beside a company name. The posts show the names but not how they relate.
-- **Prior work** the account claims: graphics at EA ("work my colleagues at EA did before my time") [p:2086533738167726518]; "water shader techniques i invented in a Zelda game" [p:2097350391398826402]; motion capture ("i literally invented this for mocap") [p:2092699114001817682]; modeling ("i used to teach runway models this") [p:2001458326232854702]; music ("i used to spend several hours a day practicing piano without even sitting in front of a keyboard") [p:1966473147240390705].
+- **Prior work** the account claims: work at EA ("work my colleagues at EA did before my time") [p:2086533738167726518]; "water shader techniques i invented in a Zelda game" [p:2097350391398826402]; motion capture ("i literally invented this for mocap") [p:2092699114001817682]; modeling ("i used to teach runway models this") [p:2001458326232854702]; music ("i used to spend several hours a day practicing piano without even sitting in front of a keyboard") [p:1966473147240390705]; voice teaching ("when i taught voice lessons this was literally day 1") [p:1914529317306212423], where students "discover whole octaves of ranges that they never knew they had in lesson 1 or 2. it worked every time" [p:1914529707112218782].
 - **Investor**, in its own words:
 
 > "i've been investing since 2019 and it accidentally turned into a job for two of those years" [p:2123872091816751518]
@@ -33,8 +34,8 @@
 
 ## Coverage
 
-- **Window.** 2023-07-14 to 2026-11-27, matching `account.json` `capture.since` "2023-07-14". History before 2023-07-14 is out of scope by operator decision.
-- **Runs** (from each `run.json`; the "Configured since" column is the value each run was launched with):
+- **Window.** 2023-07-14 to 2026-12-07, matching `account.json` `capture.since` "2023-07-14". History before 2023-07-14 is out of scope by operator decision. `bin/xmap coverage astridwilde`: 10 runs, 10 connected, `contiguous` true, no gap, read through 2026-12-07T07:08:10.718Z (the start of the latest run); the next incremental run starts at 2026-12-06.
+- **Runs** (from each `run.json`; the "Configured since" column is the value each run was launched with). Every run since 2026-11-27 is a signed-in `--incremental` daily refresh of the Posts surface, which stops one day into what is already stored, so its "Posts" count includes re-read posts; 61 posts are new since the run `20261127T122804Z` dataset (by command over `posts.jsonl` against the previous map's commit).
 
 | Run | Auth | Configured since | Steps | Posts | Stop | Duration |
 |---|---|---|---|---|---|---|
@@ -44,45 +45,55 @@
 | `20261127T111242Z` | session | 2022-01-01 | 218 | 582 | `end_of_timeline`; the last timeline response, `raw/20261127T111242Z/net/0036-UserOriginalsTimeline.json.gz`, is a DependencyError from X, so the timeline did not actually end | 12.9 min |
 | `20261127T113414Z` | session | 2022-01-01 | 900 | 2,525 | `server_error` ("UserOriginalsTimeline: DependencyError Dependency: Unspecified"), reached 2024-12-09T15:50Z | 52.9 min |
 | `20261127T122804Z` | session | 2022-01-01 | 1,101 | 3,183 | **status `blocked`, `blocked:rate_limited`**, reached 2023-07-14 | 65.7 min |
+| `20261202T104739Z` | session | 2026-11-26 (incremental) | 17 | 52 | `reached_since` | 1.1 min |
+| `20261203T070500Z` | session | 2026-12-01 (incremental) | 7 | 28 | `reached_since` | 0.6 min |
+| `20261204T070804Z` | session | 2026-12-02 (incremental) | 4 | 23 | `reached_since` | 0.5 min |
+| `20261205T070802Z` | session | 2026-12-03 (incremental) | 3 | 21 | `reached_since` | 0.4 min |
+| `20261206T070755Z` | session | 2026-12-04 (incremental) | 1 | 15 | `reached_since` | 0.3 min |
+| `20261207T070809Z` | session | 2026-12-05 (incremental) | 1 | 15 | `reached_since` | 0.3 min |
 
-- **Rate-limit block.** X rate-limited the session during the last run, and capture is over for this session. Validate's `run.latest_ok` passes all the same, because that run's stored timeline responses include 13 own posts dated before `since` 2023-07-14, so the whole window was covered (`window_covered`).
-- **End of the capture.** The last run ended `blocked:rate_limited` with its oldest own post at 2023-07-14, the start of the window. Its last API page also held 13 posts dated 2023-07-01 to 2023-07-13 that the page had not rendered. They fall before the window and are not in `posts.jsonl`.
-- **Dataset.** `posts_total` 3,183, `own_total` 3,183. `by_kind`: post 815, quote 2,006, reply 362, repost 0. Window of own, unpinned posts: 2023-07-14T02:12:47Z to 2026-11-27T06:41:13Z.
+- **Validate** (`bin/xmap validate astridwilde --require-map`, this map's run): `run.latest_ok` passes on run `20261207T070809Z` (status `ok`, `posts:reached_since`); `data.contiguous` passes (window 2023-07-14..2026-12-07T07:08:10.718Z, runs 10/10); `run.signed_in` auth=session; `xcheck.timeline_ids_captured` api_own_in_window=3242, missing_from_posts=0; `xcheck.quotes_agree` compared=3242, api_quotes=2081, disagree=0; `triage.current` triage=3244, kept=1365, unjudged=0.
+- **The 2026-11-27 rate-limit block.** X rate-limited the session during run `20261127T122804Z`. That run's stored timeline responses include 13 own posts dated before `since` 2023-07-14, so the whole window back to its start was served. Its last API page held those 13 posts (2023-07-01 to 2023-07-13), which the page had not rendered; they fall before the window and are not in `posts.jsonl`. The daily incremental runs from 2026-12-02 on read the newer end and chain onto it without a hole (`data.contiguous`).
+- **Dataset.** `posts_total` 3,244, `own_total` 3,244. `by_kind`: post 833, quote 2,040, reply 371, repost 0. Window of own, unpinned posts: 2023-07-14T02:12:47Z to 2026-12-07T06:31:56Z. `by_month` 2026-11: 213 posts, the highest month in the window; 2026-12 (to 2026-12-07): 37.
 - **Low-volume months** (data, by command over `posts.jsonl` and the stored API pages):
   - `stats.by_month` has 0 posts in 2023-10, 2024-02 and 2024-03, 9 in 2023-11, and 2, 6, 4 and 2 in 2024-04 to 2024-07.
   - These are exactly the counts X's own originals-timeline API served. API page `net/0144` holds 25 posts spanning 2023-09-28 to 2023-12-10; `net/0138` holds 28 posts spanning 2024-01-26 to 2024-08-10. Both came back with no error.
-  - The DOM capture matches the API month by month (3,182 of 3,195 API timeline posts captured; the 13 missing are the July 2023 tail above).
+  - The DOM capture matches the API: every one of the 3,242 own posts the API served inside the window is in `posts.jsonl` (`xcheck.timeline_ids_captured`); the only API posts not captured are the 13 from July 2023 before the window start.
   - The only references to own posts from these months that are missing from `posts.jsonl` are replies to other accounts. One example is 1809023609555624170 (2024-07-05), which the originals timeline excludes by design.
   - The account's own posts in kept triage give its reasons: "i simply refuse. find me on Threads or my blog." (2023-09-18) [p:1703919780657496110]; "intentionally stepped away from this place for a while." (2023-11-16) [p:1724992912621293900]; "i locked my accounts to try and encourage people to just follow me to Threads" (2024-01-21) [p:1748922440103952743]; "i tried moving to Threads for my financial posts" (2024-07-15) [p:1812704253263426009].
   - So the low months reflect the account posting little original material on X, not a capture loss. Replies to others in those months are not observable on this surface.
 - **Relevance triage** (operator rule in `account.json` focus; `bin/xmap triage astridwilde`; first pass in `tools/xmap/triage.mjs`, per-post judgments in `triage_overrides.jsonl`; counted by command from `triage.jsonl`):
-  - **Kept 1,323, skipped 1,860, of 3,183.** Kept by kind: quote 867, post 317, reply 139. Kept per year: 2023 204 of 338, 2024 184 of 366, 2025 380 of 1,082, 2026 555 of 1,397.
+  - **Kept 1,365, skipped 1,879, of 3,244.** Kept by kind: quote 890, post 329, reply 146. Kept per year: 2023 205 of 338, 2024 184 of 366, 2025 382 of 1,082, 2026 594 of 1,458.
+  - **This week's posts.** Of the 61 posts new since the previous map (2026-11-27T19:38Z to 2026-12-07T06:31Z), 36 are kept (quote 19, post 11, reply 6) and 25 skipped. This map's three verifier rounds changed 21 judgments in `triage_overrides.jsonl`: 10 posts from skip to keep, 11 from keep to skip.
   - **Skip rule.** A post is skipped when its own words, with URLs and @mentions removed, carry no claim, position, prediction, number, ticker, link commentary or self-disclosure. That covers stock filler ("requesting more of this on the timeline", "what a time to be alive"), bare reactions, emoji or media alone, engagement questions, jokes, praise, song lyrics and quotations. A quote post with filler words is skipped even when the post it quotes has content, except under the exception below: agreement or disagreement ("he's right", "cosigned", "wrong") with a quoted forecast, claim or position is kept.
-  - **Exception (operator, 2026-11-27).** A quote whose own words only endorse or reject the quoted post ("cosigned", "he's right", "🎯", "tweets that will age well", "wrong") is kept when the quoted post carries a forecast, claim or position. This map then attributes the claim to the quoted author and records the account's stance. The first pass sends 505 quotes to review for this: 55 by an endorsement or rejection phrase, and 450 because the own words are 6 or fewer and the quoted post has text. Phrase lists alone missed wordings such as "cry harder" and "Veritas agrees". Judging them gave 82 kept: 80 endorsements (44 claims, 22 forecasts, 14 positions) and 2 rejections (1 claim, 1 position). 13 were skipped: the quoted post was filler, a joke, a picture or unavailable, or the claim sat in an uncaptured nested quote. 11 more short quotes were kept as the account's own position, forecast or disclosure in a few words, and the rest were skipped as reactions.
-  - **Skip reasons:** 73 matched a stock filler phrase automatically; 17 were bare reactions; 15 had no own words; 1,755 were judged on reading (13 of them endorsements of nothing substantive).
-  - **Keep reasons:** 761 automatic on substantive length; 205 automatic on a ticker; 9 on a link with commentary; 348 judged on reading (82 of them endorsements or rejections).
+  - **Exception (operator, 2026-11-27).** A quote whose own words only endorse or reject the quoted post ("cosigned", "he's right", "🎯", "tweets that will age well", "wrong") is kept when the quoted post carries a forecast, claim or position. This map then attributes the claim to the quoted author and records the account's stance. The first pass (`firstPass` in `tools/xmap/triage.mjs`, re-run over the current `posts.jsonl`) sends 519 quotes to review for this: 60 by an endorsement or rejection phrase, and 459 because the own words are 6 or fewer and the quoted post has text. Phrase lists alone missed wordings such as "cry harder" and "Veritas agrees". Of those 519: 82 kept as endorsements or rejections, 48 kept as the account's own view in a few words, 8 skipped as endorsements of nothing substantive, 381 skipped as reactions. Over all of `triage.jsonl` (some endorsements reached review by another first-pass route): 91 kept as endorsements or rejections, 89 endorsements (47 claims, 23 forecasts, 19 positions) and 2 rejections (1 claim, 1 position); 13 skipped because the quoted post was filler, a joke, a picture, a one-line remark, engagement bait or unavailable, or the claim sat in an uncaptured nested quote.
+  - **Skip reasons:** 75 matched a stock filler phrase automatically; 17 were bare reactions; 15 had no own words; 1,772 were judged on reading (13 of them endorsements of nothing substantive).
+  - **Keep reasons:** 776 automatic on substantive length; 207 automatic on a ticker; 9 on a link with commentary; 373 judged on reading (91 of them endorsements or rejections).
   - **This map cites kept posts only**, and validate checks that (`map.citations_kept`).
-- **Engagement.** Medians over all own posts (`stats.engagement_median_own`): 24 likes, 2,851 views, 2 reposts. Bookmarks are per post in `posts.jsonl`. Metrics are snapshots from the latest capture to see each post.
+- **Engagement.** Medians over all own posts (`stats.engagement_median_own`): 24 likes, 2,881 views, 2 reposts. Bookmarks are per post in `posts.jsonl`. Metrics are snapshots from the latest capture to see each post.
 - **Other gaps:**
   - *Reposts.* None captured: the signed-in originals timeline excludes them.
-  - *Replies to others.* Excluded by the same surface; 360 of the 362 captured replies continue the account's own threads.
+  - *Replies to others.* Excluded by the same surface; 369 of the 371 captured replies continue the account's own threads (`stats.top_reply_targets`).
   - *The media surface.* Not captured; media were not interpreted.
-- **Extraction.** Extractor 1.1.0. Quoted ids, `t.co` targets and self-thread links come from the target profile's own stored API responses. 2,046 of 2,047 quoted posts have an id; 95 were unavailable to the session; 7 posts keep an unexpanded `t.co` link because their API record was not among the stored responses.
+- **Extraction.** Extractor 1.1.0 (`EXTRACTOR_VERSION` in `tools/xmap/extract.js`); the `run.json` files record capture `tool_version` 1.0.0 for the 2026-11-27 runs and 1.2.0 for the incremental runs. Quoted ids, `t.co` targets and self-thread links come from the target profile's own stored API responses. 2,081 of 2,082 quoted posts have an id; 95 were unavailable to the session; 7 posts keep an unexpanded `t.co` link because their API record was not among the stored responses.
 
 ## Themes
 
-Drawn from kept posts across 2023-07 to 2026-11.
+Drawn from kept posts across 2023-07 to 2026-12.
 
-1. **Public markets as a craft: concentrated, contrarian, cash-heavy.** Tickers appear in 205 kept posts.
+1. **Public markets as a craft: concentrated, contrarian, cash-heavy.** Tickers appear in 207 kept posts (by command over `posts.jsonl` cashtags and `triage.jsonl`).
 
    Method:
 
 > "1. do i have a unique insight?" [p:1868862824602386864]
+> "the highest alpha tweets have the lowest engagement" [p:1740931228004745305]
 > "think marketing tech will be an early sector beneficiary of diffusion LLMs and ads related businesses are mispriced. my $META and $APP are both bets on this" [p:1848365500075479457]
 
-   That thesis was posted on 2022-12-09, before the window; the account re-quoted it on 2024-10-21 and 2024-12-06 [p:1865079708196467014]. Its 2023-07-28 post records selling too early: "sold out on a sentiment swing for +100% gain" [p:1684972690615242752].
+   That thesis was posted on 2022-12-09, before the window; the account re-quoted it on 2024-10-21 and 2024-12-06 [p:1865079708196467014]. Its 2023-07-28 post records selling too early: "sold out on a sentiment swing for +100% gain" [p:1684972690615242752]. The low-engagement line (2023-12-30) was posted on finphysnerd's "$ALPP is currently my largest short other than Qantas." [p:1740931228004745305]; the short is finphysnerd's position. Interpretation: the comment rates the quoted short as high-alpha, an implied endorsement.
 
-   Recurring cash stance: "now >50% in cash again" (2023-07-14) [p:1679931444750323712]; "immediately went to 50% cash" (2024-11-12) [p:1856391266017095824]; ">50% cash position since January 19" (2025-03-10) [p:1899150866281795614]; "continue to sit out the market in cash" (2026-11-25) [p:2125440798909251770].
+   Recurring cash stance: "now >50% in cash again" (2023-07-14) [p:1679931444750323712]; "immediately went to 50% cash" (2024-11-12) [p:1856391266017095824]; ">50% cash position since January 19" (2025-03-10) [p:1899150866281795614]; "continue to sit out the market in cash" (2026-11-25) [p:2125440798909251770]; then a disclosed book with "cash 21%" (2026-12-03) [p:2128536456587010111] (how the two fit is unresolved; see *Positions and predictions*).
+
+   Short-horizon trading shows up beside the long book: on 2026-12-03 it told followers to "Close your shorts. The easy money has been made" [p:2128477824981856467], quoting its own RSA/ECC post of that morning, then "close your $BUG longs [...] +12% on each side of the trade in less than 12 hours" [p:2128523702639976836]. Interpretation: the quote ties the shorts to the cryptography call; the post does not name what was shorted. On 2026-12-05 it endorsed advice to avoid individual stocks until an emergency fund, no debt and maxed tax-advantaged accounts: "unconditionally endorsed" on buccocapital's "The easiest path to get rich is to never touch individual stocks" [p:2129260029106889131]. Interpretation: that advice runs the other way from its own short-horizon trading.
 
    Sector calls the account lists itself: "oil, coal, fertilizer, shipping, China, banks, cannabis, ponzi momo, uranium" [p:1857522584604258607]. It has also published calls in encoded form and revealed them later: "this alpha has now fully played out. the decryption key:" (2024-01-19) [p:1748224903395025324].
 
@@ -92,13 +103,18 @@ Drawn from kept posts across 2023-07 to 2026-11.
    - 2025 neocloud bear [p:1978115478527586350];
    - 2026 "inference will eat the world" [p:2049734519830536669] and memory as a secular trade [p:2034366541790425478].
 
-3. **Data is the bottleneck, then the moat.** "the data bottleneck is real" (2023-03-01, re-quoted 2026-10-19) [p:2112067966145864120]. In 2026: "data and distribution are the only moats in software going forward" [p:2014781576484422071], and "we used to do product engineering now we do data engineering" [p:2093471519863411016]. One 2025 wobble is covered in *How the theses moved*.
+3. **Data is the bottleneck, then the moat.** "the data bottleneck is real" (2023-03-01, re-quoted 2026-10-19) [p:2112067966145864120]. In 2026: "data and distribution are the only moats in software going forward" [p:2014781576484422071], and "we used to do product engineering now we do data engineering" [p:2093471519863411016]. On 2026-07-13, quoting OfficialLoganK's 2026-07-12 "great models are built with super high quality curated data": "applications are just AI marketing wrappers", "AIs are just data marketing wrappers", "data is just a human marketing wrapper" [p:2076519376833093889]. One 2025 wobble is covered in *How the theses moved*.
 
 4. **Media, animation and the cost of content.**
    - 2023: "the golden age of media is coming" [p:1694760568580886647]; TikTok/ByteDance incentives "would reshape the moral landscape" [p:1679935346627452928].
    - 2025: "come train a foundational model with us [...] let's take the marginal cost of content production to zero" [p:1902767155919327652]; "next year we are going to drop something that makes worldwide trademark law unenforceable overnight" (2025-04-11) [p:1910833115238445306].
 
-5. **Robots learn from human video.** From 2025-10-25: KikiTora and then Inheritance as 4D human data from ordinary video [p:1986602082410057752] [p:1981956564492886343]. "We'll be able to accomplish this for $2 instead of $200 within the next 9 months" (2025-11-20) [p:1991522369668866309]. Model results in 2026 [p:2121747575409889742] [p:2123234423038718249].
+5. **Robots learn from human video.** From 2025-10-25: KikiTora as 4D human data from ordinary video [p:1986602082410057752] [p:1981956564492886343], and from 2026-04-15 Inheritance: "Inheritance has the world's largest and richest 4D dataset" [p:2044432449581789483]. "We'll be able to accomplish this for $2 instead of $200 within the next 9 months" (2025-11-20) [p:1991522369668866309]. Model results in 2026 [p:2121747575409889742] [p:2123234423038718249]. Over Thanksgiving 2026 it posted a run of own results:
+   - "New SOTA achieved on Thanksgiving" (2026-11-27), quoting its own 2026-11-15 post that the method is "so far beyond SOTA on rare poses that we can finally do pretraining on internet scale images and video for the first time" [p:2126400289582485729];
+   - "now with 50% less jitter" [p:2126401402344026167]; "another new SOTA in segmentation today" [p:2126429695126487065];
+   - "RF-DETR vs us for COCO17 keypoints and instance segmentation" [p:2126453092506091531], then the dataset offer under *Identity* [p:2126456315186950403].
+
+   The account's own results are self-reported; the comparison images are media and were not interpreted. Related, from others: "you absolutely love to see it" on noah_schochet's TerraFirma Series B ("$290M Series B at a $2.9B valuation") and claim that "Robotic construction is already working at scale" (2026-12-01) [p:2127823423237939458].
 
 6. **Against AI doom and for a right to compute.** A constant from 2023 to 2026:
 
@@ -120,9 +136,13 @@ Drawn from kept posts across 2023-07 to 2026-11.
    - Christmas 2022 miners priced below asset value if rented "for AI/HPC" [p:1740060712448458916];
    - pitching miners on GPU fleets before ChatGPT [p:2103461871260983316].
 
-9. **Security and the internet.** "1/3 of all websites on the internet are compromised" (2026-10-21) [p:2112970807270117876] (views #2); earlier, freeze credit after a KYC leak [p:2095281535234760773] (views #4).
+9. **Security, the internet and cryptography.** "1/3 of all websites on the internet are compromised" (2026-10-21) [p:2112970807270117876] (views #2); earlier, freeze credit after a KYC leak [p:2095281535234760773] (views #4). On 2026-12-03, public-key cryptography, framed as a working assumption: "best to assume RSA and Elliptical Curve Cryptography are dead going forward" [p:2128364768084029798]. It rests that on Cloudflare's CEO (eastdakota, the same day: "Assume anything that uses RSA or Elliptic Curve cryptography."), of whom it says "there are Very Big consequences for saying this if it's a nothingburger so very safe to assume it is not" [p:2128368045483524395]. 28 minutes after the first post (05:44:38Z to 06:12:48Z, from the post ids) it asked: "What breaks ed25519, edDSA, ECDSA, ECDH, secp256r1, but not secp256k1?" and "RIP to Monero" [p:2128371854478041156] (181,801 views, #15 by views by command over `posts.jsonl`). On 2026-12-04 it posted, in full, "P=BQP" [p:2128954743472988282]. Interpretation: the question implies the break it has in mind spares Bitcoin's curve (secp256k1), which sits uneasily with assuming all elliptic-curve cryptography dead; and "P=BQP", the claim that classical polynomial time equals quantum polynomial time, would put Shor-breakable problems (factoring, discrete logarithms) within classical reach, so it may be the account's hint that the break is classical rather than quantum. The account does not say either. Interpretation: this hardens its 2026-03-31 view; see *How the theses moved*.
 
-10. **Sincerity, courtship, family.** Social dance as a way to meet women [p:1691684237844664428] (views #9); the "granny shot" as proof that "many games are actually status games" [p:1898734395759947867] (views #7, likes #5); "You cannot find your people if you don't show them who you are in public!!" [p:2114029165431370047]; "flirting as a man is about getting her to tell you what she wants without saying it and then very confidently giving it to her" [p:1942934510989160562] (likes #10).
+10. **Sincerity, courtship, family.** Social dance as a way to meet women [p:1691684237844664428] (views #9); the "granny shot" as proof that "many games are actually status games" [p:1898734395759947867] (views #7, likes #5); "You cannot find your people if you don't show them who you are in public!!" [p:2114029165431370047]; "flirting as a man is about getting her to tell you what she wants without saying it and then very confidently giving it to her" [p:1942934510989160562] (likes #10). Added this week:
+   - "choose. commit. go all in. optionality is a disease. do not fall for the Bay Area nonsense!!" (2026-11-29) [p:2127088559903691163];
+   - "strongly endorse" on honeyNonABG asking men "to start asking out your crushes on here." and "Fly out if you have to." (2026-12-02) [p:2127960545525719195];
+   - "i love my drama free life" on RachelZader's "The more direct you are, the less drama you will have in your life" (2026-11-29) [p:2126904579912827269];
+   - on the feed: "regular reminder that the algorithm feeds you what you want!!" and "you might just want to be sad" (2026-11-28) [p:2126577541310042428].
 
 ## Theses and claims
 
@@ -147,12 +167,15 @@ Drawn from kept posts across 2023-07 to 2026-11.
 - **Interpretability and alignment are capability work.** "alignment is a capabilities problem, when you have data on it and spend compute on it it gets better" [p:2125404777257590857].
 - **AI safety means refusing the state.** "The only and I mean ONLY AI safety work that matters in the scope of human history is giving AI CEOs the fortitude to tell the state to GFYS" [p:2026402481908142389].
 - **Labor.** "My base case is compute prices go up >50% a year for the next 5 and layoffs will be 8-10% every year during the same period" (2026-02-26) [p:2027150440555856281]. Posed as a question, not a forecast: "am i living on another planet or does all knowledge work in the professions just get wrecked within the next 18 months" (2025-12-20) [p:2002497594329870775].
+- **Estate planning, learned this week.** On 2026-11-28, quoting ptuomov's 2026-11-27 post about discussing asset transfers before death: "if your parents aren't a walking security risk, giving them your equity is a free step up in cost basis and reduction in capital gains" and "today i learned" [p:2126553690282865118], qualified minutes later: "pretty narrow wealth range + health range where this works" [p:2126554238222467451].
+- **Assume public-key cryptography is broken.** "best to assume RSA and Elliptical Curve Cryptography are dead going forward" (2026-12-03) [p:2128364768084029798]. It points to Cloudflare's CEO, "Assume anything that uses RSA or Elliptic Curve cryptography.", and says it is "very safe to assume it is not" a nothingburger [p:2128368045483524395]; detail under *Themes* 9 and the arc under *How the theses moved*.
 
 **How the theses moved, 2023 to 2026.** This is interpretation, anchored to dated kept posts, and each reversal is shown in the account's own words.
 
 - **LLMs: valuable but not intelligent, a steady stance.**
   - 2024-12-06: "people still are absolutely clueless how much enterprise value will be created by LLMs" [p:1865079708196467014].
   - 2024-11-13: "LLMs are not and will never be intelligent. they are a very expensive compression algorithm." [p:1856592909123899656]
+  - 2025-11-28, endorsed ("tweets that go hard"): kenneth0stanley's candidate for what current models lack, "the difference between fractured entangled representation (FER) and unified factored representation (UFR)", with the account adding "(biased because I'm working in a particularly strongly entangled subspace)" [p:1994478892237951278].
   - It stays skeptical of the architecture: "tokens are a dead technology" (2025-07-15) [p:1944978210422235197] (2025-07-19) [p:1946460781668925941]; "the big labs are using the wrong foundation to scale to a truly generalized intelligence" (2025-10-21) [p:1980674751778664927]; LeCun's JEPA line will make him "directly responsible for saving tens of thousands of future lives" (2026-02-06) [p:2019907895102669006].
   - Alongside that, practical praise of model products, for example "Opus 4.7 is clearly the best large model available right now for agentic optimization work." [p:2045539366953771315]
 - **Synthetic data: bear, then convert.**
@@ -179,6 +202,9 @@ Drawn from kept posts across 2023-07 to 2026-11.
   - 2026-05-06: "realized all gains in neocloud and memory today" [p:2052078363637158196].
   - 2026-08-21, endorsed: saranormous's "many great ai companies about to be desperate because their growth is limited by compute" [p:2090729978312761470].
   - 2026-10-11, endorsed: PatrickToulme's "there will be infinite demand for inference and one vendor cannot supply everything" [p:2109389950206755098].
+  - 2026-11-29: "semis limit up again tomorrow i don't make the rules", quoting carrioresearch's account of a Gigabyte exchange filing that rebutted a Bloomberg report of an Nvidia GB300 smuggled to China [p:2127153058337755259].
+  - 2026-12-01: on CoreWeave, "the market also believes that the current contracted rates are all they will get in perpetuity", "despite the fact their entire book is getting repriced 150% higher in the worst case", and "when delulu people hand you free money, pick it up" [p:2127846072584446419]. It quotes kermankohli's claim that the market mistakes the rate on CoreWeave's parent unsecured debt for the rate it pays on its GPUs. This is analysis and advice; no CoreWeave holding is disclosed.
+  - 2026-12-01, endorsed ("he's right"): BenBajarin's "Prediction: $AMZN AWS going to have an inflection year revenue wise in 2027." [p:2127835563772481608]
 - **Rates: higher-for-longer, then a bond rally, then higher yields.**
   - 2023-09-13: "higher for longer thesis firmly on track. refiners and product tankers still cheap" [p:1701964787469406324]. Related commodity posts: "cracks still high, refiners still cheap" [p:1699785728870568350]; shipping as "the best hedge on war that money can buy" [p:1735705418067026066].
   - 2025-02-25: "higher for longer trade will get wrecked this year imho" [p:1894218196476895297].
@@ -195,11 +221,22 @@ Drawn from kept posts across 2023-07 to 2026-11.
   - 2025-12-05: "First long memory now short publishers." [p:1997013761065091429].
   - 2026-02-09, endorsed: "i believe this fwiw" on rubicon59's "Memory semis capex may ROI much higher than hyperscaler AI capex." [p:2020944375606542342].
   - 2026-03-18: "memory is no longer cyclical" [p:2034366541790425478].
+- **Public-key cryptography: cracked by 2030, then assume it dead now (hardened this week, 2026-12-03).**
+  - 2026-03-31, on nic_carter's post about Google moving its post-quantum deadline to 2029: "Elliptical curve cryptography will probably be cracked by 2030." and "The clock is ticking" [p:2038851494964015166].
+  - 2026-12-03: "best to assume RSA and Elliptical Curve Cryptography are dead going forward" [p:2128364768084029798], citing Cloudflare's CEO [p:2128368045483524395].
+  - 2026-12-04: "P=BQP" [p:2128954743472988282].
+  - Interpretation: the same subject and the same direction. The 2026-03-31 post already urged action now, and the 2026-12-03 wording reads as a precaution, so this reads as the view hardened and brought forward, consistent with the 2030 forecast rather than a reversal of it; RSA is added. Its same-day question exempting secp256k1 [p:2128371854478041156] leaves open how far the assumed break reaches.
+- **Market exposure: "sit out the market in cash" against a disclosed book with 21% cash (unresolved: stance versus book).** 2026-11-20 and 2026-11-25 [p:2123644589282369940] [p:2125440798909251770] against 2026-12-03 [p:2128536456587010111]; the two readings are in *Positions and predictions*, both interpretation.
+- **$GTLB: bull, short, back to "correct" (changed this week, 2026-12-02).**
+  - 2025-08-14, endorsed: akramsrazor's "This still has dollar billz written all over it." [p:1955849546614894605]; the account's own 2025-08-23 $GTLB post (1959307275748999641) is not in `posts.jsonl`, being a reply to another account, and survives as the quoted text of the posts below.
+  - 2026-02-15: "Dead wrong btw" and "It's a short", quoting that post [p:2023127726283272258].
+  - 2026-07-08: "the terminal value of $GTLB is zero" [p:2074715078872707409].
+  - 2026-12-02: "correct", quoting the same 2025-08-23 post [p:2127954218770366662]; three minutes later, in reply to it, "big gratz to @midwit_capital absolutely crushing this one" [p:2127954998353088952]. Interpretation: the congratulation points to a sincere reading, a turn back to the bull claim (with credit to another account), rather than irony; neither post says so outright.
 - **Constants.** Cash-heavy, low-beta, concentrated (Themes 1); anti-doom and pro-compute-rights from 2023-11 to 2026-06 [p:1727422006575161404] [p:2065605525224743245]; prediction markets as gambling (Theme 7).
 
 ## Positions and predictions
 
-Dated statements of record from kept posts, 2023-07-14 to 2026-11-27. Rows typed "endorsed" or "rejected" are the quoted author's statement, endorsed or rejected by the account on the date shown, with the quoted author named in the row. Rows typed "(own words)" are the account's own short verdict on a quoted post. "Checkable" names what would settle each; outcomes are noted only when the account reported them itself.
+Dated statements of record from kept posts, 2023-07-14 to 2026-12-07. Rows marked **Changed** are this week's changes on a subject the account had already put on record, each citing both posts. Rows typed "endorsed" or "rejected" are the quoted author's statement, endorsed or rejected by the account on the date shown, with the quoted author named in the row. Rows typed "(own words)" are the account's own short verdict on a quoted post. "Checkable" names what would settle each; outcomes are noted only when the account reported them itself.
 
 | Date | Statement | Type | Checkable against |
 |---|---|---|---|
@@ -290,16 +327,29 @@ Dated statements of record from kept posts, 2023-07-14 to 2026-11-27. Rows typed
 | 2026-11-19 | Endorses ("🎯") lily_gpupoor: "if the eval is public, it’s marketing. all good evals are traded privately on the black market" [p:2123227939613626610] | endorsed claim | none stated |
 | 2026-11-23 | Endorses ("he's right") BrendanFoody: "there’s a disconnect in Silicon Valley where top researchers believe the data market will grow by 100X, but most employees and investors haven’t realized this" [p:2124736263664328966] | endorsed claim (the 100X is attributed to "top researchers") | AI data market size |
 | 2026-11-25 | Cash, slowly $QURE, plus a 64-hex-character string [p:2125440798909251770] | positions | Interpretation: given the 2024-01-19 encoded-call reveal [p:1748224903395025324], the string is likely a commitment to be revealed later |
+| 2026-11-29 | "semis limit up again tomorrow i don't make the rules" [p:2127153058337755259] | forecast | semiconductor prices on 2026-11-30 |
+| 2026-12-01 | Endorses ("he's right") BenBajarin: "Prediction: $AMZN AWS going to have an inflection year revenue wise in 2027." [p:2127835563772481608] | endorsed forecast | AWS revenue growth in 2027 |
+| 2026-12-01 | Endorses ("you absolutely love to see it") noah_schochet on TerraFirma: "Robotic construction is already working at scale" [p:2127823423237939458] | endorsed claim | TerraFirma deployments |
+| 2026-12-02 | **Changed.** "correct" on its own 2025-08-23 post "probably every dollar in software that isn't just allocated to $GTLB is a mistake" [p:2127954218770366662]. On that same post it had written "Dead wrong btw" and "It's a short" (2026-02-15) [p:2023127726283272258], and later "the terminal value of $GTLB is zero" (2026-07-08) [p:2074715078872707409]. Its reply three minutes later: "big gratz to @midwit_capital absolutely crushing this one" [p:2127954998353088952]. Interpretation: the reply points to a sincere turn back from the short call to the 2025-08-23 bull claim rather than irony; neither post says so outright | self-endorsed claim (the claim dates from 2025-08-23), after two posts against it | $GTLB against software from 2025-08-23, from 2026-02-15 and from 2026-12-02 |
+| 2026-12-03 | **Hardened.** "best to assume RSA and Elliptical Curve Cryptography are dead going forward" [p:2128364768084029798], pointing to Cloudflare's CEO as the reason [p:2128368045483524395]; on 2026-03-31 it wrote "Elliptical curve cryptography will probably be cracked by 2030." [p:2038851494964015166] | stated assumption, consistent with and brought forward from the 2030 forecast (interpretation) | a public break of RSA or ECC |
+| 2026-12-03 | "Close your shorts. The easy money has been made" [p:2128477824981856467], quoting its own RSA/ECC post 2128364768084029798 of 05:44Z; then "close your $BUG longs, the easy money has been made! +12% on each side of the trade in less than 12 hours" [p:2128523702639976836] | trade call with a result the account reports; the short leg is not named, and linking it to the cryptography call is interpretation | $BUG on 2026-12-03 |
+| 2026-12-03 | **Unresolved: stance versus book.** Posted as a reply to its own "i am having yet another okay year after a series of okay years" [p:2128536454728999095]. Material positions: redacted 32%, cash 21%, $RELY 8.5%, $QURE 8%, $HROW 7%, $WULF 6%, redacted 5%, $CCLD 4%, $ACFN 1%, $CLPT 1% [p:2128536456587010111]. On 2026-11-25 its first best idea was "continue to sit out the market in cash" [p:2125440798909251770], and on 2026-11-20 it called itself one of two people on its feed "sitting out the market for the last month" [p:2123644589282369940]. Interpretation, two readings the posts do not decide between: either it re-entered the market within eight days, or "sitting out the market" meant avoiding market beta ("i'm bearish market beta", 2026-11-01 [p:2116736100937224192]) while holding single names, as the 2026-11-04 35% $APP and $RELY weight [p:2118070900860076241] already suggested | disclosed book | prices from 2026-12-03 |
+| 2026-12-04 | Endorses ("he's right") fabknowledge: "This is a credit event lol." [p:2128723573753733497] | endorsed claim | none: the event is not named in the captured text |
+| 2026-12-05 | Endorses ("unconditionally endorsed") buccocapital: "The easiest path to get rich is to never touch individual stocks" until an emergency fund, no debt and maxed retirement and health-savings accounts [p:2129260029106889131] | endorsed position (advice) | none stated |
+| 2026-12-07 | "Prediction: Twitch will be sold by Amazon before 2028 EOY", and "you only hire Stephen Gillett for one thing" [p:2129782252464914602] [p:2129782887881076963] | forecast | Twitch ownership on 2028-12-31 |
 
 ## Network
 
-- **Quoted accounts.** Over all posts, by `stats.top_quoted_authors`, a ranking that includes skipped posts: astridwilde 201 (self-quotes), parmita 11, PINTO03091 10, AnthropicAI 9, Sino_Market 9, yacineMTB 8, jukan05 7, Aella_Girl 6. By command over kept posts that carry a quoted post: 604 distinct quoted accounts other than the account itself (605 including itself; 597 counting only posts of kind `quote`).
+- **Quoted accounts.** Over all posts, by `stats.top_quoted_authors`, a ranking that includes skipped posts: astridwilde 208 (self-quotes), parmita 11, PINTO03091 10, AnthropicAI 9, Sino_Market 9, yacineMTB 8, jukan05 7, then eight accounts at 6: Aella_Girl, christineist, cremieuxrecueil, dwarkesh_sp, metalulie, saranormous, taliagracesable, tbpn. By command over kept posts that carry a quoted post: 618 distinct quoted accounts other than the account itself (619 including itself; 611 counting only posts of kind `quote`); the 35 kept posts whose quoted post was unavailable carry no handle and are not counted.
 - **Ties the account itself discloses:**
   - Precigenetics: "you should give all your money to @Precigenetics (I have)" [p:2115829606293053917]; "KikiTora will unlock [...] and @precigenetics will unlock a new universe of cellular discovery" [p:1986602082410057752];
-  - Threads, where it moved its financial posts in 2023–2024 [p:1812704253263426009], with a stock-picking contest there [p:1840092407087673779];
-  - PurpleDrink_LLC as the only other person on its feed sitting out the market [p:2123644589282369940].
-- **Self-quotes.** 129 kept posts quote the account itself (by command). Interpretation: it often uses them to keep score on earlier calls, for example APP [p:1930257653827285515], the data bottleneck [p:2112067966145864120], beta [p:2118526296431137146], Nvidia [p:2124868031327424880].
-- **Endorsements and rejections** (operator exception; by command over kept posts): 80 quotes endorse and 2 reject the quoted post. By quoted handle, the most endorsed are the account itself (5), basedjensen (3), and BrendanFoody, cremieuxrecueil and KyleVedder (2 each). Some endorse someone other than the quoted handle: 1687595651658563584 endorses @ODELL's earlier call while quoting a Dexerto report. Rejections: "cry harder" at AnthropicAI's distillation-attack claim (2026-02-23) [p:2026049135925948422], and "madness. this must be stopped" at DeItaone's report on revoking the legal status of 240,000 Ukrainians (2025-03-06) [p:1897761980091609354].
+  - Threads: "find me on Threads or my blog." (2023-09-18) [p:1703919780657496110], and in 2024 it "tried moving to Threads for my financial posts" [p:1812704253263426009], with a stock-picking contest there [p:1840092407087673779];
+  - PurpleDrink_LLC as the only other person on its feed sitting out the market [p:2123644589282369940];
+  - MidwestHedgie, praised on 2026-12-03 in a quote of maxwiethe's 2026-12-02 podcast post: "she's one of the most measured L/S folks out there" [p:2128345471223558440];
+  - Fractal, crediting @__drewface ("Well done"): "Fractal has a whole scene now of people who aren't even on the internet!!" (2026-12-04) [p:2128669100402508190].
+- **Audience, as the account sees it** (2026-12-01): "i know why the roboticists follow me" and "i know why the family offices follow me", then "what are the rest of y'all doing here? (sincere)" [p:2127914502838775925].
+- **Self-quotes.** 135 kept posts quote the account itself (by command). Interpretation: it often uses them to keep score on earlier calls, for example APP [p:1930257653827285515], the data bottleneck [p:2112067966145864120], beta [p:2118526296431137146], Nvidia [p:2124868031327424880].
+- **Endorsements and rejections** (operator exception; by command over kept posts): 89 quotes endorse and 2 reject the quoted post. By quoted handle, the most endorsed are the account itself (6, the latest its $GTLB post [p:2127954218770366662]), basedjensen (3), and BrendanFoody, cremieuxrecueil and KyleVedder (2 each). Eight are new this week (by command over this week's kept posts): RachelZader [p:2126904579912827269], noah_schochet [p:2127823423237939458], BenBajarin [p:2127835563772481608], itself [p:2127954218770366662], honeyNonABG [p:2127960545525719195], fabknowledge [p:2128723573753733497], buccocapital [p:2129260029106889131], yoltartar [p:2129826223094374666]. Some endorse someone other than the quoted handle: 1687595651658563584 endorses @ODELL's earlier call while quoting a Dexerto report. Rejections: "cry harder" at AnthropicAI's distillation-attack claim (2026-02-23) [p:2026049135925948422], and "madness. this must be stopped" at DeItaone's report on revoking the legal status of 240,000 Ukrainians (2025-03-06) [p:1897761980091609354].
 - **Antagonists:** effective altruists and "the cult of xrisk" [p:1729549028956762576] [p:2065717433084887418]; AI-pause politics [p:2118366042447921438]; Mox and Manifund events (akrolsmir runs Manifest) [p:2106399215480181182].
 - **Not visible:** reposts and replies to others (see Coverage).
 
@@ -308,11 +358,11 @@ Dated statements of record from kept posts, 2023-07-14 to 2026-11-27. Rows typed
 - **Own data and tracking.** The account tracked its picks publicly on GitHub (`starfaerie/My-Bets`) in 2023 [p:1686942315468955648] [p:1689530373771075584], and posted portfolio check-ins with disclosed weights [p:1848753001634128192] [p:1907225874266726690].
 - **Company sites** it lists: AstridWilde.com, KikiTora.com, LearnFromHumans.com [p:2010234935513325949].
 - **Domains.** `stats.top_domains`, which includes links inside quoted posts, gives the domain ranking. Interpretation: research reaches the account mostly through quoted announcement threads.
-- **Interpretation.** Sourcing is overwhelmingly other X posts: 881 of the 1,323 kept posts quote another post (by command).
+- **Interpretation.** Sourcing is mostly other X posts: 905 of the 1,365 kept posts carry a quoted post, 770 of them another account's or an unavailable post and 135 its own (by command).
 
 ## Signal posts
 
-**By reach.** Ranks from `stats.top_by_views` and `stats.top_by_likes` over all posts; kept posts in the top 5 of either list. Kept posts lower in the top 10: likes #7 [p:1973267373533909452], likes #8 [p:1966473147240390705], views #10 [p:2019907895102669006] and likes #10 [p:1942934510989160562]. Triage skips in the top 10, not cited here:
+**By reach.** Ranks from `stats.top_by_views` and `stats.top_by_likes` over all posts; kept posts in the top 5 of either list. Kept posts lower in the top 10: likes #7 [p:1973267373533909452], likes #8 [p:1966473147240390705], views #8 [p:2002497594329870775], views #9 [p:1691684237844664428], views #10 [p:2019907895102669006] and likes #10 [p:1942934510989160562]. Triage skips in the top 10, not cited here:
 - views #1 (1964089010764062997, 2,628,886 views);
 - views #6 (2071703649802473838);
 - likes #6 and #9 (2106224865577689558, 2072393230566764563).
@@ -331,7 +381,7 @@ Dated statements of record from kept posts, 2023-07-14 to 2026-11-27. Rows typed
 |---|---|---|
 | [p:1848365500075479457] | 2024-10-21 | Re-quotes the 2022-12-09 ad-platforms-as-AI-winners thesis behind the $APP trade, with "$APP a 15x from here" |
 | [p:1735684126181925351] | 2023-12-15 | The AI-compute bear call, later reversed: the checkable baseline for the compute arc |
-| [p:1748224903395025324] | 2024-01-19 | The encoded-call reveal, which explains the 2026 hash |
+| [p:1748224903395025324] | 2024-01-19 | The encoded-call reveal; by interpretation, a precedent for the 2026 hash |
 | [p:1856592909123899656] | 2024-11-13 | "LLMs are not and will never be intelligent", a stance it keeps through 2025 |
 | [p:1874462724362780968] | 2025-01-01 | The synthetic-data reversal |
 | [p:1905282348826100004] | 2025-03-27 | Leaves employment to found the company |
@@ -340,12 +390,17 @@ Dated statements of record from kept posts, 2023-07-14 to 2026-11-27. Rows typed
 | [p:2049734519830536669] | 2026-04-30 | "inference will eat the world", in phases |
 | [p:2034366541790425478] | 2026-03-18 | Memory as secular through 2030 |
 | [p:2085900328139149366] | 2026-08-08 | The $SPCX wager, quantified and dated |
-| [p:2125440798909251770] | 2026-11-25 | Current best ideas plus the hash |
+| [p:2125440798909251770] | 2026-11-25 | Best ideas: cash, $QURE, plus the hash |
+| [p:2128364768084029798] | 2026-12-03 | "best to assume" RSA and ECC are "dead going forward": the 2030 cryptography view hardened into a stated assumption (*How the theses moved*) |
+| [p:2128536456587010111] | 2026-12-03 | The latest disclosed book (21% cash), eight days after the 2026-11-25 cash stance; how the two fit is unresolved |
+| [p:2129782252464914602] | 2026-12-07 | Twitch sold by Amazon before the end of 2028, dated and checkable |
 
 ## Open questions
 
-- **The 2023-12-15 compute call.** It resolves around 2026-12 ("inside of three years" [p:1735684126181925351]). The account has since reversed [p:2006512377383240173]; will it address the original call?
-- **The 2026-11-25 hash** [p:2125440798909251770]: what does it commit to? The 2024-01-19 reveal [p:1748224903395025324] suggests a reveal will follow.
+- **The 2023-12-15 compute call.** It resolves around 2026-12-15 ("inside of three years" [p:1735684126181925351]). The account has since reversed [p:2006512377383240173]; no post through 2026-12-07 quotes or links the original call (by command over `posts.jsonl`). Will it?
+- **The 2026-11-25 hash** [p:2125440798909251770]: what does it commit to? The 2024-01-19 reveal [p:1748224903395025324] suggests a reveal will follow; none appears in posts captured through 2026-12-07.
+- **What is the "redacted 32%"?** The 2026-12-03 book [p:2128536456587010111] names $RELY but not $APP, which the 2026-11-04 post put with $RELY at a 35% combined weight [p:2118070900860076241]. Whether $APP is the redacted 32%, the redacted 5%, or sold is not stated.
+- **Which elliptic curves, and what break.** "dead going forward" covers "Elliptical Curve Cryptography" [p:2128364768084029798], but the same night's question names secp256k1 as not broken [p:2128371854478041156], and the next day it posted "P=BQP" [p:2128954743472988282]. Interpretation: "P=BQP" would make the break classical; the account states neither what the break is nor whether it is quantum.
 - **KikiTora, LearnFromHumans, Inheritance.** KikiTora and LearnFromHumans appear together on 2026-01-11 [p:2010234935513325949]; LearnFromHumans is the dataset release on 2026-01-12 [p:2010775288435917290]; the first kept Inheritance mention is 2026-04-15 [p:2044432449581789483]. Rename, product names or new entity?
-- **Book versus stance in November 2026.** A 35% weight in $APP and $RELY [p:2118070900860076241] against "sit out the market in cash" [p:2125440798909251770].
+- **Book versus stance, November to December 2026.** A 35% weight in $APP and $RELY [p:2118070900860076241] and "sit out the market in cash" [p:2125440798909251770], then a book with 21% cash [p:2128536456587010111]. The two readings are under *Positions and predictions* (2026-12-03); the posts do not settle which is right.
 - **Replies to others** are not captured; a replies surface would be needed. History before 2023-07-14 is out of scope, so the account's 2020–2022 claims ("my 2020 BTC mining thesis" [p:1740988663826440483], recession "call from two years ago" [p:1895507995192332508]) are not checked against its posts from those years.
