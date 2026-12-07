@@ -1,10 +1,10 @@
 {
   "handle": "astridwilde",
-  "posts_total": 3238,
-  "own_total": 3238,
+  "posts_total": 3244,
+  "own_total": 3244,
   "window": {
     "oldest": "2023-07-14T02:12:47.101Z",
-    "newest": "2026-12-05T17:02:05.334Z"
+    "newest": "2026-12-07T06:31:56.500Z"
   },
   "runs": [
     {
@@ -116,14 +116,24 @@
       "stops": [
         "posts:reached_since"
       ]
+    },
+    {
+      "run_id": "20261207T070809Z",
+      "status": "ok",
+      "auth": "session",
+      "posts_captured": 15,
+      "since": "2026-12-05",
+      "stops": [
+        "posts:reached_since"
+      ]
     }
   ],
-  "latest_run": "20261206T070755Z",
+  "latest_run": "20261207T070809Z",
   "latest_auth": "session",
   "by_kind": {
-    "post": 831,
-    "quote": 2037,
-    "reply": 370
+    "post": 833,
+    "quote": 2040,
+    "reply": 371
   },
   "by_month": {
     "2023-07": 87,
@@ -164,7 +174,7 @@
     "2026-09": 166,
     "2026-10": 138,
     "2026-11": 213,
-    "2026-12": 31
+    "2026-12": 37
   },
   "by_hour_utc": {
     "10": 24,
@@ -173,21 +183,21 @@
     "13": 80,
     "14": 142,
     "15": 208,
-    "16": 167,
+    "16": 168,
     "17": 198,
     "18": 193,
     "19": 176,
     "20": 176,
     "21": 148,
-    "22": 138,
+    "22": 139,
     "23": 152,
     "00": 148,
     "01": 151,
     "02": 201,
-    "03": 219,
+    "03": 221,
     "04": 203,
     "05": 174,
-    "06": 130,
+    "06": 132,
     "07": 73,
     "08": 39,
     "09": 25
@@ -195,7 +205,7 @@
   "truncated": 0,
   "engagement_median_own": {
     "likes": 24,
-    "views": 2883,
+    "views": 2881,
     "reposts": 2
   },
   "top_mentions": [
@@ -256,6 +266,10 @@
       "n": 2
     },
     {
+      "key": "floguo",
+      "n": 2
+    },
+    {
       "key": "goblinodds",
       "n": 2
     },
@@ -294,16 +308,12 @@
     {
       "key": "pinto03091",
       "n": 2
-    },
-    {
-      "key": "sama",
-      "n": 2
     }
   ],
   "top_reply_targets": [
     {
       "key": "astridwilde",
-      "n": 368
+      "n": 369
     },
     {
       "key": "anthropicai",

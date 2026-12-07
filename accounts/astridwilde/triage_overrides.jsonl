@@ -2130,3 +2130,6 @@
 {"id": "2128494627489566754", "keep": false, "reason": "bare reaction"}
 {"id": "2128477824981856467", "keep": true, "reason": "market position call"}
 {"id": "2129260029106889131", "keep": true, "reason": "endorses quoted position"}
+{"id": "2129826223094374666", "keep": false, "reason": "endorses non-claim"}
+{"id": "2129782252464914602", "keep": true, "reason": "explicit prediction"}
+{"id": "2129620495079493718", "keep": false, "reason": "one-line quip"}
