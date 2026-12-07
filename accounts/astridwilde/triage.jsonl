@@ -1,3 +1,9 @@
+{"id":"2129826223094374666","keep":false,"reason":"judged skip: endorses non-claim"}
+{"id":"2129824030777876850","keep":true,"reason":"auto: substantive length"}
+{"id":"2129782887881076963","keep":true,"reason":"auto: substantive length"}
+{"id":"2129782252464914602","keep":true,"reason":"judged keep: explicit prediction"}
+{"id":"2129702612123652213","keep":true,"reason":"auto: substantive length"}
+{"id":"2129620495079493718","keep":false,"reason":"judged skip: one-line quip"}
 {"id":"2129260029106889131","keep":true,"reason":"judged keep: endorses quoted position"}
 {"id":"2128954743472988282","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2128723573753733497","keep":true,"reason":"judged keep: endorses credit claim"}
