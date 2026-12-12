@@ -1,10 +1,10 @@
 {
   "handle": "astridwilde",
-  "posts_total": 3261,
-  "own_total": 3261,
+  "posts_total": 3269,
+  "own_total": 3269,
   "window": {
     "oldest": "2023-07-14T02:12:47.101Z",
-    "newest": "2026-12-11T05:33:44.144Z"
+    "newest": "2026-12-12T02:34:48.999Z"
   },
   "runs": [
     {
@@ -166,13 +166,23 @@
       "stops": [
         "posts:reached_since"
       ]
+    },
+    {
+      "run_id": "20261212T070804Z",
+      "status": "ok",
+      "auth": "session",
+      "posts_captured": 17,
+      "since": "2026-12-10",
+      "stops": [
+        "posts:reached_since"
+      ]
     }
   ],
-  "latest_run": "20261211T070801Z",
+  "latest_run": "20261212T070804Z",
   "latest_auth": "session",
   "by_kind": {
-    "post": 836,
-    "quote": 2054,
+    "post": 839,
+    "quote": 2059,
     "reply": 371
   },
   "by_month": {
@@ -214,26 +224,26 @@
     "2026-09": 166,
     "2026-10": 138,
     "2026-11": 213,
-    "2026-12": 54
+    "2026-12": 62
   },
   "by_hour_utc": {
     "10": 25,
     "11": 16,
     "12": 57,
     "13": 80,
-    "14": 143,
+    "14": 144,
     "15": 208,
     "16": 168,
     "17": 198,
-    "18": 194,
+    "18": 195,
     "19": 176,
     "20": 177,
-    "21": 149,
+    "21": 151,
     "22": 140,
-    "23": 154,
+    "23": 155,
     "00": 150,
-    "01": 151,
-    "02": 202,
+    "01": 153,
+    "02": 203,
     "03": 221,
     "04": 203,
     "05": 176,
@@ -245,7 +255,7 @@
   "truncated": 0,
   "engagement_median_own": {
     "likes": 24,
-    "views": 2891,
+    "views": 2884,
     "reposts": 2
   },
   "top_mentions": [
@@ -368,7 +378,7 @@
   "top_quoted_authors": [
     {
       "key": "astridwilde",
-      "n": 208
+      "n": 209
     },
     {
       "key": "parmita",
