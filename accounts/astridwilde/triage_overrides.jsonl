@@ -218,7 +218,7 @@
 {"id": "2098595235135930793", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "2098592852850929687", "keep": false, "reason": "joke"}
 {"id": "2098520130099769439", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
-{"id": "2098519288089084346", "keep": true, "reason": "self-disclosure (podcast)"}
+{"id": "2098519288089084346", "keep": false, "reason": "praise of a person; quoted post carries no claim"}
 {"id": "2098490837298725259", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "2098236361174397185", "keep": false, "reason": "reaction"}
 {"id": "2098090957568917814", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
@@ -252,7 +252,7 @@
 {"id": "2094730890308186415", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "2094730419669471594", "keep": true, "reason": "work disclosure"}
 {"id": "2094621021718643001", "keep": false, "reason": "link with reaction only"}
-{"id": "2094621020032553330", "keep": false, "reason": "aphorism"}
+{"id": "2094621020032553330", "keep": true, "reason": "own claim and preference: shared ideas get done by others"}
 {"id": "2094602994813907061", "keep": true, "reason": "research forecast"}
 {"id": "2094505643097137636", "keep": false, "reason": "praise"}
 {"id": "2094266691647942695", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
@@ -787,7 +787,7 @@
 {"id": "1974718004194890185", "keep": true, "reason": "number"}
 {"id": "1974718002257068290", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1974287210070569389", "keep": true, "reason": "research claim"}
-{"id": "1974202771017736668", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
+{"id": "1974202771017736668", "keep": true, "reason": "self-disclosure: the role it was hiring for has been filled"}
 {"id": "1973792501967581328", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1972903007919702278", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1972170758832218499", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
@@ -860,7 +860,7 @@
 {"id": "1948598992298017017", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1948002841853128734", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1947686086056284617", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
-{"id": "1947686084269511038", "keep": true, "reason": "position"}
+{"id": "1947686084269511038", "keep": false, "reason": "pun joke, no claim or position"}
 {"id": "1947671877172007374", "keep": true, "reason": "moral thesis"}
 {"id": "1947090526865645693", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1946778049657377231", "keep": true, "reason": "number"}
@@ -1063,7 +1063,7 @@
 {"id": "1867632438287249846", "keep": true, "reason": "number (performance)"}
 {"id": "1867305811414069598", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1866148516441075761", "keep": true, "reason": "timing claim"}
-{"id": "1865848070769987746", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
+{"id": "1865848070769987746", "keep": true, "reason": "own forecast: @techbrospod will outperform"}
 {"id": "1865437694937223597", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1865415840150978918", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1862280330985841022", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
@@ -1203,7 +1203,7 @@
 {"id": "1691118223050301440", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1690392692667346945", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1690077010742353920", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
-{"id": "1689490793340481536", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
+{"id": "1689490793340481536", "keep": true, "reason": "endorsement:position (the quoted Defend the Guard Act)"}
 {"id": "1688366675115347970", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1687595651658563584", "keep": true, "reason": "endorsement:claim (endorses @ODELL's earlier call, not the quoted Dexerto report)"}
 {"id": "1686819732216074240", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
@@ -1390,7 +1390,7 @@
 {"id": "1895892941513900283", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1896424078233509896", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1897870119386136650", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "1897905708655366632", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "1897905708655366632", "keep": true, "reason": "own claim: anxiety and fear have distinct scents"}
 {"id": "1898785914869952641", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1899939309014442147", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1901865875277549943", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1504,11 +1504,11 @@
 {"id": "1950038524478075217", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1951137688008139033", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1951879513769734646", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "1952818361295143183", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "1952818361295143183", "keep": true, "reason": "own disclosure: trading $FGF"}
 {"id": "1953185290912489743", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1953456340187177169", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "1953646010389213521", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "1953668457368891837", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "1953646010389213521", "keep": true, "reason": "own position: a breakup fee for wasting her time"}
+{"id": "1953668457368891837", "keep": true, "reason": "endorsement:position (its own breakup-fee position, self-quote)"}
 {"id": "1954406077312979190", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1954996346206966019", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1955356104399130749", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1557,7 +1557,7 @@
 {"id": "1971250746298597629", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1971315706039066794", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1971423096633725058", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "1971438054029263088", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "1971438054029263088", "keep": true, "reason": "own claim and disclosure: fourth group it knows to implement sparse hierarchical or logarithmic attention"}
 {"id": "1971633957906403803", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1972013567131156860", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1972067835766874540", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1583,7 +1583,7 @@
 {"id": "1983839694132760707", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1983966664908849458", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1984390687710986467", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "1985384423815332053", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "1985384423815332053", "keep": true, "reason": "own market observation with ticker and number ($XBI -3.5%)"}
 {"id": "1985503335122956497", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1985740522762485830", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1986115915046658371", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1717,7 +1717,7 @@
 {"id": "2026425887823114431", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2026427316818309417", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2026525299849179542", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "2027162706164482490", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "2027162706164482490", "keep": true, "reason": "own stance with a number: trusts Anthropic 30% more after its Department of War statement"}
 {"id": "2027409920262549676", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2027619595977429413", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2027873330548842801", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1767,7 +1767,7 @@
 {"id": "2046955517843833123", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2047075835115610400", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2047523154688643183", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "2047777939157397946", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "2047777939157397946", "keep": true, "reason": "own disclosure: does not own $MXL"}
 {"id": "2047817309478375434", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2049663443536658453", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2049686903537222138", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1775,7 +1775,7 @@
 {"id": "2051188266385412434", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2051484006525673914", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2051927437622264255", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "2052230853019996325", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "2052230853019996325", "keep": true, "reason": "own position: none of us own enough $APP"}
 {"id": "2052538917564604418", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2052556360097972508", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2052571677704470678", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1922,7 +1922,7 @@
 {"id": "1998651513187741780", "keep": true, "reason": "self-disclosure in few words (purpose: eliminate work)"}
 {"id": "2016546451879526861", "keep": true, "reason": "endorsement:claim"}
 {"id": "2017067840260755948", "keep": true, "reason": "own position in few words (still undervalued)"}
-{"id": "2026049135925948422", "keep": true, "reason": "rejection:claim"}
+{"id": "2026049135925948422", "keep": true, "reason": "rejection:position (mocks Anthropic's distillation complaint; does not dispute the facts)"}
 {"id": "2046736290335568178", "keep": true, "reason": "own position in few words (Anthropic still undervalued at $1.05T)"}
 {"id": "2057137109497176365", "keep": true, "reason": "endorsement:claim"}
 {"id": "2115235119292469400", "keep": true, "reason": "own advice with a link"}
@@ -2108,7 +2108,7 @@
 {"id": "2127907484983783446", "keep": false, "reason": "reaction to news"}
 {"id": "2127898967811960981", "keep": false, "reason": "reaction"}
 {"id": "2127835563772481608", "keep": true, "reason": "endorses AWS forecast"}
-{"id": "2127823423237939458", "keep": true, "reason": "endorses robotics claim"}
+{"id": "2127823423237939458", "keep": false, "reason": "stock filler phrase on a quoted announcement"}
 {"id": "2127809691535442245", "keep": false, "reason": "no own words"}
 {"id": "2127553113796313125", "keep": false, "reason": "reaction to a quoted report; endorses no forecast, claim or position"}
 {"id": "2127515628726890879", "keep": false, "reason": "reaction"}
@@ -2148,31 +2148,36 @@
 {"id": "2130035861836443959", "keep": false, "reason": "bare reaction, anecdote"}
 {"id": "2130467013013418340", "keep": true, "reason": "endorses biotech claim"}
 {"id": "2130464725028962589", "keep": false, "reason": "meme reaction"}
-{"id": "2130809070689083646", "keep": false, "reason": "quip, no position"}
+{"id": "2130809070689083646", "keep": true, "reason": "rejection:claim (scare-quotes _varunnair's 'dead' egocentric data; states its own position as a data buyer)"}
 {"id": "2130678400415371556", "keep": true, "reason": "own view on coding"}
-{"id": "2131099802800914486", "keep": false, "reason": "greeting quip, no position"}
-{"id": "2131565288340726162", "keep": true, "reason": "own aphorism"}
+{"id": "2131099802800914486", "keep": true, "reason": "own claim: Softbank and Oracle CDS charts as a market warning"}
+{"id": "2131565288340726162", "keep": false, "reason": "aphorism, no claim, position or disclosure"}
 {"id": "2131562778255319098", "keep": false, "reason": "bare quote, no comment"}
-{"id": "2131529597133136322", "keep": true, "reason": "own claim"}
+{"id": "2131529597133136322", "keep": false, "reason": "joke, no claim or position"}
 {"id": "2131508394309906555", "keep": false, "reason": "personal endorsement"}
 {"id": "2131506775912554541", "keep": false, "reason": "motto, no content"}
-{"id": "2131389607963242776", "keep": true, "reason": "own aphorism"}
+{"id": "2131389607963242776", "keep": false, "reason": "aphorism, no claim, position or disclosure"}
 {"id": "2133999483885391987", "keep": false, "reason": "bare reaction"}
 {"id": "2133998082518061197", "keep": false, "reason": "bare reaction"}
 {"id": "2133771858600468543", "keep": false, "reason": "bare reaction"}
-{"id": "2133746712850387205", "keep": true, "reason": "endorses forecast"}
+{"id": "2133746712850387205", "keep": true, "reason": "endorsement:claim"}
 {"id": "2133684765547241662", "keep": false, "reason": "bare reaction"}
 {"id": "2133624433164292137", "keep": false, "reason": "bare reaction"}
 {"id": "2133407712839102831", "keep": false, "reason": "bare reaction"}
 {"id": "2133309295794205026", "keep": false, "reason": "bare reaction"}
 {"id": "2133271133378204044", "keep": false, "reason": "bare reaction"}
 {"id": "2133266601718042753", "keep": true, "reason": "own claim, VC analogy"}
-{"id": "2133121477188997549", "keep": true, "reason": "own aphorism"}
+{"id": "2133121477188997549", "keep": false, "reason": "aphorism, no claim, position or disclosure"}
 {"id": "2133119972725699037", "keep": false, "reason": "bare reaction"}
 {"id": "2133083806274146533", "keep": false, "reason": "bare reaction"}
 {"id": "2133033790977315083", "keep": true, "reason": "own claim, shortage"}
 {"id": "2132929714616778758", "keep": false, "reason": "bare reaction"}
 {"id": "2132578242465079425", "keep": false, "reason": "bare reaction"}
-{"id": "2132569872257384914", "keep": true, "reason": "endorses quoted claim"}
+{"id": "2132569872257384914", "keep": true, "reason": "own claim: RL task prices above the quoted range"}
 {"id": "2132302086025134421", "keep": false, "reason": "bare reaction"}
 {"id": "2132068693651943499", "keep": true, "reason": "own claim, vibecoding"}
+{"id": "2133241220570951752", "keep": false, "reason": "song lyrics in reply to a joke about the account, no claim"}
+{"id": "2132730399835271359", "keep": false, "reason": "engagement bait (tag-a-friend request)"}
+{"id": "2132731396288553323", "keep": false, "reason": "praise of a person, no claim or position"}
+{"id": "2132662604694954164", "keep": false, "reason": "anecdote about picking up a quoted phrase, no claim"}
+{"id": "2133383581863121266", "keep": false, "reason": "joke, no claim or position"}
