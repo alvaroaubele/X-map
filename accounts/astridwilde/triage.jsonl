@@ -1,15 +1,15 @@
 {"id":"2131578487958090018","keep":false,"reason":"auto: stock filler phrase"}
-{"id":"2131565288340726162","keep":true,"reason":"judged keep: own aphorism"}
+{"id":"2131565288340726162","keep":false,"reason":"judged skip: aphorism, no claim, position or disclosure"}
 {"id":"2131562778255319098","keep":false,"reason":"judged skip: bare quote, no comment"}
-{"id":"2131529597133136322","keep":true,"reason":"judged keep: own claim"}
+{"id":"2131529597133136322","keep":false,"reason":"judged skip: joke, no claim or position"}
 {"id":"2131508394309906555","keep":false,"reason":"judged skip: personal endorsement"}
 {"id":"2131506775912554541","keep":false,"reason":"judged skip: motto, no content"}
 {"id":"2131456339285307687","keep":true,"reason":"auto: substantive length"}
-{"id":"2131389607963242776","keep":true,"reason":"judged keep: own aphorism"}
+{"id":"2131389607963242776","keep":false,"reason":"judged skip: aphorism, no claim, position or disclosure"}
 {"id":"2131261126554104265","keep":true,"reason":"auto: substantive length"}
-{"id":"2131099802800914486","keep":false,"reason":"judged skip: greeting quip, no position"}
+{"id":"2131099802800914486","keep":true,"reason":"judged keep: own claim: Softbank and Oracle CDS charts as a market warning"}
 {"id":"2130912908800643404","keep":true,"reason":"auto: substantive length"}
-{"id":"2130809070689083646","keep":false,"reason":"judged skip: quip, no position"}
+{"id":"2130809070689083646","keep":true,"reason":"judged keep: rejection:claim (scare-quotes _varunnair's 'dead' egocentric data; states its own position as a data buyer)"}
 {"id":"2130786485746139261","keep":true,"reason":"auto: substantive length"}
 {"id":"2130678400415371556","keep":true,"reason":"judged keep: own view on coding"}
 {"id":"2130576042746417422","keep":true,"reason":"auto: substantive length"}
@@ -1234,7 +1234,7 @@
 {"id":"2027409920262549676","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2027409136351326229","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2027241719247622521","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2027162706164482490","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id":"2027162706164482490","keep":true,"reason":"judged keep: own stance with a number: trusts Anthropic 30% more after its Department of War statement"}
 {"id":"2027161725259419958","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2027150440555856281","keep":true,"reason":"auto: substantive length"}
 {"id":"2027120081797550269","keep":true,"reason":"auto: substantive length"}
@@ -1253,7 +1253,7 @@
 {"id":"2026164904647110923","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2026148767133741323","keep":true,"reason":"auto: substantive length"}
 {"id":"2026090287081337040","keep":true,"reason":"judged keep: research claim"}
-{"id":"2026049135925948422","keep":true,"reason":"judged keep: rejection:claim"}
+{"id":"2026049135925948422","keep":true,"reason":"judged keep: rejection:position (mocks Anthropic's distillation complaint; does not dispute the facts)"}
 {"id":"2026038771557490735","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2025801898318786773","keep":true,"reason":"auto: substantive length"}
 {"id":"2025801127149838456","keep":true,"reason":"auto: substantive length"}
@@ -1838,7 +1838,7 @@
 {"id":"1974325838117318737","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1974287210070569389","keep":true,"reason":"judged keep: research claim"}
 {"id":"1974286836316147970","keep":true,"reason":"auto: substantive length"}
-{"id":"1974202771017736668","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
+{"id":"1974202771017736668","keep":true,"reason":"judged keep: self-disclosure: the role it was hiring for has been filled"}
 {"id":"1974155702097907967","keep":false,"reason":"auto: stock filler phrase"}
 {"id":"1973985166877208905","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1973976661113909637","keep":true,"reason":"auto: substantive length"}
@@ -3152,7 +3152,7 @@
 {"id":"1689532613290262528","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id":"1689530373771075584","keep":true,"reason":"auto: ticker"}
 {"id":"1689518685545975813","keep":true,"reason":"auto: ticker"}
-{"id":"1689490793340481536","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
+{"id":"1689490793340481536","keep":true,"reason":"judged keep: endorsement:position (the quoted Defend the Guard Act)"}
 {"id":"1689476044678696963","keep":true,"reason":"auto: ticker"}
 {"id":"1688713083211161600","keep":true,"reason":"auto: substantive length"}
 {"id":"1688563957848743936","keep":true,"reason":"auto: ticker"}

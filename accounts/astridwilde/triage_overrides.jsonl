@@ -787,7 +787,7 @@
 {"id": "1974718004194890185", "keep": true, "reason": "number"}
 {"id": "1974718002257068290", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1974287210070569389", "keep": true, "reason": "research claim"}
-{"id": "1974202771017736668", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
+{"id": "1974202771017736668", "keep": true, "reason": "self-disclosure: the role it was hiring for has been filled"}
 {"id": "1973792501967581328", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1972903007919702278", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1972170758832218499", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
@@ -1203,7 +1203,7 @@
 {"id": "1691118223050301440", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1690392692667346945", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1690077010742353920", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
-{"id": "1689490793340481536", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
+{"id": "1689490793340481536", "keep": true, "reason": "endorsement:position (the quoted Defend the Guard Act)"}
 {"id": "1688366675115347970", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1687595651658563584", "keep": true, "reason": "endorsement:claim (endorses @ODELL's earlier call, not the quoted Dexerto report)"}
 {"id": "1686819732216074240", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
@@ -1717,7 +1717,7 @@
 {"id": "2026425887823114431", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2026427316818309417", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2026525299849179542", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "2027162706164482490", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "2027162706164482490", "keep": true, "reason": "own stance with a number: trusts Anthropic 30% more after its Department of War statement"}
 {"id": "2027409920262549676", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2027619595977429413", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2027873330548842801", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1922,7 +1922,7 @@
 {"id": "1998651513187741780", "keep": true, "reason": "self-disclosure in few words (purpose: eliminate work)"}
 {"id": "2016546451879526861", "keep": true, "reason": "endorsement:claim"}
 {"id": "2017067840260755948", "keep": true, "reason": "own position in few words (still undervalued)"}
-{"id": "2026049135925948422", "keep": true, "reason": "rejection:claim"}
+{"id": "2026049135925948422", "keep": true, "reason": "rejection:position (mocks Anthropic's distillation complaint; does not dispute the facts)"}
 {"id": "2046736290335568178", "keep": true, "reason": "own position in few words (Anthropic still undervalued at $1.05T)"}
 {"id": "2057137109497176365", "keep": true, "reason": "endorsement:claim"}
 {"id": "2115235119292469400", "keep": true, "reason": "own advice with a link"}
@@ -2148,12 +2148,12 @@
 {"id": "2130035861836443959", "keep": false, "reason": "bare reaction, anecdote"}
 {"id": "2130467013013418340", "keep": true, "reason": "endorses biotech claim"}
 {"id": "2130464725028962589", "keep": false, "reason": "meme reaction"}
-{"id": "2130809070689083646", "keep": false, "reason": "quip, no position"}
+{"id": "2130809070689083646", "keep": true, "reason": "rejection:claim (scare-quotes _varunnair's 'dead' egocentric data; states its own position as a data buyer)"}
 {"id": "2130678400415371556", "keep": true, "reason": "own view on coding"}
-{"id": "2131099802800914486", "keep": false, "reason": "greeting quip, no position"}
-{"id": "2131565288340726162", "keep": true, "reason": "own aphorism"}
+{"id": "2131099802800914486", "keep": true, "reason": "own claim: Softbank and Oracle CDS charts as a market warning"}
+{"id": "2131565288340726162", "keep": false, "reason": "aphorism, no claim, position or disclosure"}
 {"id": "2131562778255319098", "keep": false, "reason": "bare quote, no comment"}
-{"id": "2131529597133136322", "keep": true, "reason": "own claim"}
+{"id": "2131529597133136322", "keep": false, "reason": "joke, no claim or position"}
 {"id": "2131508394309906555", "keep": false, "reason": "personal endorsement"}
 {"id": "2131506775912554541", "keep": false, "reason": "motto, no content"}
-{"id": "2131389607963242776", "keep": true, "reason": "own aphorism"}
+{"id": "2131389607963242776", "keep": false, "reason": "aphorism, no claim, position or disclosure"}
