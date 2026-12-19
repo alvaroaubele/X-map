@@ -1,3 +1,40 @@
+{"id":"2134085244496282006","keep":true,"reason":"auto: ticker"}
+{"id":"2133999483885391987","keep":false,"reason":"judged skip: reaction, no content"}
+{"id":"2133998082518061197","keep":false,"reason":"judged skip: reaction, no content"}
+{"id":"2133974280111292597","keep":true,"reason":"auto: substantive length"}
+{"id":"2133777711541981453","keep":true,"reason":"auto: substantive length"}
+{"id":"2133771858600468543","keep":false,"reason":"judged skip: reaction, no content"}
+{"id":"2133746712850387205","keep":true,"reason":"judged keep: endorses quoted forecast"}
+{"id":"2133707519155650914","keep":false,"reason":"auto: stock filler phrase"}
+{"id":"2133684765547241662","keep":false,"reason":"judged skip: reaction, no content"}
+{"id":"2133657818310086749","keep":false,"reason":"auto: stock filler phrase"}
+{"id":"2133624433164292137","keep":false,"reason":"judged skip: reaction, no content"}
+{"id":"2133407712839102831","keep":false,"reason":"judged skip: reaction, no content"}
+{"id":"2133383581863121266","keep":true,"reason":"auto: substantive length"}
+{"id":"2133309295794205026","keep":false,"reason":"judged skip: reaction, no content"}
+{"id":"2133280194383462684","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2133271133378204044","keep":false,"reason":"judged skip: reaction, no content"}
+{"id":"2133267785665134803","keep":true,"reason":"auto: substantive length"}
+{"id":"2133266601718042753","keep":true,"reason":"judged keep: own claim on VCs"}
+{"id":"2133241220570951752","keep":true,"reason":"auto: substantive length"}
+{"id":"2133121477188997549","keep":false,"reason":"judged skip: reaction, no content"}
+{"id":"2133119972725699037","keep":false,"reason":"judged skip: reaction, no content"}
+{"id":"2133083806274146533","keep":false,"reason":"judged skip: reaction, no content"}
+{"id":"2133070172990968153","keep":true,"reason":"auto: substantive length"}
+{"id":"2133033790977315083","keep":true,"reason":"judged keep: disputes quoted forecast"}
+{"id":"2132929714616778758","keep":false,"reason":"judged skip: reaction, no content"}
+{"id":"2132920875481776553","keep":true,"reason":"auto: substantive length"}
+{"id":"2132731396288553323","keep":true,"reason":"auto: substantive length"}
+{"id":"2132730399835271359","keep":true,"reason":"auto: substantive length"}
+{"id":"2132681094164337033","keep":true,"reason":"auto: substantive length"}
+{"id":"2132677891351793830","keep":true,"reason":"auto: ticker"}
+{"id":"2132662604694954164","keep":true,"reason":"auto: substantive length"}
+{"id":"2132578242465079425","keep":false,"reason":"judged skip: reaction, no content"}
+{"id":"2132569872257384914","keep":true,"reason":"judged keep: endorses quoted claim"}
+{"id":"2132370939191165281","keep":true,"reason":"auto: substantive length"}
+{"id":"2132369757861212346","keep":true,"reason":"auto: substantive length"}
+{"id":"2132302086025134421","keep":false,"reason":"judged skip: reaction, no content"}
+{"id":"2132068693651943499","keep":true,"reason":"judged keep: own claim, Rubicon"}
 {"id":"2131578487958090018","keep":false,"reason":"auto: stock filler phrase"}
 {"id":"2131565288340726162","keep":true,"reason":"judged keep: own aphorism"}
 {"id":"2131562778255319098","keep":false,"reason":"judged skip: bare quote, no comment"}
