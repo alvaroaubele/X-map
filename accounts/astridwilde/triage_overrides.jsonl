@@ -2157,22 +2157,22 @@
 {"id": "2131508394309906555", "keep": false, "reason": "personal endorsement"}
 {"id": "2131506775912554541", "keep": false, "reason": "motto, no content"}
 {"id": "2131389607963242776", "keep": true, "reason": "own aphorism"}
-{"id": "2133999483885391987", "keep": false, "reason": "no content"}
+{"id": "2133999483885391987", "keep": false, "reason": "bare reaction"}
 {"id": "2133998082518061197", "keep": false, "reason": "bare reaction"}
-{"id": "2133771858600468543", "keep": false, "reason": "one-line quip"}
-{"id": "2133746712850387205", "keep": true, "reason": "forecast endorsement"}
+{"id": "2133771858600468543", "keep": false, "reason": "bare reaction"}
+{"id": "2133746712850387205", "keep": true, "reason": "endorses forecast"}
 {"id": "2133684765547241662", "keep": false, "reason": "bare reaction"}
 {"id": "2133624433164292137", "keep": false, "reason": "bare reaction"}
 {"id": "2133407712839102831", "keep": false, "reason": "bare reaction"}
-{"id": "2133309295794205026", "keep": true, "reason": "position on Anna's Archive"}
-{"id": "2133271133378204044", "keep": true, "reason": "own slogan"}
-{"id": "2133266601718042753", "keep": true, "reason": "own observation"}
+{"id": "2133309295794205026", "keep": false, "reason": "bare reaction"}
+{"id": "2133271133378204044", "keep": false, "reason": "bare reaction"}
+{"id": "2133266601718042753", "keep": true, "reason": "own claim, VC analogy"}
 {"id": "2133121477188997549", "keep": true, "reason": "own aphorism"}
 {"id": "2133119972725699037", "keep": false, "reason": "bare reaction"}
-{"id": "2133083806274146533", "keep": false, "reason": "quip, no content"}
-{"id": "2133033790977315083", "keep": true, "reason": "claim on shortage"}
+{"id": "2133083806274146533", "keep": false, "reason": "bare reaction"}
+{"id": "2133033790977315083", "keep": true, "reason": "own claim, shortage"}
 {"id": "2132929714616778758", "keep": false, "reason": "bare reaction"}
-{"id": "2132578242465079425", "keep": false, "reason": "quip, no content"}
-{"id": "2132569872257384914", "keep": false, "reason": "one-word agreement"}
-{"id": "2132302086025134421", "keep": false, "reason": "bare praise"}
-{"id": "2132068693651943499", "keep": true, "reason": "own claim, Rubicon"}
+{"id": "2132578242465079425", "keep": false, "reason": "bare reaction"}
+{"id": "2132569872257384914", "keep": true, "reason": "endorses quoted claim"}
+{"id": "2132302086025134421", "keep": false, "reason": "bare reaction"}
+{"id": "2132068693651943499", "keep": true, "reason": "own claim, vibecoding"}
