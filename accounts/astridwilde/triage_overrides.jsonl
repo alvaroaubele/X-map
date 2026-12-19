@@ -2181,3 +2181,6 @@
 {"id": "2132731396288553323", "keep": false, "reason": "praise of a person, no claim or position"}
 {"id": "2132662604694954164", "keep": false, "reason": "anecdote about picking up a quoted phrase, no claim"}
 {"id": "2133383581863121266", "keep": false, "reason": "joke, no claim or position"}
+{"id": "2134144427748954617", "keep": true, "reason": "stance on two labs"}
+{"id": "2134118558053671357", "keep": true, "reason": "reacts to Anthropic claim"}
+{"id": "2134100948062707974", "keep": false, "reason": "bare praise, no claim"}
