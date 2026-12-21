@@ -2187,3 +2187,7 @@
 {"id": "2134515031547187655", "keep": true, "reason": "endorses quoted claim"}
 {"id": "2134406213148492131", "keep": false, "reason": "joke, no content"}
 {"id": "2134373955591086084", "keep": true, "reason": "endorses quoted result"}
+{"id": "2134847993543291144", "keep": true, "reason": "stated view on person"}
+{"id": "2134782991243305363", "keep": true, "reason": "position on AI"}
+{"id": "2134767923021627417", "keep": false, "reason": "banter, no content"}
+{"id": "2134749179721503148", "keep": false, "reason": "personal remark"}
