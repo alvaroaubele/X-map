@@ -1,23 +1,23 @@
-{"id":"2134847993543291144","keep":true,"reason":"judged keep: stated view on person"}
+{"id":"2134847993543291144","keep":false,"reason":"judged skip: praise of the quoted author peter_mantas's sector record (interpretation), skipped like earlier track-record praise"}
 {"id":"2134832493220200778","keep":true,"reason":"auto: substantive length"}
 {"id":"2134820832140791945","keep":true,"reason":"auto: substantive length"}
-{"id":"2134790064425308229","keep":true,"reason":"auto: substantive length"}
-{"id":"2134782991243305363","keep":true,"reason":"judged keep: position on AI"}
+{"id":"2134790064425308229","keep":false,"reason":"judged skip: well-wish joke, no claim or position"}
+{"id":"2134782991243305363","keep":true,"reason":"judged keep: endorsement:position (marksoares: reject the future Anthropic wants; quoted media not interpreted)"}
 {"id":"2134767923021627417","keep":false,"reason":"judged skip: banter, no content"}
 {"id":"2134753696978436212","keep":false,"reason":"auto: stock filler phrase"}
-{"id":"2134749549235515402","keep":true,"reason":"auto: substantive length"}
-{"id":"2134749179721503148","keep":false,"reason":"judged skip: personal remark"}
+{"id":"2134749549235515402","keep":false,"reason":"judged skip: well-wish on a quoted post, no claim or position"}
+{"id":"2134749179721503148","keep":true,"reason":"judged keep: endorsement:position (praise of Grimezsz for her post rejecting kraigadams's claim that AI music will replace human music)"}
 {"id":"2134729769929617534","keep":true,"reason":"auto: substantive length"}
-{"id":"2134515031547187655","keep":true,"reason":"judged keep: endorses quoted claim"}
+{"id":"2134515031547187655","keep":true,"reason":"judged keep: endorsement:claim (fitzyOG's account of the busted CryptoPunks contract)"}
 {"id":"2134479522687013283","keep":true,"reason":"auto: substantive length"}
 {"id":"2134412151771312601","keep":true,"reason":"auto: substantive length"}
 {"id":"2134406213148492131","keep":false,"reason":"judged skip: joke, no content"}
 {"id":"2134405040156864908","keep":true,"reason":"auto: substantive length"}
-{"id":"2134378896556691927","keep":true,"reason":"auto: substantive length"}
-{"id":"2134373955591086084","keep":true,"reason":"judged keep: endorses quoted result"}
-{"id":"2134151490117996600","keep":true,"reason":"auto: substantive length"}
-{"id":"2134144427748954617","keep":true,"reason":"judged keep: stance on two labs"}
-{"id":"2134118558053671357","keep":true,"reason":"judged keep: reacts to Anthropic claim"}
+{"id":"2134378896556691927","keep":false,"reason":"judged skip: engagement question (asks followers about a film)"}
+{"id":"2134373955591086084","keep":false,"reason":"judged skip: stock phrase \"you absolutely love to see it\" alone; skipped like the other 25 posts whose own text is that phrase"}
+{"id":"2134151490117996600","keep":false,"reason":"judged skip: engagement bait (asks followers to nominate accounts)"}
+{"id":"2134144427748954617","keep":true,"reason":"judged keep: own stance on two labs (Thinking Machines, Anthropic)"}
+{"id":"2134118558053671357","keep":true,"reason":"judged keep: rejection:position (dismay at Anthropic's reported R&D guards; does not dispute the report)"}
 {"id":"2134100948062707974","keep":false,"reason":"judged skip: bare praise, no claim"}
 {"id":"2134085244496282006","keep":true,"reason":"auto: ticker"}
 {"id":"2133999483885391987","keep":false,"reason":"judged skip: bare reaction"}
@@ -678,7 +678,7 @@
 {"id":"2090142735890301080","keep":true,"reason":"judged keep: claim (Precigenetics)"}
 {"id":"2090088625195356241","keep":true,"reason":"auto: ticker"}
 {"id":"2090064092899967120","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2089979893891354922","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
+{"id":"2089979893891354922","keep":true,"reason":"judged keep: own position in few words (advice to own SK Hynix, on Sino_Market's buyback report)"}
 {"id":"2089958782889754741","keep":true,"reason":"auto: substantive length"}
 {"id":"2089909101946167303","keep":false,"reason":"judged skip: joke"}
 {"id":"2089880838578360798","keep":false,"reason":"judged skip: praise"}
@@ -848,7 +848,7 @@
 {"id":"2077160090155761975","keep":true,"reason":"judged keep: capability claim"}
 {"id":"2077159170210726342","keep":true,"reason":"auto: substantive length"}
 {"id":"2077158749186531755","keep":true,"reason":"judged keep: position (CXMT IPO)"}
-{"id":"2077098145381748916","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id":"2077098145381748916","keep":true,"reason":"judged keep: claim: rates Precigenetics's technology as probably the most important in cellular biology of its lifetime"}
 {"id":"2077022166382715075","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2076905302155461064","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2076898755245449577","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -1014,7 +1014,7 @@
 {"id":"2057982611897926122","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2057880970267951578","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2057678653644062963","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2057485533128065052","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id":"2057485533128065052","keep":true,"reason":"judged keep: claim: hiring between AI labs (Mike Rabbat poaching talent, on HenaffMikael leaving Meta for amilabs)"}
 {"id":"2057471177376108621","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2057455543476973951","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2057345547313590362","keep":true,"reason":"judged keep: claim (SpaceX launch)"}
@@ -1442,7 +1442,7 @@
 {"id":"2016148820665761985","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2016065482445729860","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id":"2016050066189123732","keep":true,"reason":"auto: substantive length"}
-{"id":"2015973351903350909","keep":true,"reason":"judged keep: self-disclosure"}
+{"id":"2015973351903350909","keep":false,"reason":"judged skip: joke reaction; the claim that followers buy what it posts is samswoora's, no claim or disclosure of its own"}
 {"id":"2015909345385709581","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2015504757897810379","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2015469171723878596","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -1567,7 +1567,7 @@
 {"id":"2005022758976323679","keep":true,"reason":"auto: substantive length"}
 {"id":"2004743301015241083","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2004743298783789186","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id":"2004484449950646503","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
+{"id":"2004484449950646503","keep":true,"reason":"judged keep: own position in few words (advice to own SK Hynix, on jukan05's HBM4 report)"}
 {"id":"2004474753198014572","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2004300931496825129","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2004271802005258354","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1649,7 +1649,7 @@
 {"id":"1998135567750705348","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1997881015814279369","keep":true,"reason":"auto: substantive length"}
 {"id":"1997745625006489887","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id":"1997726312446996874","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id":"1997726312446996874","keep":true,"reason":"judged keep: own claim with numbers: 8/12 on the Putnam was thought unrealistic two years earlier (on CarinaLHong's AxiomProver result)"}
 {"id":"1997592162725511274","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1997501877366452722","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id":"1997501248564785603","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -1957,7 +1957,7 @@
 {"id":"1966968678177747403","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1966967711982121467","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1966895263077081204","keep":true,"reason":"auto: substantive length"}
-{"id":"1966718408759930970","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
+{"id":"1966718408759930970","keep":true,"reason":"judged keep: own position in few words (advice to own $HROW, on Michigan_Value's Q3 2025 sales data)"}
 {"id":"1966666000968912985","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1966657044938649659","keep":true,"reason":"auto: substantive length"}
 {"id":"1966473147240390705","keep":true,"reason":"judged keep: self-disclosure and claim (piano visualization)"}
@@ -2303,7 +2303,7 @@
 {"id":"1915399732182343710","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id":"1915398648780968389","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1915386019551338645","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id":"1915250237511544927","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id":"1915250237511544927","keep":true,"reason":"judged keep: endorsement:claim (presents JakeOrthwein's quoted post, a picture not interpreted, as how it thinks about designing UX; adds that @amicusadastra is correct that UX is at root cultural engineering)"}
 {"id":"1915233949217071399","keep":true,"reason":"auto: substantive length"}
 {"id":"1915071988235653297","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1914909619169919300","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -2320,7 +2320,7 @@
 {"id":"1914011540191412416","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id":"1913418472627064970","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1913259797904085377","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"1912967391052763228","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id":"1912967391052763228","keep":true,"reason":"judged keep: own claim in its own thread: against central planning, citing Coase"}
 {"id":"1912966876386500827","keep":true,"reason":"auto: substantive length"}
 {"id":"1911863925236502914","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1911863923244208520","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}

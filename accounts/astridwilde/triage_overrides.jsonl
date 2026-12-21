@@ -279,7 +279,7 @@
 {"id": "2090274559224320451", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "2090142735890301080", "keep": true, "reason": "claim (Precigenetics)"}
 {"id": "2090064092899967120", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
-{"id": "2089979893891354922", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
+{"id": "2089979893891354922", "keep": true, "reason": "own position in few words (advice to own SK Hynix, on Sino_Market's buyback report)"}
 {"id": "2089909101946167303", "keep": false, "reason": "joke"}
 {"id": "2089880838578360798", "keep": false, "reason": "praise"}
 {"id": "2089788983073202528", "keep": false, "reason": "referral"}
@@ -596,7 +596,7 @@
 {"id": "2016628792928981345", "keep": true, "reason": "position (AI capex spenders, 5 years)"}
 {"id": "2016371547670511883", "keep": true, "reason": "research claim"}
 {"id": "2016282881480646874", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
-{"id": "2015973351903350909", "keep": true, "reason": "self-disclosure"}
+{"id": "2015973351903350909", "keep": false, "reason": "joke reaction; the claim that followers buy what it posts is samswoora's, no claim or disclosure of its own"}
 {"id": "2015469171723878596", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "2015152001827610737", "keep": true, "reason": "political position"}
 {"id": "2015120932088816047", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
@@ -652,7 +652,7 @@
 {"id": "2005365901831684401", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "2005074792635154679", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "2004743301015241083", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
-{"id": "2004484449950646503", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
+{"id": "2004484449950646503", "keep": true, "reason": "own position in few words (advice to own SK Hynix, on jukan05's HBM4 report)"}
 {"id": "2004474753198014572", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "2004300931496825129", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "2003976180962341214", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
@@ -811,7 +811,7 @@
 {"id": "1967047418954084605", "keep": true, "reason": "claim"}
 {"id": "1967036806404468860", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1966986128030158862", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
-{"id": "1966718408759930970", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
+{"id": "1966718408759930970", "keep": true, "reason": "own position in few words (advice to own $HROW, on Michigan_Value's Q3 2025 sales data)"}
 {"id": "1966275916176437292", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1966204172187185456", "keep": true, "reason": "performance (+8%)"}
 {"id": "1966135125290398179", "keep": true, "reason": "self-disclosure (cash position)"}
@@ -1423,13 +1423,13 @@
 {"id": "1910902478058729475", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1910902991093457074", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1911119128582341034", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "1912967391052763228", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "1912967391052763228", "keep": true, "reason": "own claim in its own thread: against central planning, citing Coase"}
 {"id": "1913418472627064970", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1914174769194516966", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1914529707112218782", "keep": true, "reason": "self-disclosure and claim from its voice-teaching method (thread under 1914529317306212423)"}
 {"id": "1914839079507910877", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1914909619169919300", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "1915250237511544927", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "1915250237511544927", "keep": true, "reason": "endorsement:claim (presents JakeOrthwein's quoted post, a picture not interpreted, as how it thinks about designing UX; adds that @amicusadastra is correct that UX is at root cultural engineering)"}
 {"id": "1915386019551338645", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1915398648780968389", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1915491540811866172", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1624,7 +1624,7 @@
 {"id": "1996750071195750651", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1997053326966551036", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1997592162725511274", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "1997726312446996874", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "1997726312446996874", "keep": true, "reason": "own claim with numbers: 8/12 on the Putnam was thought unrealistic two years earlier (on CarinaLHong's AxiomProver result)"}
 {"id": "1997745625006489887", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1998135567750705348", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1998556346334220292", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1790,7 +1790,7 @@
 {"id": "2056604886603796748", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2057455543476973951", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2057471177376108621", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "2057485533128065052", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "2057485533128065052", "keep": true, "reason": "claim: hiring between AI labs (Mike Rabbat poaching talent, on HenaffMikael leaving Meta for amilabs)"}
 {"id": "2057880970267951578", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2057982611897926122", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2058359562428887455", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1830,7 +1830,7 @@
 {"id": "2076519376833093889", "keep": true, "reason": "own claim: data as the layer under AI and applications"}
 {"id": "2076905302155461064", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2077022166382715075", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "2077098145381748916", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "2077098145381748916", "keep": true, "reason": "claim: rates Precigenetics's technology as probably the most important in cellular biology of its lifetime"}
 {"id": "2077461012958343303", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2077975775580708940", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2078328695274791365", "keep": true, "reason": "position: life maxim (repeat what works, no award for hard mode)"}
@@ -2181,13 +2181,17 @@
 {"id": "2132731396288553323", "keep": false, "reason": "praise of a person, no claim or position"}
 {"id": "2132662604694954164", "keep": false, "reason": "anecdote about picking up a quoted phrase, no claim"}
 {"id": "2133383581863121266", "keep": false, "reason": "joke, no claim or position"}
-{"id": "2134144427748954617", "keep": true, "reason": "stance on two labs"}
-{"id": "2134118558053671357", "keep": true, "reason": "reacts to Anthropic claim"}
+{"id": "2134144427748954617", "keep": true, "reason": "own stance on two labs (Thinking Machines, Anthropic)"}
+{"id": "2134118558053671357", "keep": true, "reason": "rejection:position (dismay at Anthropic's reported R&D guards; does not dispute the report)"}
 {"id": "2134100948062707974", "keep": false, "reason": "bare praise, no claim"}
-{"id": "2134515031547187655", "keep": true, "reason": "endorses quoted claim"}
+{"id": "2134515031547187655", "keep": true, "reason": "endorsement:claim (fitzyOG's account of the busted CryptoPunks contract)"}
 {"id": "2134406213148492131", "keep": false, "reason": "joke, no content"}
-{"id": "2134373955591086084", "keep": true, "reason": "endorses quoted result"}
-{"id": "2134847993543291144", "keep": true, "reason": "stated view on person"}
-{"id": "2134782991243305363", "keep": true, "reason": "position on AI"}
+{"id": "2134373955591086084", "keep": false, "reason": "stock phrase \"you absolutely love to see it\" alone; skipped like the other 25 posts whose own text is that phrase"}
+{"id": "2134847993543291144", "keep": false, "reason": "praise of the quoted author peter_mantas's sector record (interpretation), skipped like earlier track-record praise"}
+{"id": "2134782991243305363", "keep": true, "reason": "endorsement:position (marksoares: reject the future Anthropic wants; quoted media not interpreted)"}
 {"id": "2134767923021627417", "keep": false, "reason": "banter, no content"}
-{"id": "2134749179721503148", "keep": false, "reason": "personal remark"}
+{"id": "2134749179721503148", "keep": true, "reason": "endorsement:position (praise of Grimezsz for her post rejecting kraigadams's claim that AI music will replace human music)"}
+{"id": "2134790064425308229", "keep": false, "reason": "well-wish joke, no claim or position"}
+{"id": "2134749549235515402", "keep": false, "reason": "well-wish on a quoted post, no claim or position"}
+{"id": "2134378896556691927", "keep": false, "reason": "engagement question (asks followers about a film)"}
+{"id": "2134151490117996600", "keep": false, "reason": "engagement bait (asks followers to nominate accounts)"}
