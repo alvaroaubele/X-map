@@ -50,6 +50,21 @@ async function extractFixture(file) {
   return snap;
 }
 
+test('block signals come from X, never from what posts, bios or the sidebar say', async () => {
+  const { chromium } = createRequire(import.meta.url)('playwright');
+  const browser = await chromium.launch(); const page = await browser.newPage();
+  const src = fs.readFileSync(path.join(here, '../tools/xmap/extract.js'), 'utf8');
+  const signals = async html => { await page.setContent(`<main>${html}</main>`); return (await page.evaluate(src)).signals; };
+  const words = 'the rate limiting appears to have stopped. captcha. something went wrong. sign in to X';
+  let s = await signals(`<article>${words}</article><div data-testid="sidebarColumn">${words}</div><div data-testid="UserDescription">${words}</div><div style="display:none">${words}</div>`);
+  assert.deepEqual(s, { login_flow: false, challenge: false, rate_limited: false, error: false, signin_wall: false });
+  s = await signals('<article>hi</article><div><span>Rate limit exceeded</span></div>');
+  assert.equal(s.rate_limited, true);
+  s = await signals('<div>Verify you are human</div>');
+  assert.equal(s.challenge, true);
+  await browser.close();
+});
+
 let snapshot;
 test('extractor reads the real profile markup', async () => {
   snapshot = await extractFixture('profile-logged-out.html');
@@ -267,7 +282,7 @@ test('normalize re-reads stale rows from raw_html and fills gaps from the run\'s
 });
 
 test('capture stores only target-profile API responses, never operator-session ones', () => {
-  for (const op of ['UserByScreenName', 'UserOriginalsTimeline', 'UserTweets', 'TweetDetail', 'ProfileSpotlightsQuery']) assert.ok(netOperationKept(op), op);
+  for (const op of ['UserByScreenName', 'UserOriginalsTimeline', 'UserTweetsAndReplies', 'UserRepliesTimeline', 'UserTweets', 'TweetDetail', 'ProfileSpotlightsQuery']) assert.ok(netOperationKept(op), op);
   for (const op of ['grokAccountJwtQuery', 'HomeTimeline', 'SidebarUserRecommendations', 'ExploreSidebar', 'PinnedTimelines', 'useStoryTopicQuery']) assert.ok(!netOperationKept(op), op);
   const src = fs.readFileSync(path.join(here, '..', 'tools', 'xmap', 'capture.mjs'), 'utf8');
   assert.match(src, /if \(!netOperationKept\(op\)\) return;/);

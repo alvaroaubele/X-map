@@ -2,8 +2,10 @@
 // xmap capture: drive one stock, headed Chromium through one account's profile surfaces at reading pace
 // and append what the page renders to an immutable raw run directory.
 //
-//   node tools/xmap/capture.mjs <handle> [--surfaces posts,replies,reposts,media] [--since YYYY-MM-DD | --incremental] [--max N] [--max-minutes M] [--allow-logged-out]
+//   node tools/xmap/capture.mjs <handle> [--surfaces posts,replies,reposts,media] [--since YYYY-MM-DD | --incremental] [--max N] [--max-minutes M] [--until-blocked] [--allow-logged-out]
 //
+// --until-blocked is the operator's explicit choice to read past the daily budget, max_posts and max_minutes: the run
+// ends at the end of its surfaces or when X stops it. Surfaces after `posts` are read only if posts reached its end.
 // --incremental reads only what the stored runs have not: since = one day before the end of the contiguous stretch
 // they read (lib/coverage.mjs), so the run overlaps the stored posts and stops at reached_since. A stretch left open by
 // an earlier stopped run is read again. It needs a stored signed-in run of the account.
@@ -22,7 +24,7 @@ import { budgetState } from './lib/budget.mjs';
 import { coverage, incrementalSince } from './lib/coverage.mjs';
 
 const require = createRequire(import.meta.url);
-const args = parseArgs(process.argv.slice(2), { 'allow-logged-out': 'bool', incremental: 'bool' });
+const args = parseArgs(process.argv.slice(2), { 'allow-logged-out': 'bool', incremental: 'bool', 'until-blocked': 'bool' });
 const handle = (args._[0] || '').replace(/^@/, '');
 if (!HANDLE_RE.test(handle)) { console.error('usage: capture.mjs <handle> [--surfaces posts,replies] [--since YYYY-MM-DD] [--max N]'); process.exit(2); }
 
@@ -40,8 +42,9 @@ if (args.incremental) {
 }
 const sinceStr = (incremental && incremental.since) || args.since || cap.since || new Date(Date.now() - (cap.since_days ?? 90) * 864e5).toISOString().slice(0, 10);
 const since = new Date(sinceStr + 'T00:00:00Z');
-const maxPosts = Number(args.max || cap.max_posts || 1500);
-const maxMinutes = Number(args['max-minutes'] || cap.max_minutes || 45);
+const untilBlocked = !!args['until-blocked'];
+const maxPosts = Number(args.max || (untilBlocked ? Infinity : cap.max_posts || 1500));
+const maxMinutes = Number(args['max-minutes'] || (untilBlocked ? 1440 : cap.max_minutes || 45));
 const SURFACE_URL = { posts: h => `https://x.com/${h}`, replies: h => `https://x.com/${h}/with_replies`, reposts: h => `https://x.com/${h}/reposts`, media: h => `https://x.com/${h}/media` };
 // A repost carries the date of the original post, not of the repost, so the reposts tab cannot be cut at `since`:
 // it is read newest-first up to a fixed number of posts instead.
@@ -62,7 +65,7 @@ if (token) {
     process.exit(2);
   }
   const b = budgetState();
-  readsLeft = b.remaining;
+  readsLeft = untilBlocked ? Infinity : b.remaining;
   if (readsLeft <= 0) {
     console.error(`read_budget: ${b.used} posts read in the last 24 hours, budget ${b.budget} (xmap.json). No capture until earlier runs age out: bin/xmap budget.`);
     process.exit(5);
@@ -99,13 +102,15 @@ const NET_MAX = Math.max(400, Math.ceil(maxPosts / 10));
 // The last timeline page X answered with an error instead of entries. A timeline that stops growing right after
 // such a page did not end: X failed to serve the next page (seen 2026-11-27: DependencyError on UserOriginalsTimeline).
 let timelineError = null;
-const TIMELINE_OP = /^User(Originals)?Tweets(AndReplies)?$|^UserOriginalsTimeline$|^UserMedia$/;
+let http429 = false; // X's own rate-limit answer to a profile timeline request
+const TIMELINE_OP = /^User[A-Za-z]*(Tweets|Timeline|Replies|Media)$/;
 page.on('response', async r => {
   try {
     const u = new URL(r.url());
     if (!/(^|\.)x\.com$/.test(u.hostname) || !/graphql/.test(u.pathname) || netN >= NET_MAX) return;
     const op = u.pathname.split('/').pop();
     if (!netOperationKept(op)) return; // operator-session responses (home feed, sidebars, Grok JWT) are never stored
+    if (r.status() === 429 && TIMELINE_OP.test(op)) http429 = true;
     const body = await r.body();
     if (TIMELINE_OP.test(op)) {
       try {
@@ -121,9 +126,9 @@ page.on('response', async r => {
 
 const manifest = {
   run_id: runId, handle, tool_version: TOOL_VERSION, started_at: new Date().toISOString(), ended_at: null,
-  auth: 'none', browser: `chromium ${browser.version()} headed`, since: sinceStr, max_posts: maxPosts, incremental,
+  auth: 'none', browser: `chromium ${browser.version()} headed`, since: sinceStr, max_posts: Number.isFinite(maxPosts) ? maxPosts : null, incremental, until_blocked: untilBlocked,
   read_budget_left_at_start: Number.isFinite(readsLeft) ? readsLeft : null,
-  surfaces: [], posts_captured: 0, profile: null, status: 'running', stop_detail: '',
+  surfaces: [], posts_captured: 0, reads: 0, profile: null, status: 'running', stop_detail: '',
 };
 const finish = async (status, detail, code) => {
   manifest.status = status; manifest.stop_detail = detail || ''; manifest.ended_at = new Date().toISOString();
@@ -134,7 +139,7 @@ const finish = async (status, detail, code) => {
   log(`status=${status} posts_captured=${manifest.posts_captured} run=${path.relative(ROOT, runDir)} ${detail || ''}`);
   process.exit(code);
 };
-const blockedBy = s => (s.login_flow ? 'login_flow' : s.challenge ? 'challenge' : s.rate_limited ? 'rate_limited' : '');
+const blockedBy = s => (s.login_flow ? 'login_flow' : s.challenge ? 'challenge' : s.rate_limited || http429 ? 'rate_limited' : '');
 const snap = () => page.evaluate(extractSrc);
 
 try {
@@ -154,6 +159,8 @@ try {
   let budgetSpent = false;
   for (const surface of surfaces) {
     if (budgetSpent) break;
+    const first = manifest.surfaces.find(s => s.surface === 'posts');
+    if (untilBlocked && first && !['reached_since', 'end_of_timeline'].includes(first.stop_reason)) { log(`${surface} not read: posts stopped at ${first.stop_reason}`); break; }
     const url = SURFACE_URL[surface](handle);
     const rec = { surface, url, steps: 0, new_posts: 0, stop_reason: '' };
     manifest.surfaces.push(rec);
@@ -161,7 +168,9 @@ try {
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
     await page.waitForSelector('article', { timeout: 30000 }).catch(() => {});
     await sleep(jitter(2500, 4500));
-    let stale = 0, retries = 0; const recentOwn = [];
+    timelineError = null;
+    // Progress and depth are judged per surface: the replies tab also serves the posts another tab already gave.
+    let stale = 0, retries = 0; const recentOwn = [], here = new Set();
     for (;;) {
       const s = await snap();
       rec.steps++;
@@ -171,25 +180,27 @@ try {
       let fresh = 0;
       for (const p of s.posts) {
         const key = `${p.id}|${p.context}`;
-        if (seen.has(key)) continue;
-        seen.add(key); fresh++;
-        fs.appendFileSync(rawFile, JSON.stringify({ run_id: runId, surface, seq: seq++, captured_at: new Date().toISOString(), page_url: s.url, extractor_version: s.extractor_version, ...p }) + '\n');
+        if (here.has(key)) continue;
+        here.add(key); fresh++; manifest.reads++;
+        const dup = seen.has(key); seen.add(key);
+        if (!dup) fs.appendFileSync(rawFile, JSON.stringify({ run_id: runId, surface, seq: seq++, captured_at: new Date().toISOString(), page_url: s.url, extractor_version: s.extractor_version, ...p }) + '\n');
         const pinned = /pinned/i.test(p.context);
         if (p.handle.toLowerCase() === handle.toLowerCase() && !pinned) { const d = snowflakeDate(p.id); if (d) recentOwn.push(d); }
       }
       rec.new_posts += fresh; manifest.posts_captured = seen.size;
       stale = fresh ? 0 : stale + 1;
+      if (fresh) retries = 0; // a recovered error does not use up the tries of the next one
       const tail = recentOwn.slice(-5);
       if (tail.length === 5 && tail.every(d => d < since)) { rec.stop_reason = 'reached_since'; break; }
       if (SURFACE_CAP[surface] && rec.new_posts >= SURFACE_CAP[surface]) { rec.stop_reason = 'surface_cap'; break; }
-      if (seen.size >= readsLeft) { rec.stop_reason = 'read_budget'; budgetSpent = true; break; }
+      if (manifest.reads >= readsLeft) { rec.stop_reason = 'read_budget'; budgetSpent = true; break; }
       if (seen.size >= maxPosts) { rec.stop_reason = 'max_posts'; break; }
       if (Date.now() > deadline) { rec.stop_reason = 'max_minutes'; break; }
       // X answered the next timeline page with a server error: do what a reader does. Wait, press the page's own
       // Retry / Try again control if it shows one, otherwise scroll back up and down so the page asks for the same
-      // cursor again. At most three times per surface; after that the stop is reported as server_error.
+      // cursor again. At most three times in a row; after that the stop is reported as server_error.
       if (stale >= 3 && timelineError && retries < 3) {
-        retries++; rec.retries = retries;
+        retries++; rec.retries = (rec.retries || 0) + 1;
         const ctl = page.getByText(/^(Retry|Try again)$/);
         const hasCtl = await ctl.count().catch(() => 0);
         if (!rec.error_state) rec.error_state = await page.evaluate(() => {

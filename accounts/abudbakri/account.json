@@ -3,12 +3,13 @@
   "added": "2026-12-22",
   "gate": {
     "confirmed": "2026-12-22",
-    "note": "Operator, 2026-12-22: \"Let's go up to Jan-2024, no replies (yet).\" The other drafted settings (relevance rule, endorsement clause, amplification) were offered as staying unless changed, and no change was asked for."
+    "note": "Operator, 2026-12-22: \"Let's go up to Jan-2024, no replies (yet).\" The other drafted settings (relevance rule, endorsement clause, amplification) were offered as staying unless changed, and no change was asked for. Operator, later on 2026-12-22: \"complete de profile in one run. If you finish the post and there is still no block from X, then continue with the replies\"."
   },
   "capture": {
     "since": "2024-01-01",
     "surfaces": [
-      "posts"
+      "posts",
+      "replies"
     ],
     "max_posts": 5900,
     "max_minutes": 300,
@@ -20,5 +21,5 @@
     "rule": "the map considers only posts that carry protocol content of their own: a named peptide, supplement, drug, device or food used as an intervention; a dose, timing, route, cycle or duration; a stack or a daily protocol for exercise, circadian rhythm, nutrition, sleep or recovery; a lab value, biomarker or measured result; a mechanism or reason for an intervention; a result he reports from his own use; a study, vendor or product link with his commentary; a disclosed commercial tie (discount code, affiliate link, sponsorship). Posts with no protocol content of their own (bare reactions, emoji, engagement bait, greetings, general lifestyle or personal chatter with no intervention in it, one-line agreement) are skipped. posts.jsonl stays complete; the keep/skip decision per post is recorded in triage.jsonl and the map's counts of considered posts come from it.",
     "endorsements": "a quote whose own words only endorse or reject the quoted post ('this', 'he's right', 'works', 'wrong') is kept when the quoted post carries a protocol, a dose, a claim about an intervention or a study; the map attributes that content to the quoted author and records the account's endorsement or rejection as a separate fact."
   },
-  "amplification": "The map shows whose protocols, studies and products he amplifies as far as quotes show it. Operator, 2026-12-22: no replies yet; reposts not requested."
+  "amplification": "The map shows whose protocols, studies and products he amplifies as far as quotes show it. Operator, 2026-12-22: reposts not requested; replies added the same evening, read after the posts."
 }

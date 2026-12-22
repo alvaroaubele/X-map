@@ -162,7 +162,18 @@
     };
   };
 
-  const body = clean(document.body ? document.body.innerText : '').slice(0, 20000);
+  // What X itself says on the page. Posts, bios and the sidebar are other people's words: "the rate limiting appears
+  // to have stopped" in a post once ended a run as blocked (astridwilde 20261127T122804Z).
+  const CONTENT = 'article,script,style,noscript,[data-testid="sidebarColumn"],[data-testid="UserDescription"],[data-testid="UserName"],[data-testid="tweetText"]';
+  const chrome = [];
+  if (document.body) {
+    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    for (let n = w.nextNode(); n; n = w.nextNode()) {
+      const p = n.parentElement;
+      if (p && n.nodeValue.trim() && !p.closest(CONTENT) && p.checkVisibility()) chrome.push(n.nodeValue);
+    }
+  }
+  const body = clean(chrome.join(' ')).slice(0, 20000);
   const signals = {
     login_flow: /^\/(i\/flow\/login|login|account\/access)/.test(location.pathname),
     challenge: /(unusual activity|verify (you are|you're) human|confirm (it's|it is) you|arkose|captcha)/i.test(body),
