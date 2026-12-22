@@ -433,6 +433,28 @@ test('triage-sample is reproducible per seed; cited lists each cited post with t
   assert.deepEqual(cited('astridwilde', 'Themes').map(x => x.id), ['1926763616964899185']);
 });
 
+test('a clipped post gets the full text X served, only when it continues what the page showed', async () => {
+  const { enrich } = await import('../tools/xmap/lib/net.mjs');
+  const rec = (id, full_text, extra = {}) => ({ id, handle: 'h', urls: [], full_text, in_reply_to_id: null, in_reply_to: null, quoted_id: null, quoted: null, ...extra });
+  const shown = 'My stack:\n\n1. Magnesium 400mg'; const full = shown + '\n\n2. Glycine 3g before bed';
+  const row = { id: '1', handle: 'h', text: shown, truncated: true, links: [], replying_to: [], quoted: null };
+  const q = rec('2', full + ' https://t.co/q', { urls: [{ url: 'https://t.co/q', expanded: 'https://twitter.com/x/status/9' }], quoted_id: '9' });
+  let out = enrich({ ...row, quoted: { id: '2', handle: 'h', text: shown + ' x.com/x/status/9\u2026', links: [] } }, new Map([['1', rec('1', full, { quoted_id: '2', quoted: q })]]));
+  assert.equal(out.text, full);
+  assert.equal(out.truncated, false);
+  // Quoted text that shows a link stub where it was clipped is completed too, without the link to its own quoted post.
+  assert.equal(out.quoted.text, full);
+  // Only a link was clipped: nothing but the link is missing, and the text counts as complete.
+  out = enrich(row, new Map([['1', rec('1', shown + ' https://t.co/a', { urls: [{ url: 'https://t.co/a', expanded: 'https://a.com' }] })]]));
+  assert.equal(out.truncated, false);
+  assert.ok(out.text.endsWith('https://a.com'));
+  // A different text, or none, leaves the row clipped for data.full_text to report.
+  for (const t of ['Something else entirely, and longer than what was shown on the page', null]) {
+    out = enrich(row, new Map([['1', rec('1', t)]]));
+    assert.equal(out.text, shown); assert.equal(out.truncated, true);
+  }
+});
+
 test('coverage chains runs newest-first, ignores the pinned post, finds a gap, and sets the incremental since', async () => {
   const { coverage, incrementalSince } = await import('../tools/xmap/lib/coverage.mjs');
   const { spawnSync } = await import('node:child_process');
@@ -483,6 +505,18 @@ test('coverage chains runs newest-first, ignores the pinned post, finds a gap, a
   c = coverage(h);
   assert.ok(c.contiguous);
   assert.equal(c.connected, 4);
+
+  // A run stored as end_of_timeline whose last timeline response was an error did not reach the end: it covers only
+  // what it read. The same run with a served last page did.
+  fs.rmSync(path.join(dir, 'raw'), { recursive: true });
+  mk('20261207T080000Z', '2026-08-29', 'end_of_timeline', [pinned, '2026-12-07T07:00:00Z', '2026-10-01T00:00:00Z']);
+  assert.ok(coverage(h).contiguous);
+  const net = path.join(dir, 'raw', '20261207T080000Z', 'net'); fs.mkdirSync(net);
+  const page = j => zlib.gzipSync(JSON.stringify(j));
+  fs.writeFileSync(path.join(net, '0001-UserOriginalsTimeline.json.gz'), page({ data: {} }));
+  assert.ok(coverage(h).contiguous);
+  fs.writeFileSync(path.join(net, '0002-UserOriginalsTimeline.json.gz'), page({ data: {}, errors: [{ name: 'DependencyError' }] }));
+  assert.ok(!coverage(h).contiguous);
   fs.rmSync(dir, { recursive: true });
 });
 

@@ -7,7 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { accountDir, readJson, readJsonl, snowflakeDate } from './util.mjs';
-import { timelineOwnIds } from './net.mjs';
+import { timelineOwnIds, stopReason } from './net.mjs';
 
 const DAY = 864e5;
 const t = id => { const d = snowflakeDate(id); return d ? d.getTime() : null; };
@@ -42,7 +42,7 @@ export function runInterval(runDir, handle) {
     .sort((a, b) => a.seq - b.seq)
     .filter(r => !seen.has(r.id) && seen.add(r.id));
   const pinned = rows.length >= 2 && t(rows[0].id) < t(rows[1].id) ? rows[0].id : null;
-  const stop = surf.stop_reason || '';
+  const stop = stopReason(runDir, surf);
   let lo;
   if (stop === 'reached_since') lo = Date.parse(man.since + 'T00:00:00Z');
   else if (stop === 'end_of_timeline') lo = -Infinity;

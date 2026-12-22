@@ -197,10 +197,11 @@ try {
           return c.innerText.slice(-600);
         }).catch(() => '');
         log(`  ${surface}: timeline error (${timelineError.name}); waiting, then ${hasCtl ? 'Retry control' : 'scroll back'} ${retries}/3`);
-        await sleep(jitter(20000, 40000));
-        timelineError = null;
+        await sleep(jitter(20000, 40000) * retries);
+        // timelineError stays set until X serves a timeline page (the response handler clears it). Clearing it here
+        // made a page that never asked again look like the end of the timeline (abudbakri 20261222T202558Z).
         if (hasCtl) await ctl.first().click({ timeout: 10000 }).catch(() => {});
-        else { await page.mouse.wheel(0, -2600); await sleep(jitter(3000, 5000)); await page.mouse.wheel(0, 3200); }
+        else { const back = 2600 * 4 ** (retries - 1); await page.mouse.wheel(0, -back); await sleep(jitter(3000, 5000)); await page.mouse.wheel(0, back + 1200); }
         await sleep(jitter(4000, 7000));
         stale = 0;
         continue;

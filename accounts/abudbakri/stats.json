@@ -1,0 +1,665 @@
+{
+  "handle": "abudbakri",
+  "posts_total": 2914,
+  "own_total": 2914,
+  "window": {
+    "oldest": "2024-12-28T14:48:15.302Z",
+    "newest": "2026-12-22T18:02:44.172Z"
+  },
+  "runs": [
+    {
+      "run_id": "20261222T202440Z",
+      "status": "ok",
+      "auth": "none",
+      "posts_captured": 5,
+      "since": "2025-12-22",
+      "stops": [
+        "posts:signin_wall"
+      ]
+    },
+    {
+      "run_id": "20261222T202558Z",
+      "status": "ok",
+      "auth": "session",
+      "posts_captured": 2914,
+      "since": "2024-01-01",
+      "stops": [
+        "posts:server_error"
+      ]
+    }
+  ],
+  "latest_run": "20261222T202558Z",
+  "latest_auth": "session",
+  "by_kind": {
+    "post": 885,
+    "quote": 1527,
+    "reply": 502
+  },
+  "by_month": {
+    "2022-10": 1,
+    "2024-12": 10,
+    "2025-01": 181,
+    "2025-02": 139,
+    "2025-03": 154,
+    "2025-04": 45,
+    "2025-05": 155,
+    "2025-06": 110,
+    "2025-07": 88,
+    "2025-08": 125,
+    "2025-09": 75,
+    "2025-10": 106,
+    "2025-11": 86,
+    "2025-12": 156,
+    "2026-01": 156,
+    "2026-02": 100,
+    "2026-03": 171,
+    "2026-04": 106,
+    "2026-05": 35,
+    "2026-06": 66,
+    "2026-07": 272,
+    "2026-08": 82,
+    "2026-09": 123,
+    "2026-10": 110,
+    "2026-11": 183,
+    "2026-12": 79
+  },
+  "by_hour_utc": {
+    "10": 1,
+    "11": 9,
+    "12": 32,
+    "13": 138,
+    "14": 221,
+    "15": 251,
+    "16": 252,
+    "17": 247,
+    "18": 247,
+    "19": 215,
+    "20": 179,
+    "21": 177,
+    "22": 176,
+    "23": 165,
+    "00": 156,
+    "01": 150,
+    "02": 122,
+    "03": 87,
+    "04": 38,
+    "05": 24,
+    "06": 11,
+    "07": 5,
+    "08": 8,
+    "09": 3
+  },
+  "truncated": 0,
+  "engagement_median_own": {
+    "likes": 104,
+    "views": 15630,
+    "reposts": 6
+  },
+  "top_mentions": [
+    {
+      "key": "hubermanlab",
+      "n": 10
+    },
+    {
+      "key": "dralextatem",
+      "n": 8
+    },
+    {
+      "key": "bryan_johnson",
+      "n": 7
+    },
+    {
+      "key": "drjackkruse",
+      "n": 7
+    },
+    {
+      "key": "drpatrick",
+      "n": 6
+    },
+    {
+      "key": "getchroma",
+      "n": 6
+    },
+    {
+      "key": "gxzahealth",
+      "n": 6
+    },
+    {
+      "key": "enhanced_games",
+      "n": 5
+    },
+    {
+      "key": "farbood",
+      "n": 5
+    },
+    {
+      "key": "grok",
+      "n": 5
+    },
+    {
+      "key": "anabology",
+      "n": 4
+    },
+    {
+      "key": "berbarianwizard",
+      "n": 4
+    },
+    {
+      "key": "peptidemedicine",
+      "n": 4
+    },
+    {
+      "key": "rogerseheult",
+      "n": 4
+    },
+    {
+      "key": "scmedicinals",
+      "n": 4
+    },
+    {
+      "key": "drmikehart",
+      "n": 3
+    },
+    {
+      "key": "femalelongevity",
+      "n": 3
+    },
+    {
+      "key": "geneticlifehack",
+      "n": 3
+    },
+    {
+      "key": "patterdude",
+      "n": 3
+    },
+    {
+      "key": "paulsaladinomd",
+      "n": 3
+    },
+    {
+      "key": "pgc1a_rb",
+      "n": 3
+    },
+    {
+      "key": "uhc",
+      "n": 3
+    },
+    {
+      "key": "alexfeinberg",
+      "n": 2
+    },
+    {
+      "key": "bio_available_",
+      "n": 2
+    },
+    {
+      "key": "cuffsthelegend",
+      "n": 2
+    }
+  ],
+  "top_reply_targets": [
+    {
+      "key": "abudbakri",
+      "n": 500
+    },
+    {
+      "key": "dralextatem",
+      "n": 1
+    },
+    {
+      "key": "hubermanlab",
+      "n": 1
+    }
+  ],
+  "top_reposted_authors": [],
+  "top_quoted_authors": [
+    {
+      "key": "abudbakri",
+      "n": 447
+    },
+    {
+      "key": "aja_cortes",
+      "n": 26
+    },
+    {
+      "key": "hubermanlab",
+      "n": 24
+    },
+    {
+      "key": "rogerseheult",
+      "n": 24
+    },
+    {
+      "key": "caloriesproper2",
+      "n": 18
+    },
+    {
+      "key": "erictopol",
+      "n": 14
+    },
+    {
+      "key": "dralextatem",
+      "n": 12
+    },
+    {
+      "key": "bioreg_",
+      "n": 10
+    },
+    {
+      "key": "bowtiedum",
+      "n": 10
+    },
+    {
+      "key": "pgc1a_rb",
+      "n": 10
+    },
+    {
+      "key": "thenobsdentist",
+      "n": 10
+    },
+    {
+      "key": "zaidkdahhaj",
+      "n": 10
+    },
+    {
+      "key": "2ampod",
+      "n": 9
+    },
+    {
+      "key": "bluelightdiet",
+      "n": 9
+    },
+    {
+      "key": "patterdude",
+      "n": 9
+    },
+    {
+      "key": "pepmariner",
+      "n": 9
+    },
+    {
+      "key": "ntfabiano",
+      "n": 8
+    },
+    {
+      "key": "zedzies",
+      "n": 8
+    },
+    {
+      "key": "berbarianwizard",
+      "n": 7
+    },
+    {
+      "key": "bryan_johnson",
+      "n": 7
+    },
+    {
+      "key": "coffeeblackmd",
+      "n": 7
+    },
+    {
+      "key": "cremieuxrecueil",
+      "n": 7
+    },
+    {
+      "key": "agingdoc1",
+      "n": 6
+    },
+    {
+      "key": "bioavailablend",
+      "n": 6
+    },
+    {
+      "key": "bowtiedphys",
+      "n": 6
+    }
+  ],
+  "top_domains": [
+    {
+      "key": "nature.com",
+      "n": 19
+    },
+    {
+      "key": "calibrate.day",
+      "n": 12
+    },
+    {
+      "key": "ne1.study",
+      "n": 11
+    },
+    {
+      "key": "pmc.ncbi.nlm.nih.gov",
+      "n": 8
+    },
+    {
+      "key": "sciencedirect.com",
+      "n": 8
+    },
+    {
+      "key": "youtu.be",
+      "n": 6
+    },
+    {
+      "key": "pubmed.ncbi.nlm.nih.gov",
+      "n": 5
+    },
+    {
+      "key": "frontiersin.org",
+      "n": 2
+    },
+    {
+      "key": "hubermanlab.com",
+      "n": 2
+    },
+    {
+      "key": "khavinson.info",
+      "n": 2
+    },
+    {
+      "key": "politico.com",
+      "n": 2
+    },
+    {
+      "key": "science.org",
+      "n": 2
+    },
+    {
+      "key": "scientificamerican.com",
+      "n": 2
+    },
+    {
+      "key": "abudbakri.gumroad.com",
+      "n": 1
+    },
+    {
+      "key": "academic.oup.com",
+      "n": 1
+    },
+    {
+      "key": "ajog.org",
+      "n": 1
+    },
+    {
+      "key": "antiaging-systems.com",
+      "n": 1
+    },
+    {
+      "key": "bloomberg.com",
+      "n": 1
+    },
+    {
+      "key": "bmj.com",
+      "n": 1
+    },
+    {
+      "key": "calibrate.app",
+      "n": 1
+    },
+    {
+      "key": "cambridge.org",
+      "n": 1
+    },
+    {
+      "key": "cbp.gov",
+      "n": 1
+    },
+    {
+      "key": "cbsnews.com",
+      "n": 1
+    },
+    {
+      "key": "clinicaltrials.gov",
+      "n": 1
+    },
+    {
+      "key": "economist.com",
+      "n": 1
+    }
+  ],
+  "cashtags": [],
+  "hashtags": [],
+  "top_by_likes": [
+    {
+      "id": "1933338061569732721",
+      "likes": 11904,
+      "kind": "post",
+      "created_at": "2025-06-13T01:38:08.219Z"
+    },
+    {
+      "id": "1889031895784325523",
+      "likes": 7012,
+      "kind": "post",
+      "created_at": "2025-02-10T19:21:15.127Z"
+    },
+    {
+      "id": "2040540631647625347",
+      "likes": 4484,
+      "kind": "post",
+      "created_at": "2026-04-04T21:22:52.653Z"
+    },
+    {
+      "id": "1976331371317690424",
+      "likes": 3593,
+      "kind": "post",
+      "created_at": "2025-10-09T16:58:12.040Z"
+    },
+    {
+      "id": "1982140015628214297",
+      "likes": 3507,
+      "kind": "quote",
+      "created_at": "2025-10-25T17:39:40.763Z"
+    },
+    {
+      "id": "2014499266954490128",
+      "likes": 3255,
+      "kind": "quote",
+      "created_at": "2026-01-23T00:43:47.485Z"
+    },
+    {
+      "id": "1877129252786651517",
+      "likes": 2972,
+      "kind": "quote",
+      "created_at": "2025-01-08T23:04:23.896Z"
+    },
+    {
+      "id": "1875688546675409251",
+      "likes": 2971,
+      "kind": "post",
+      "created_at": "2025-01-04T23:39:32.792Z"
+    },
+    {
+      "id": "1898391290351640720",
+      "likes": 2716,
+      "kind": "post",
+      "created_at": "2025-03-08T15:12:08.681Z"
+    },
+    {
+      "id": "2012917599189762557",
+      "likes": 2640,
+      "kind": "post",
+      "created_at": "2026-01-18T15:58:48.504Z"
+    },
+    {
+      "id": "1965455831111270456",
+      "likes": 2422,
+      "kind": "post",
+      "created_at": "2025-09-09T16:42:41.197Z"
+    },
+    {
+      "id": "1898108505107972375",
+      "likes": 2348,
+      "kind": "post",
+      "created_at": "2025-03-07T20:28:27.425Z"
+    },
+    {
+      "id": "2079719554356515323",
+      "likes": 2174,
+      "kind": "post",
+      "created_at": "2026-07-22T00:05:55.736Z"
+    },
+    {
+      "id": "2009652543975203251",
+      "likes": 2161,
+      "kind": "post",
+      "created_at": "2026-01-09T15:44:38.679Z"
+    },
+    {
+      "id": "2113005244502483407",
+      "likes": 2012,
+      "kind": "quote",
+      "created_at": "2026-10-21T20:31:22.685Z"
+    },
+    {
+      "id": "1891980786217193541",
+      "likes": 2012,
+      "kind": "post",
+      "created_at": "2025-02-18T22:39:05.394Z"
+    },
+    {
+      "id": "2038341662578282503",
+      "likes": 1888,
+      "kind": "quote",
+      "created_at": "2026-03-29T19:44:57.572Z"
+    },
+    {
+      "id": "1584632806566920192",
+      "likes": 1856,
+      "kind": "post",
+      "created_at": "2022-10-24T19:47:56.796Z"
+    },
+    {
+      "id": "2008339048327234036",
+      "likes": 1745,
+      "kind": "post",
+      "created_at": "2026-01-06T00:45:16.913Z"
+    },
+    {
+      "id": "2095603343074967938",
+      "likes": 1728,
+      "kind": "post",
+      "created_at": "2026-09-03T20:02:26.073Z"
+    }
+  ],
+  "top_by_views": [
+    {
+      "id": "1889031895784325523",
+      "views": 939060,
+      "kind": "post",
+      "created_at": "2025-02-10T19:21:15.127Z"
+    },
+    {
+      "id": "1877129252786651517",
+      "views": 752630,
+      "kind": "quote",
+      "created_at": "2025-01-08T23:04:23.896Z"
+    },
+    {
+      "id": "1898108505107972375",
+      "views": 691720,
+      "kind": "post",
+      "created_at": "2025-03-07T20:28:27.425Z"
+    },
+    {
+      "id": "1891980786217193541",
+      "views": 623821,
+      "kind": "post",
+      "created_at": "2025-02-18T22:39:05.394Z"
+    },
+    {
+      "id": "1982140015628214297",
+      "views": 605746,
+      "kind": "quote",
+      "created_at": "2025-10-25T17:39:40.763Z"
+    },
+    {
+      "id": "1933338061569732721",
+      "views": 546618,
+      "kind": "post",
+      "created_at": "2025-06-13T01:38:08.219Z"
+    },
+    {
+      "id": "1976331371317690424",
+      "views": 508948,
+      "kind": "post",
+      "created_at": "2025-10-09T16:58:12.040Z"
+    },
+    {
+      "id": "2073848467060076690",
+      "views": 507818,
+      "kind": "quote",
+      "created_at": "2026-07-05T19:16:19.445Z"
+    },
+    {
+      "id": "2038341662578282503",
+      "views": 507153,
+      "kind": "quote",
+      "created_at": "2026-03-29T19:44:57.572Z"
+    },
+    {
+      "id": "2079717703443681631",
+      "views": 462467,
+      "kind": "quote",
+      "created_at": "2026-07-21T23:58:34.444Z"
+    },
+    {
+      "id": "2014499266954490128",
+      "views": 458516,
+      "kind": "quote",
+      "created_at": "2026-01-23T00:43:47.485Z"
+    },
+    {
+      "id": "2010357884052242690",
+      "views": 448069,
+      "kind": "quote",
+      "created_at": "2026-01-11T14:27:24.858Z"
+    },
+    {
+      "id": "1902122016301576392",
+      "views": 429388,
+      "kind": "quote",
+      "created_at": "2025-03-18T22:16:43.061Z"
+    },
+    {
+      "id": "1898391290351640720",
+      "views": 391124,
+      "kind": "post",
+      "created_at": "2025-03-08T15:12:08.681Z"
+    },
+    {
+      "id": "1977396408865947747",
+      "views": 384477,
+      "kind": "post",
+      "created_at": "2025-10-12T15:30:16.779Z"
+    },
+    {
+      "id": "2079719554356515323",
+      "views": 383808,
+      "kind": "post",
+      "created_at": "2026-07-22T00:05:55.736Z"
+    },
+    {
+      "id": "1875688546675409251",
+      "views": 380804,
+      "kind": "post",
+      "created_at": "2025-01-04T23:39:32.792Z"
+    },
+    {
+      "id": "2035080019039678603",
+      "views": 374306,
+      "kind": "post",
+      "created_at": "2026-03-20T19:44:21.154Z"
+    },
+    {
+      "id": "1901627349096857976",
+      "views": 336775,
+      "kind": "post",
+      "created_at": "2025-03-17T13:31:05.209Z"
+    },
+    {
+      "id": "2079717547402997902",
+      "views": 324252,
+      "kind": "post",
+      "created_at": "2026-07-21T23:57:57.241Z"
+    }
+  ]
+}
