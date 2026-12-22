@@ -27,43 +27,43 @@
 - **Runs** (`stats.json`): `20261222T202558Z`, signed-in session, since 2024-01-01, 2,914 posts, Posts surface stopped with `server_error`. `20261222T202440Z`, logged out, since 2025-12-22, 5 posts, Posts surface stopped with `signin_wall`.
 - **Kinds** (`stats.json`): post 885, quote 1,527, reply 502. All 2,914 have full text. The replies are continuations of his own threads: 500 of the 502 answer himself, one answers @dralextatem and one @hubermanlab.
 - **Not captured.** Replies to other accounts (operator's choice: not yet) and reposts (not requested). What he answers to users' dose questions is therefore missing, and so is whatever he amplifies by repost. Podcasts, videos, images and linked articles were not read; the map covers post text only.
-- **Relevance triage** (operator's rule in `account.json`; counted from `triage.jsonl`): **kept 1,789, skipped 1,125, unjudged 0.** Kept by kind: quote 980, post 566, reply 243. Kept by year: 2022 1 of 1, 2024 6 of 10, 2025 843 of 1,420, 2026 939 of 1,483. The map cites kept posts only.
+- **Relevance triage** (operator's rule in `account.json`; counted from `triage.jsonl`): **kept 1,659, skipped 1,255, unjudged 0.** Kept by kind: quote 917, post 517, reply 225. Kept by year: 2022 1 of 1, 2024 4 of 10, 2025 759 of 1,420, 2026 895 of 1,483. The map cites kept posts only.
 - **Validate** (`bin/xmap validate abudbakri --require-map`): two checks fail, `run.latest_ok` (window not fully read) and `data.contiguous` (the run reads back only to 2024-12-28). Both are the gap above.
-- **How counts were made.** Theme and compound counts search the account's own words in the 1,789 kept posts, by command, with the aliases shown. Text in posts he quotes is not counted. One post can count under several themes.
+- **How counts were made.** Every theme and compound count is the number of kept posts (1,659) whose own `text` matches the regular expression stored under that name in `accounts/abudbakri/themes.json`, case-insensitive. Text in posts he quotes is not searched. One post can count under several themes. The bracketed lists in *Themes* are the complete term lists: `word*` matches any word that starts that way, every other term matches as a whole word or phrase. To extend the map, rerun the same file over the new kept posts.
 - **Metrics.** 3 of the 2,914 posts have no view count. Rankings here use likes. Medians per post: 104 likes, 15,630 views, 6 reposts.
 
 ## Themes
 
-Kept posts per theme, in his own words. The search terms are in brackets.
+Kept posts per theme, in his own words, with the complete search terms in brackets (see *Coverage*).
 
-- **Peptides and bioregulators: 572** (peptide, BPC, Epithalon, Pinealon, Vilon, Khavinson, thymalin, thymosin, GHK, SS-31, MOTS-c and similar). Largest theme by this count. By compound: BPC-157 (also BPC) 109, Epithalon (also Epitalon, Epithalan, AEDG, epi) 100, Pinealon (with his misspellings) 84, TA1 (also thymosin alpha) 25, Vilon 23, GHK 20, thymulin 21, thymalin 14, MOTS-c 10, SS-31 (also elamipretide, Forzinity) 9, KPV 5. He objects to the umbrella word: "There is almost nothing similar about BPC-157 and Semaglutide" (2025-09-18) [p:1968797767058194559].
-- **Circadian rhythm and light: 409** (circadian, sun, sunrise, light, blue light, red light, infrared, UV, LED, lux, clock, jet lag). He ranks it above compounds: "Circadian rhythmicity is still more important than all the hyped compounds" (2026-06-05) [p:2062910300945625282], and again on 2026-10-31 [p:2116596849591394680].
-- **Hormones: 374** (testosterone, TRT, DHT, estrogen, progesterone, thyroid, T3, TSH, cortisol, DHEA, pregnenolone, GH, MSH and similar). Testosterone or TRT 120, DHT 65, thyroid terms 39, melanocortin terms (MSH, POMC, MC1R to MC5R) 42.
-- **Thymus and immune markers: 240** (thymus and its derivatives, lymphocyte, ALC, CD4, CD8, immune). One post is just four lines: "Circadian calibration", "Thymus regeneration", "Mitochondrial energization" and "Masculine androgenization" (2026-06-01) [p:2061301332162888144].
-- **Supplements: 216** (supplement, melatonin, vitamins, magnesium, glycine, creatine, NAC, thiamine, zinc, NAD and similar). Melatonin 73, vitamin D 24, caffeine or coffee 20, creatine 17, glycine 12, thiamine or B1 11, magnesium 10. He tells beginners that supplements are "the wrong place to start" (2025-01-02) [p:1874811324703855030].
-- **Nutrition and diet: 159** (diet, protein, sugar, carb, food, fasting, seed oil, orange juice, collagen, eating). Runs from the sugar diet in May and June 2025 [p:1929207056579621106] to orange juice in September 2026 [p:2101839379295854926].
-- **Sleep and recovery: 156** (sleep, REM, HRV, nap, dream, insomnia). "You don't need a sleep protocol. You need to live a life that naturally results in good sleep" (2025-07-08) [p:1942597366554742942].
-- **GLP-1 and weight-loss drugs: 132** (GLP, semaglutide, tirzepatide, retatrutide, orforglipron, amylin, cagrilintide). Retatrutide (Reta) 45, tirzepatide 16. "I'm not a GLP-1 maxi" is his framing on 2025-11-07: "Im a GLP-1 realist" [p:1986917086304870672].
-- **Labs and biomarkers: 128** (lab, A1c, ApoB, LDL, lymphocyte, CD4, insulin, blood work, biological age). Position: "Less lab tests, more physical exam and functional assessments" (2026-04-02) [p:2039780886703669413].
-- **Regulation, access and market: 128** (FDA, compounding, RUO, category 2, PCAC, patent, pharmacy, telehealth). See *Positions and predictions*.
-- **Hair and skin: 123** (hair, scalp, alopecia, finasteride, minoxidil, skin, GHK). Centred on his name for hair loss, "Energetic Alopecia" (2025-05-19) [p:1924574156169023824].
-- **Training: 95** (HIIT, workout, lift, deadlift, exercise, VO2max). HIIT 23, with full interval schemes on 2025-01-22 [p:1882148236661854698].
-- **Mitochondria: 91** (mitochondria, NAD, SS-31, MOTS-c, urolithin, methylene blue). "We are at the early stages of mitochondrial medicine" (2025-01-15) [p:1879555565887885805].
-- **Devices: 35** (Chroma, SkyPortal, red light bulb or panel, blue blockers, wearable, sauna).
+- **Peptides and bioregulators: 563** (peptide*, bpc*, epithal*, epitalon, epi, pinealon, pinelaon, vilon, bioreg*, bio-reg*, khavinson*, thymalin, thymulin, thymogen, ta1, ta-1, thymosin*, tb4, tb-500, ghk*, ss-31, mot-c, mots-c, kpv, vesugen, testagen, cartalax, tesamorelin, cjc*, ghrh*, pt-141, melanotan*, mt2). Largest theme by this count. By compound: BPC-157 109 (bpc*), Epithalon 101 (epithal*, epitalon, epi, aedg), Pinealon 84 (pinealon, pinelaon), TA1 25 (ta1, ta-1, thymosin a1, thymosin alpha), Vilon 23 (vilon), Thymulin 21 (thymulin), GHK 20 (ghk*), Thymalin 14 (thymalin), MOTS-c 10 (mot-c, mots-c), SS-31 8 (ss-31, elamipretide, forzinity), KPV 5 (kpv). The term epi leaves out epi pen. He objects to the umbrella word: "There is almost nothing similar about BPC-157 and Semaglutide" (2025-09-18) [p:1968797767058194559].
+- **Circadian rhythm and light: 392** (circadian*, sun*, light, led, leds, infrared, ir, uv, uva, uvb, photon*, photonic*, wavelength*, lux, clock*, melanopsin, jet lag, alan). He ranks it above compounds: "Circadian rhythmicity is still more important than all the hyped compounds" (2026-06-05) [p:2062910300945625282], and again on 2026-10-31 [p:2116596849591394680].
+- **Hormones: 369** (hormon*, testosterone, trt, hrt, dht, androgen*, estrogen*, progesterone, pregnenolone, dhea, thyroid*, t3, tsh, cortisol, lh, gh, igf-1, msh, melanocortin*, pomc, steroid*, growth hormone). Testosterone or TRT 115 (testosterone, trt), DHT 61 (dht), Melanocortin 43 (msh, a-msh, melanocortin*, pomc, mc1r, mc3r, mc4r, mc5r), Thyroid 35 (thyroid*, t3, tsh).
+- **Supplements: 231** (supplement*, supps, supp, melatonin, vitamin*, magnesium, glycine, creatine, nac, thiamine, b1, theanine, l-theanine, zinc, nad, nad+, nmn, urolithin, taurine, inositol, nattokinase, caffeine, coffee, vit d, vit c). Melatonin 73 (melatonin), Vitamin D 24 (vitamin d, vit d), Caffeine 20 (caffeine, coffee), Creatine 17 (creatine), Glycine 12 (glycine), Thiamine 11 (thiamine, b1), Magnesium 10 (magnesium). He tells beginners that supplements are "the wrong place to start" (2025-01-02) [p:1874811324703855030].
+- **Thymus and immune markers: 212** (thymus*, thymic, thymalin, thymulin, thymogen, thymosin*, thymopause, thymodepressin, ta1, ta-1, lympho*, alc, cd4*, cd8*, immun*). One post is just four lines: "Circadian calibration", "Thymus regeneration", "Mitochondrial energization" and "Masculine androgenization" (2026-06-01) [p:2061301332162888144].
+- **Sleep and recovery: 161** (sleep*, rem, insomnia*, nap, naps, hrv, dream*, recovery). "You don't need a sleep protocol. You need to live a life that naturally results in good sleep" (2025-07-08) [p:1942597366554742942].
+- **Nutrition and diet: 140** (diet*, protein, sugar*, carb, carbs, food*, fasting, eat, eating, meal*, keto*, fructose, collagen, calorie*, honey, fruit*, seed oil, seed oils, orange juice). Runs from the sugar diet in May and June 2025 [p:1929207056579621106] to orange juice in September 2026 [p:2101839379295854926].
+- **GLP-1 and weight-loss drugs: 131** (glp*, semaglutide, sema, tirz*, reta, retatrutide, retanxiety, ozempic, wegovy, orforglipron, amylin, cagri*). Retatrutide 41 (reta, retatrutide, retanxiety), Tirzepatide 16 (tirz*). "I'm not a GLP-1 maxi" is his framing on 2025-11-07: "Im a GLP-1 realist" [p:1986917086304870672].
+- **Labs and biomarkers: 122** (lab, labs, a1c, apob, apo-b, ldl*, biomarker*, lympho*, alc, cd4*, insulin, ng/dl, shbg, apo b, blood work, biological age). Position: "Less lab tests, more physical exam and functional assessments" (2026-04-02) [p:2039780886703669413].
+- **Regulation, access and market: 122** (fda, compounding, compounded, ruo, pcac, patent*, pharmacy, pharmacies, telehealth, dea, wada, category 1, category 2, research chem, research chems, research grade, controlled substance). See *Positions and predictions*.
+- **Hair and skin: 115** (hair*, scalp*, alopecia, bald*, skin, finasteride, minoxidil, norwood, ghk*). Centred on his name for hair loss, "Energetic Alopecia" (2025-05-19) [p:1924574156169023824].
+- **Mitochondria: 86** (mitochond*, nad, nad+, ss-31, mot-c, mots-c, urolithin, methylene blue). "We are at the early stages of mitochondrial medicine" (2025-01-15) [p:1879555565887885805].
+- **Training: 77** (hiit, workout*, training, train, lift, lifting, deadlift*, bench, exercise*, gym, vo2max, vo2, sprint*, cardio, burpee*, preworkout, pre-workout). HIIT 23 (hiit). Full interval schemes on 2025-01-22 [p:1882148236661854698].
+- **Devices: 33** (chroma, getchroma, skyportal, emrtek, bulb, bulbs, sauna*, wearable*, whoop, oura, glasses, blockers, red light panel, red light therapy, sky portal).
 
 **How the emphasis moved** (kept posts per quarter, 2025 Q1 to 2026 Q4; the last quarter stops at 2026-12-22):
 
 | Theme or compound | 25Q1 | 25Q2 | 25Q3 | 25Q4 | 26Q1 | 26Q2 | 26Q3 | 26Q4 |
 |---|---|---|---|---|---|---|---|---|
-| All kept posts | 294 | 162 | 172 | 215 | 259 | 132 | 326 | 222 |
-| Circadian and light | 93 | 53 | 59 | 49 | 43 | 25 | 52 | 34 |
-| Peptides and bioregulators | 32 | 9 | 40 | 81 | 131 | 56 | 130 | 92 |
-| Thymus and immune | 25 | 12 | 9 | 27 | 50 | 18 | 62 | 37 |
-| Epithalon | 4 | 0 | 0 | 19 | 29 | 10 | 21 | 17 |
+| All kept posts | 260 | 147 | 158 | 194 | 241 | 120 | 319 | 215 |
+| Circadian and light | 88 | 50 | 57 | 41 | 44 | 25 | 52 | 35 |
+| Peptides and bioregulators | 32 | 8 | 37 | 81 | 126 | 52 | 132 | 94 |
+| Thymus and immune | 17 | 10 | 9 | 23 | 43 | 15 | 62 | 33 |
+| Epithalon | 4 | 0 | 0 | 19 | 30 | 10 | 21 | 17 |
 | Pinealon | 4 | 2 | 0 | 15 | 32 | 7 | 7 | 17 |
-| DHT | 19 | 16 | 7 | 2 | 5 | 3 | 8 | 5 |
-| Melanocortin (MSH, POMC) | 6 | 1 | 1 | 0 | 3 | 0 | 27 | 4 |
-| Thyroid (T3, TSH) | 0 | 1 | 1 | 1 | 1 | 3 | 25 | 7 |
+| DHT | 16 | 15 | 7 | 2 | 5 | 3 | 8 | 5 |
+| Melanocortin (MSH, POMC) | 6 | 1 | 1 | 0 | 3 | 0 | 27 | 5 |
+| Thyroid (T3, TSH) | 0 | 1 | 1 | 1 | 1 | 3 | 22 | 6 |
 
 - **Reading (interpretation).** Early 2025 is light, HIIT and DHT. From December 2025 his own Epithalon and Pinealon tests take over [p:2002035933349347657] [p:2002426262858723798]. July 2026 brings a burst on MSH and TSH as rival fates of tyrosine [p:2072759882458202607]. Vilon and other thymus peptides follow in the autumn [p:2121249716696678855].
 
@@ -75,9 +75,10 @@ What he argues, with his own words where they carry the claim. Studies he links 
 
 - **Light is a dose, and the ratio matters.** 2025-05-13: "Long wavelength light speeds up mitochondrial electron transport and lowers inflammation" and short wavelength light does the opposite [p:1922379867750072594]. 2026-09-09: compare infrared-rich sunlight with blue-rich LED light, then "Increase the numerator, limit the denominator" [p:2097665320676716554]. Overdose is possible: "Yes you can overdose on light and end up increasing oxidative stress" (2025-04-07) [p:1909282888232919547].
 - **Blue light belongs in the day.** 2025-10-03: at night "need way of <500nm, maybe up to 550nm", which reads as keeping away from those wavelengths (interpretation of his typo); in the day "460-490nm light to turn on your clocks" [p:1974154816323793222]. 2026-03-11: "The more you block blue at night, the better you respond to blue during the day" [p:2031782273599881566].
-- **From morning light to light all day.** In January 2025 he asked for 10-15 minutes at sunrise and 10-15 at midday (2025-01-02) [p:1874811324703855030]. By 2026-08-15 it is "You have to microdose sun all day" [p:2088445433165049948], and on 2026-09-07 "30 minute morning walk + a few 2-5 minute outdoor sun sessions" [p:2096986151559348452].
+- **Morning light, plus light through the day.** 2025-01-02: 10-15 minutes at sunrise and 10-15 at midday [p:1874811324703855030]. 2025-02-10: "IR light all day" [p:1888815982967427266]. 2026-08-15: "You have to microdose sun all day" [p:2088445433165049948]. 2026-09-07: "30 minute morning walk + a few 2-5 minute outdoor sun sessions" [p:2096986151559348452]. His own practice on 2025-07-15 already had this form; see *Regimens he reports using*.
 - **Not at any dose.** 2026-07-07: with a UV index of 11 and Fitzpatrick 2/3 skin he stays in, because "There's plenty of IR, UVA, UVB at 8:30am without needing to cook my skin" [p:2074587552951234894]. He urges skin checks before heavy sun exposure (2025-08-17, 2025-08-17) [p:1957078324754165958] [p:1957078419860263216].
 - **Evening blue light raises next-day UV risk.** 2026-04-11: citing an animal model without melanopsin, "UV light becomes a lot more harmful" [p:2043065433297949182]. 2026-05-01: all-day LED light is an "anti sunscreen" [p:2050304371142053981].
+- **Light tells the brain the season.** 2026-07-05: blue light for 16 hours a day without UV to the eyes means "you don't get the high melatonin of winter nor the hormonal boost of summer" [p:2073848467060076690].
 - **Sun is about MSH, not vitamin D.** 2025-05-14: vitamin D is "my top 3 biomarker if not THE top one" [p:1922675411668091048]. 2026-07-21: high vitamin D without supplements is "just a proxy for high melanocortin tone" [p:2079691413902832049]. 2026-07-07: he wants to replace "Sun = vitamin D" with "Sun = MSH" [p:2074569126035791928]. Reading (interpretation): the marker he ranked first in 2025 becomes a stand-in for another hormone in 2026.
 - **MSH and TSH compete for tyrosine.** 2026-07-02: "MSH: tyrosine into melanin (day phase)", "TSH: tyrosine into thyroxine (night phase)" [p:2072759882458202607]. It rests on a thyroid self-experiment (2026-07-01) [p:2072368880299986948] and one patient he describes on 2026-07-17, after which he writes "MSH & TSH theory seems to be confirmed" [p:2077912928326688939].
 - **Test your own clock.** 2026-04-20: he reads falling asleep while scrolling under bright light, or not becoming alert in bright light, as loss of melanopsin function [p:2046329252635943229]. For men, a testosterone test at 8am and again at 5pm: equal values mean "a blunted circadian, aged response" (2025-03-13) [p:1900184640939581893].
@@ -101,7 +102,7 @@ What he argues, with his own words where they carry the claim. Studies he links 
   - The telomere claim is "the least interesting part of the compound" (2026-02-07) [p:2020222093321961959].
   - It helps when life is irregular and will not take normal sleep and "make it supraphysiologic" (2025-12-22) [p:2003120971167981731].
   - Oral and injectable are "different compounds to me" (2026-08-08) [p:2086194043126755565]. Switching to enteric-coated oral Epithalon made results "really multiplied" in people he tested (2026-03-30) [p:2038419660463596004].
-  - Human data he cites: a 2022 study in "560 participants who had jet lag" or stress, with more melatonin at night and more cortisol in the morning (2026-06-06) [p:2063328478670545390]. An earlier post complains that the Russian paper gives no exact doses (2025-12-26) [p:2004645107296076005].
+  - Human data he cites: a 2022 study in "560 participants who had jet lag" or stress, with more melatonin at night and more cortisol in the morning (2026-06-06) [p:2063328478670545390]. On 2025-12-26 he discusses an oral human study in stressed and jet lagged people that gives no exact doses; his own estimate is "somewhere between a few hundred micrograms to 1-2mg, but it's not 100% clear" [p:2004645107296076005]. That post does not name the paper; that it is the 2022 study is likely but unconfirmed (interpretation).
   - Retatrutide seems to cancel it: "I've seen people not get the HRV boost from Epithalon while on even low doses of Reta" (2026-08-02) [p:2083732807642456456].
 - **Pinealon.**
   - "It's a brain peptide (brain mitochondria and metabolism)" and "Sleep effects are often transient, paradoxical" (2026-03-15) [p:2033324281246126261]. He stresses that it comes from cortex, not pineal gland (2025-12-19) [p:2001808503166636506].
@@ -116,9 +117,9 @@ What he argues, with his own words where they carry the claim. Studies he links 
 
 ### Thymus and immunity
 
-- **Thymus first.** 2025-06-03: he calls it "your most important longevity organ", one that "self destructs starting in late puberty" [p:1929877412621570544]. 2026-03-29: thymus growth needs "high melatonin", "low androgens", "low cortisol", "high GH", "high prolactin" and "low sympathetic drive", found in the first hours of deep sleep [p:2038376506129580449].
+- **Thymus first.** 2025-03-27: "Thymus shrinks after puberty. More focus needed on T cells and Thymus" [p:1905255042124583132]. 2025-06-03: "your most important longevity organ self destructs starting in late puberty" [p:1929877412621570544]; that post does not name the organ, and reading it as the thymus is interpretation. 2026-03-29: thymus growth needs "high melatonin", "low androgens", "low cortisol", "high GH", "high prolactin" and "low sympathetic drive", found in the first hours of deep sleep [p:2038376506129580449].
 - **Androgens shrink it, GH grows it.** 2025-02-24: "Testosterone shrinks the thymus" and "Growth hormone/IGF-1 grows the thymus" [p:1894152475395199444].
-- **Lymphocyte counts are ignored.** 2026-09-22: he wants people around him at "a cd4/cd8 ratio above 1, a cd4 count above 800 and a lymph/mono ratio >5" [p:2102417621601951813]. 2026-07-15: almost every cancer patient under 40 he evaluates has a low count and "a ratio <4" [p:2077482330567147747]. This is his bedside observation; no dataset is linked.
+- **Lymphocyte counts are ignored.** 2026-09-22: he wants people around him at "a cd4/cd8 ratio above 1, a cd4 count above 800 and a lymph/mono ratio >5" [p:2102417621601951813]. 2026-07-15: almost every cancer patient under 40 he evaluates has a low count and "a ratio <4" [p:2077482330567147747]. 2025-10-25: a young HIV-negative patient whose immune cells "looked like it was HIV/AIDS"; "I am doing this weekly. No other doctor in the hospital is checking" [p:1982140015628214297]. These are his bedside observations; no dataset is linked.
 - **More is not better.** 2026-12-08: TA1 "doesn't raise lymphocytes" and what matters is "more of the right type and in ratio" [p:2130336532284441071]. 2026-12-08: in cancer patients it can [p:2130337403332329716].
 - **Hormonal birth control may shrink the thymus.** Raised on 2026-04-02 [p:2039536162474471747] and 2026-07-21 [p:2079693149539360876]. On 2026-10-17 he says a preprint he quotes gives "data to support that" [p:2111419616446865456]; the quoted author, @WesleyEichorn, calls it a small study [p:2111419616446865456].
 - **Thymalin, thymulin, thymogen.** 2026-06-01: thymalin is a complex of several bovine thymus peptides, thymulin a single 9-amino-acid hormone [p:2061549522296435171]. 2026-03-25: "DONT TAKE" thymogen [p:2036595768614854912], because CD4 counts fell in people who did (2026-03-25) [p:2036596267699282326].
@@ -131,6 +132,7 @@ What he argues, with his own words where they carry the claim. Studies he links 
 - **DHT is underrated, and serum is not scalp.** 2025-03-17: it is involved in hair loss and also has "important neuropsychiatric and sexual roles" [p:1901702340610228722]. 2026-07-22: hair loss goes with low to normal serum androgens "but high scalp DHT levels" [p:2079936963508097453]. 2025-06-03: with finasteride "the risks are asymmetric" [p:1929892011605422174].
 - **Hair loss is energetic and immune.** 2025-05-19: mitochondria govern DHT overproduction and DHT then remodels the scalp [p:1924574156169023824]. 2025-06-07: a Chinese study leads him to write "Looks like we were right about Energetic Alopecia after all" [p:1931365674330603594].
 - **Backdoor DHT.** 2026-03-31: progesterone can become DHT without passing through testosterone, and the route likely fails before the main one [p:2039083431301370317]. 2026-07-07: older men seem to get more libido from progesterone, and "Topical should be more effective than oral for this" [p:2074294096169246806].
+- **Progesterone and fertility in women.** 2025-02-10: women who have children in their 40s are more likely to live past 100; he asks whether pregnancy hormones protect or whether late fertility only marks good health, and concludes "Fertility is the real longevity biomarker" [p:1889031895784325523]. 2026-07-21: with high progesterone through the 30s and 40s, women "End up 50 looking 35" [p:2079717703443681631].
 - **Pregnenolone.** 2026-11-18: he reads "LDL-c/pregnenolone ratio" as a marker of T3 uptake [p:2123151581571105036]. 2026-09-14: he is "skeptical" that it replaces hCG on TRT and proposes a 17OH-progesterone test [p:2099491493895606583]. On 2026-10-24 he takes a user's negative result, 300mg twice daily, as confirmation [p:2114035236510289968].
 
 ### Weight-loss drugs
@@ -148,7 +150,7 @@ What he argues, with his own words where they carry the claim. Studies he links 
 - **Collagen works through its peptides.** 2025-06-30: eating it likely delivers GHK and other short chains that signal repair [p:1939738457045336298].
 - **Sugar and orange juice.** 2025-05-29: "Sugar doesn't cause insulin resistance" [p:1928082165582946781]. 2026-09-21: "Orange juice is amazing" and fructose fear is irrelevant "in an iso-caloric state" [p:2101839379295854926]. 2026-12-10: a patient who had read about drinking a liter a day added orange juice without cutting fat calories and "ballooned up in weight" [p:2130840281591460158].
 - **HIIT.** 2025-01-22: "literally just 4 minutes of HIIT a week", and "more than creatine or any other supplement" [p:1882139596924092606].
-- **Labs confirm, they do not lead.** 2026-07-05: making ideal labs the end goal "isn't it" [p:2073853110473420902]. 2026-09-02: biological age tests built on lab markers "are really dumb" [p:2094976640216703470].
+- **Labs confirm, they do not lead.** 2025-01-04: he credits @bryan_johnson for "pretty comprehensive lab panels at reasonable prices" [p:1875688546675409251]. 2026-07-05: making ideal labs the end goal "isn't it" [p:2073853110473420902]. 2026-09-02: biological age tests built on lab markers "are really dumb" [p:2094976640216703470].
 - **Heart disease: look inside the artery.** 2026-12-04: he has patients with very high LDL and clean CT angiograms and others with normal lipids and damage [p:2128901327069774327]. 2026-12-08: "I prefer using Repatha/Ezetimibe combo for those who can afford Repatha" [p:2130156304480247935].
 
 ## Positions and predictions
@@ -160,10 +162,12 @@ One entry per regimen and date. A field he does not give is `not stated`. Nothin
 **Pinealon**
 - 2025-12-20 [p:2002426262858723798]. Dose 3mg. Route oral. Timing "tonight", sleep restricted to 6 hours. Duration: solo test night; course not stated. Purpose: test of its sleep effect. Result: deep sleep 27%, REM "up to 35% of total".
 - 2026-01-03 [p:2007527982034989209]. Dose 2-3mg. Route not stated. Timing: 60 minutes before HIIT. Duration not stated. Purpose: training output (as read from the post). Result: "I squeeze out more output per round", clearer afterwards.
-- 2026-01-25 [p:2015468312835264851]. Dose 1mg. Route not stated. Timing: before bed. Duration: past a first week; total not stated. Purpose: not stated beyond where "most people start". Result: "The first week 1mg would make me so sleepy", later subtle "with 0 brain fog".
+- 2026-01-25 [p:2015468312835264851]. Dose 1mg. Route and timing not stated. Duration: past a first week; total not stated. Purpose not stated. Result: "The first week 1mg would make me so sleepy", later subtle "with 0 brain fog".
+- 2026-03-15 [p:2033324283225903180]. Dose, route and timing not stated. It once made him "so sleepy I could barely stay awake"; now it is "my go to when I want to be sharp, especially with sleep deprivation".
 - Breaks: "a few weeks off" and restarted (2026-02-10) [p:2021036918931325121]; out for 2 weeks and restarted, with vivid dreams on return (2026-03-27) [p:2037529836345086417]; "off Pinealon for a few weeks now and still enjoying most of the benefits" (2026-07-29) [p:2082522838570016992]. Doses not stated. On 2026-03-27 he thinks a break "likely potentiates the compound" [p:2037531027745513533].
 
 **Epithalon**
+- 2025-12-17 [p:2001405858513850376], 2025-12-18 [p:2001669505697853864]. An oral compound he does not name. Dose not stated. Test: bed 2 hours late, blue light until bed, sleep cut to 6 hours. Result: deep sleep "was preserved", where such a night usually gives him about 1 hour. Next night, with "a hefty dose of daytime UVA", bright blue light until sleep and no blockers: "37% deep sleep and 61% restorative total". Reading (interpretation): probably his first Epithalon experiment, since the 2025-12-19 post calls itself the second.
 - 2025-12-19 [p:2002035933349347657]. Dose 6mg, alone. Route oral. Timing not stated. Duration: his second Epithalon experiment; length not stated. Purpose: test of sleep. Result: "6 hours of sleep. 30% deep", HRV up.
 - 2025-12-27 [p:2004949035745247499] and 2026-02-10 [p:2021029202213097510]. "Epithalon + blue light blockers + sunrise every morning". Dose, route and cycle not stated. Whether the second post reports his own routine or a recommendation is not explicit.
 - 2026-10-28 [p:2115479929340969004]. "I love the oral + injectable Epithalon combo", with bright light by day and blue light blocked at night. Doses, timing and cycle not stated. Purpose: gut clock and central clock together.
@@ -178,6 +182,7 @@ One entry per regimen and date. A field he does not give is `not stated`. Nothin
 **Travel and jet lag**
 - 2026-06-10 [p:2064729559325405309], 2026-06-10 [p:2064729592552681868]. Before travel: "120+mg melatonin (night before)", TA1 (dose not stated), "2g vit c", "6mg oral Epithalon". Carried: high-dose melatonin, oral Pinealon, oral Epithalon, oral BPC-157 "in case of upset stomach", a SkyPortal mini; doses not stated. Timing: melatonin 3-4 hours before bedtime. Purpose: circadian adaptation and mitochondrial protection. Result: "I've noticed Epi + melatonin have synergy here".
 - 2026-09-09 [p:2097521643270664258]. "2mg Pinealon" and "240mg melatonin" on a travel day. Route, timing and result not stated.
+- 2026-07-12 [p:2076397214314934644]. Before flights, "something similar" to the routine of the quoted @Cernovich (usual dose of nattokinase, a chewed baby aspirin, compression socks), plus "a nice juicy dose of melatonin the night before or during if it's a night flight". Doses not stated.
 - 2026-10-14 [p:2110378883417842106]. "high dose melatonin and Pinealon for sleep", "Ta1 and oral thymus peptides for immune support". Doses not stated. Result: "Switched over by day 3".
 - 2026-11-06 [p:2118693164462526487]. Dubai to Miami: "high dose melatonin, progesterone, Epithalon, pinelaon, adrenal extracts, thyroxine and circadian sun viewing/light blocking". Doses, routes and timing not stated. Result: "switched over to EST in 1 day".
 - 2026-11-19 [p:2123501883079922059]. Travel pack: nac, bpc, vit c, zinc, pinealon, Epithalon, melatonin, electrolytes, magnesium, pregnenolone, thymoquinone. He wished he had brought glycine, b1 and lactoferrin. Doses not stated. Purpose: "keep immunity up and jet lag".
@@ -204,18 +209,21 @@ One entry per regimen and date. A field he does not give is `not stated`. Nothin
 - 2026-07-09 [p:2075251997188722689]. Tyrosine with daytime sun. Dose not stated. Result: "I'm getting quite dark quickly".
 - 2026-09-17 [p:2100580724000661931]. A myostatin inhibitor, not named. Dose and duration not stated. Result: "my old joint injuries got much worse".
 - 2025-01-04 [p:1875601703594291524]. Nicotine gum in medical school. Dose not stated. Result: "good results with less side effects" than he saw from Adderall.
+- 2025-03-07 [p:1898108505107972375]. Planned, not yet taken: "A caffeine pill" delayed "for 7-8 hours", swallowed before bed. Product and dose not stated.
 - 2025-01-06 [p:1876121267444854974]. Deer antler velvet at 18, to raise IGF-1. Dose not stated. Result: a week of erectile failure; he stopped.
-- 2026-11-25 [p:2125696776158257223]. Modafinil, prescribed for 28-hour calls in residency [p:2125696772643405985]. Dose not stated. Result: "the modafanil sucked".
+- 2026-11-25 [p:2125696772643405985], 2026-11-25 [p:2125696776158257223]. Modafinil, prescribed for 28-hour calls in residency. Dose not stated. Result mixed by generic manufacturer: "Some worked. Some made me feel awful". Apart from "a few items that were amazing" it "sucked", and he went on with caffeine. He blames fake generics.
 - 2025-05-27 [p:1927385352789983601]. Honey and sugar diet experiment begins. Amounts, duration and result not stated in that post.
 
 **Light, skin and training**
 - 2025-09-10 [p:1965832124076011870], 2025-09-10 [p:1965832126634594488]. Red light to the sternum, "few times a week", with a Chroma Iron Forge. Session length not stated. Purpose: bone marrow and "probably the thymus right behind it". Result: "Early data but bullish".
 - 2026-03-12 [p:2032149650585895089], 2026-03-12 [p:2032149655333785965], 2026-03-20 [p:2035097649901445334]. IR, UVA and UVB from sun and a Chroma Trinity while fasting for Ramadan, about 20 days. Session length not stated. Result: far less appetite at sunset; appetite returned when he stopped for 3-4 days and fell again when he resumed. He warns against copying it.
 - 2026-01-08 [p:2009347787624992852]. SkyPortal and red portal lamps on "almost all day when inside".
+- 2025-07-15 [p:1944924145088930089]. Sunlight microdosing: "walk outside intermittently throughout the work day". Minutes not stated. Result not stated.
 - 2025-09-09 [p:1965476292058644889]. "I personally dermastamp face/hair and apply topical GHK-cu". Strength and frequency not stated.
 - 2026-06-01 [p:2061556526909919349]. Asked for his looksmaxxing protocol: "Sunrise and sunset sun", "RLT", "Topical GHK from mirror skin", "Low dose topical progesterone at night". Doses not stated.
-- 2025-01-22 [p:1882148236661854698]. HIIT menu, all sets all out: assault bike or battle ropes 8 rounds of 10 seconds on, 20 off; ropes 1 minute, 4 minutes rest, bike 1 minute; rower 20 on, 40 off for 10 rounds. He repeats the bike version on 2025-06-11 [p:1932917429136724372].
+- 2025-01-22 [p:1882148236661854698]. HIIT menu, all sets all out: assault bike or battle ropes 8 rounds of 10 seconds on, 20 off; ropes 1 minute, 4 minutes rest, bike 1 minute; rower 20 on, 40 off for 10 rounds; for the "young/ not fragile", sprint the straight and walk the rest of the track, "Repeat 8-10x". He repeats the bike version on 2025-06-11 [p:1932917429136724372].
 - 2025-01-24 [p:1882887834736144855]. The 10/20 format for 4 minutes "after a 5 minute cold plunge".
+- 2025-01-11 [p:1878140206219489613]. HIIT after @farbood: "1 minute battle ropes", "4 minutes rest", "1 minute assault bike", all out. Result: "enhanced energy, elevated mood, and easier to cut weight".
 
 **Injury**
 - 2025-02-21 [p:1892996009300762653]. Six months after ACL and meniscus surgery: "light, cold/heat, peptides, PT, PRP, hormones, nerve stims". Products, doses and schedule not stated; he holds back the details.
@@ -230,12 +238,13 @@ One entry per regimen and date. A field he does not give is `not stated`. Nothin
 
 - **Beginner's three steps** (2025-01-02): "Go to bed by 10pm", no eating 2-3 hours before that, 30 minutes of sun daily [p:1874811324703855030].
 - **Weekly minimum** (2025-01-23): "HIIT 4 Minutes a week", "Sunrise walk 10 minutes a day", "Midday sun 5 min minimum a day", 30 minutes without a phone before bed [p:1882545075944911268].
-- **Sleep list** (2025-02-10), answering a request for his nighttime stack: magnesium, "1g L-theanine", chamomile, slow breathing, baking soda, blue light blocked at night, "caffeine well timed", "BPC used if too much". Doses other than L-theanine not stated [p:1888815982967427266].
+- **Sleep list** (2025-02-10), answering a request for his nighttime stack [p:1888815982967427266]. Low cortisol: light habits, breathing, scheduling, magnesium. High melatonin: "blue light blocked, low LUX light at night, IR light all day, UV-A to convert serotonin into melatonin". GABA: "1g L-theanine, chamomile". CO2: "slow breathing, baking soda". Adenosine: "caffeine well timed, BPC used if too much, lots of deep work". Sleep pressure: "sleep 16 hours after morning light > 10k lux". Supplement doses other than L-theanine not stated.
 - **Bodyweight HIIT** (2025-01-22): 10 burpees, 1 minute rest, 8-10 rounds; or 5 burpees, 30 seconds rest, 10 rounds [p:1882174449233137929].
 - **Melatonin timing** (2026-06-15): "3-4 hours before sleep onset"; taken right before bed it "likely pushes the clock forward" [p:2066576912529625436].
-- **Pinealon and Epithalon timing.** Move Epithalon "earlier or in the am" if it worsens sleep (2026-01-26) [p:2015836810145120709]. Morning Epithalon goes "on empty stomach" for some (2025-12-28) [p:2005345897874706692]. Epithalon dose is "very individual" and his patients "test and check" (2026-07-30) [p:2082643150376698133].
+- **Pinealon, how to start** (2026-01-25): "1mg Pinealon before bed" is "where most people start"; if the person gets more alert, "it's a morning compound not a night time" [p:2015468312835264851]. Route and duration not stated.
+- **Epithalon timing.** Move Epithalon "earlier or in the am" if it worsens sleep (2026-01-26) [p:2015836810145120709]. Morning Epithalon goes "on empty stomach" for some (2025-12-28) [p:2005345897874706692]. Epithalon dose is "very individual" and his patients "test and check" (2026-07-30) [p:2082643150376698133].
 - **Resilience list** (2026-09-03): magnesium for stress, Epithalon for rhythm, blue light blockers for eyes, dopamine fasts, lactoferrin for gut, zinc for immunity, thymalin for degradation. Doses not stated [p:2095651176171889060].
-- **Nineteen compounds, no comment** (2026-09-08): Magnesium, Glycine, Pregnenolone, DHEA, Epithalon, Progesterone, Nattokinase, Zinc, Thiamine, NAC, TUDCA, Vitamin E, Pinealon, Lactoferrin, BPC-157, Thymus extracts, Melatonin, Desiccated oyster, Taurine. The post does not say whether he takes, recommends or merely ranks them [p:2097119320950370623].
+- **Nineteen compounds** (2026-09-08): Magnesium, Glycine, Pregnenolone, DHEA, Epithalon, Progesterone, Nattokinase, Zinc, Thiamine, NAC, TUDCA, Vitamin E, Pinealon, Lactoferrin, BPC-157, Thymus extracts, Melatonin, Desiccated oyster, Taurine [p:2097119320950370623]. The post does not say whether he takes, recommends or ranks them. The same day he quotes it with "you're still better off with taking these 3", his pinned joke list of sleep, gym and food [p:2097323188925726976].
 - **Type 2 diabetes** (2025-05-29): "Metformin", "GLP-1" and "Pioglitazone", "Aggressive and early", an approach he takes from a podcast [p:1928112045721014592].
 - **A diabetic smoker with high blood pressure, on DAPT** (2026-07-29): quit smoking, lipids "way down", "SGLT2, actos, low dose glp-1", ARB in place of amlodipine, gym and protein. Planned: TRT, Epithalon, Vesugen. Doses not stated. Nattokinase held back over bleeding risk [p:2082530687606030618].
 - **Blood pressure** (2026-04-28): "an ARB like losartan" rather than a supplement [p:2049217660215513201].
@@ -286,21 +295,21 @@ The protocol belongs to the quoted author; his reaction is given separately.
 
 ## Network
 
-Counts are kept quotes of each author, by command. He quotes himself in 275 kept posts.
+Counts are kept quotes of each author, by command. He quotes himself in 259 kept posts.
 
-- **Vladimir Khavinson** (not quoted; named in 48 kept posts, alias Khavinson only). Source of the bioregulators. "all credit is due to Dr Vladimir Khavinson for his work", and next to Brenden Henry for translating the Russian studies (2026-10-22) [p:2113215986178388062].
-- **@AJA_Cortes, 21.** Bodybuilding culture and cardiovascular screening. He praises Cortes's heart-disease work (2026-12-02) [p:2128213090831667229] and agrees with his finding that bioglutide is a scam (2025-10-10) [p:1976710667651748156].
-- **@hubermanlab, 17.** Host of his peptide episode (2026-06-01) [p:2061448875198796250]. Huberman's statement that Pinealon is the "GLP of sleep" (2025-03-11) is where one of his long posts on deep and REM sleep starts (2025-03-11) [p:1899448150043316675].
+- **Vladimir Khavinson** (not quoted; named in 47 kept posts, search term khavinson*). Source of the bioregulators. "all credit is due to Dr Vladimir Khavinson for his work", and next to Brenden Henry for translating the Russian studies (2026-10-22) [p:2113215986178388062].
+- **@AJA_Cortes, 19.** Bodybuilding culture and cardiovascular screening. He praises Cortes's heart-disease work (2026-12-02) [p:2128213090831667229] and agrees with his finding that bioglutide is a scam (2025-10-10) [p:1976710667651748156].
 - **@RogerSeheult, 17.** NAC dosing for flu (2025-12-14) [p:2000248629555335317], near-infrared light (2025-07-10) [p:1943308887840690659], and the 2028 lamp-efficiency rule (2026-07-01) [p:2072432277376901363].
-- **@caloriesproper2, 14.** Circadian syndrome as a better predictor than metabolic syndrome, the quoted author's claim (2026-07-31) [p:2083026329377947821].
+- **@hubermanlab, 15.** Host of his peptide episode (2026-06-01) [p:2061448875198796250]. Huberman's statement that Pinealon is the "GLP of sleep" (2025-03-11) is where one of his long posts on deep and REM sleep starts (2025-03-11) [p:1899448150043316675].
+- **@caloriesproper2, 13.** Circadian syndrome as a better predictor than metabolic syndrome, the quoted author's claim (2026-07-31) [p:2083026329377947821].
 - **@EricTopol, 11.** Both target and source. Bakri rejects his blanket view of peptides (2025-07-14) [p:1944567303196360996], and uses the immune papers he posts, such as one on thymulin (2026-07-21) [p:2079657808623280241].
-- **@BioReg_, 9, and @PepMariner, 8.** Russian peptide literature. "Two dudes have been uncovering great amounts of Russian literature on peptides" (2026-11-25) [p:2125396231434477647].
-- **@BlueLightDiet, 8, and @zaidkdahhaj, 7.** Light and blue-light avoidance: phone red mode (2026-11-09) [p:2119859263707418887] and an Epsom salt bath he calls a "Major hack" (2026-02-02) [p:2018190650085425454].
+- **@BioReg_, 9, and @PepMariner, 9.** Russian peptide literature. "Two dudes have been uncovering great amounts of Russian literature on peptides" (2026-11-25) [p:2125396231434477647].
+- **@BlueLightDiet, 8, and @zaidkdahhaj, 6.** Light and blue-light avoidance: phone red mode (2026-11-09) [p:2119859263707418887] and an Epsom salt bath he calls a "Major hack" (2026-02-02) [p:2018190650085425454].
 - **@DrAlexTatem, 7.** Peptide regulation and Reta. "Dr Alex Tatem has you covered here" (2026-09-16) [p:2100313089971286320].
-- **@DrPatrick, 3.** Anktiva, a drug he hopes will help low lymphocyte counts (2026-06-01) [p:2061441071075529148]: "The real anti aging med" (2026-01-23) [p:2014499266954490128].
-- **@PGC1a_RB, 6.** Tested androgen receptor genetics with him (2025-05-07) [p:1920116246613467595].
 - **@Patterdude, 6.** California assemblyman Joe Patterson, as a quoted link shows (2026-02-20) [p:2024935322254278660]; the testosterone and DHT bill (2026-08-25) [p:2092064554008359181].
-- **@BerbarianWizard, 5.** Pregnenolone and progesterone; he disagrees on pregnenolone for fertility (2026-09-14) [p:2099491493895606583].
+- **@PGC1a_RB, 5.** Tested androgen receptor genetics with him (2025-05-07) [p:1920116246613467595].
+- **@BerbarianWizard, 4.** Pregnenolone and progesterone; he is "skeptical" of the quoted claim that people on TRT can prefer pregnenolone to hCG (2026-09-14) [p:2099491493895606583].
+- **@DrPatrick, 4.** Anktiva. 2026-01-20: "It's going to be the new biohacking drug of choice", and he says @DrPatrick used it during the pandemic as a self-described T-cell vaccine [p:2013673527992557611]. 2026-07-22: he predicts it "will work much better if coupled with thymulin, and possibly TA1 down the line" [p:2080048067580170747]. 2026-06-01: for one patient with very low lymphocytes he sees no commercial option besides some thymus peptides until it is approved [p:2061441071075529148].
 - **Clinics and vendors he names.** Chroma for light (code ABUD, see *Identity*). @mirrorskinco for topical GHK (2026-07-05) [p:2073843392434553292]. @marekhealth for CAG testing (2025-05-07) [p:1920116249280860412]. @anagenxyz, whom he calls "my boys", on scalp DHT (2026-09-21) [p:2102064362722840928]. @superpower's peptide service, for hiring Tatem (2026-10-31) [p:2116449145787466000]. Negative: DNA Complete / Nebula Genomics, "Stay away" (2026-10-19) [p:2112330574807572685].
 
 ## Sources and links
@@ -317,38 +326,39 @@ Counts are kept quotes of each author, by command. He quotes himself in 275 kept
   - Bromantane, two papers (2026-07-05) [p:2073912358884475011]. A heart failure study he calls "nothingburger" (2026-11-21) [p:2124158514893570280] [p:2124158524808888521]; that it concerns melatonin is read from his next post (2026-11-21) [p:2124158918020800555].
   - Thymogen and thymic size, one self-experiment on fightaging.org (2026-03-25) [p:2036595768614854912].
 - **BPC-157 history.** He calls @Sara_Talpos's Undark article "the best narrative article on BPC-157 that I've heard" (2026-06-29) [p:2071659624550596904], and links her Science piece on organoid tests with "less than stellar results" (2026-12-17) [p:2133708234041217362].
-- **Trials.** He quotes @xthemaxdose (2026-09-25) on an injectable BPC-157 trial after rotator cuff surgery at the University of Arkansas, NCT07803250 [p:2103901386710884808], and links the Enhanced Games study, NCT07568574 (2026-05-22) [p:2057840084427432393].
+- **Trials.** He quotes @xthemaxdose (2026-09-25) on an injectable BPC-157 trial after rotator cuff surgery at the University of Arkansas, NCT07803250 [p:2103901386710884808], and links NCT07568574 when asked which substances are allowed (2026-05-22) [p:2057840084427432393]. That this is the Enhanced Games study is read from the next day's post, where he answers a user on @enhanced_games that the first-year "compound list is limited and carefully done under the confines of an IRB" (2026-05-23) [p:2058226159243174257].
 - **Vendors and products by link or name.** Chroma [p:2009347787624992852], GeneticLifehack [p:2009347787624992852], Calibrate [p:2072364535751782879], Ne1.study [p:2078837283323834753], Mirror Skin [p:2073843392434553292].
 
 ## Signal posts
 
-Posts with a protocol or advice others could copy, ranked by likes. Which posts qualify is my selection (interpretation); more-liked posts without one are left out; the most-liked captured post (11,904 likes) is an aphorism that triage skipped.
+Posts with a protocol or advice others could copy, ranked by likes. Which posts qualify is my selection (interpretation); more-liked posts without one are left out; the most-liked captured post (11,904 likes) is an aphorism that triage skipped, and the most-liked kept post (7,012 likes) is an observation about late motherhood, reported under *Hormones* [p:1889031895784325523].
 
 1. 2,972 likes, 2025-01-08. Cheap red light: a bulb under $20 in a 250W fixture [p:1877129252786651517].
 2. 2,716 likes, 2025-03-08. Red light to the thymus "might end up being the one intervention" for recent damage [p:1898391290351640720]; his own reply: "Still a research question, not definitive" [p:1898448513320763769].
-3. 2,012 likes, 2025-02-18. No 200mg caffeine drinks for ordinary days [p:1891980786217193541].
-4. 1,728 likes, 2026-09-03. The 7-day challenge before tadalafil or PT-141 [p:2095603343074967938].
-5. 1,621 likes, 2025-09-01. Magnesium, glycine and inositol daily; no doses [p:1962594508182552830].
-6. 1,612 likes, 2025-08-10. Open the blinds: "light is part of recovery" for hospital patients [p:1954572914029953142].
-7. 1,568 likes, 2026-09-21. Orange juice [p:2101839379295854926]; read with the weight-gain case of 2026-12-10 [p:2130840281591460158].
-8. 1,535 likes, 2026-09-08. The nineteen-compound list; no doses [p:2097119320950370623].
-9. 1,505 likes, 2026-03-20. Thiamine HCL "3-600+mg BID" [p:2035080019039678603].
-10. 1,433 likes, 2025-02-06. DHEA for his mother; no dose [p:1887609498577027246], and "This isn't for everyone" in his reply [p:1887712589934723494].
-11. 1,126 likes, 2026-10-23. What Pinealon, Epithalon and Vilon each feel like [p:2113702147766243766].
-12. 1,116 likes, 2025-09-10. Red light to the sternum a few times a week [p:1965832124076011870].
-13. 1,110 likes, 2026-11-06. Users on Epithalon asleep "around 10-11pm" and up "by 5/6am" [p:2118691640403497000].
-14. 944 likes, 2025-01-22. Four minutes of HIIT a week [p:1882139596924092606].
-15. 902 likes, 2026-03-27. The morning stack [p:2037549314566926574].
-16. 897 likes, 2025-02-10. The sleep list with 1g L-theanine [p:1888815982967427266].
-17. 660 likes, 2025-01-22. The HIIT menu [p:1882148236661854698].
-18. 596 likes, 2025-12-19. 6mg oral Epithalon on 6 hours of sleep [p:2002035933349347657].
-19. 568 likes, 2026-06-10. The travel protocol: fewer likes, but the most complete dosed regimen in the set (interpretation) [p:2064729559325405309].
+3. 2,348 likes, 2025-03-07. A caffeine pill delayed 7-8 hours, taken before bed; he had not tried it yet [p:1898108505107972375].
+4. 2,012 likes, 2025-02-18. No 200mg caffeine drinks for ordinary days [p:1891980786217193541].
+5. 1,728 likes, 2026-09-03. The 7-day challenge before tadalafil or PT-141 [p:2095603343074967938].
+6. 1,621 likes, 2025-09-01. Magnesium, glycine and inositol daily; no doses [p:1962594508182552830].
+7. 1,612 likes, 2025-08-10. Open the blinds: "light is part of recovery" for hospital patients [p:1954572914029953142].
+8. 1,568 likes, 2026-09-21. Orange juice [p:2101839379295854926]; read with the weight-gain case of 2026-12-10 [p:2130840281591460158].
+9. 1,535 likes, 2026-09-08. The nineteen-compound list; no doses [p:2097119320950370623], and his follow-up that sleep, gym and food come first [p:2097323188925726976].
+10. 1,505 likes, 2026-03-20. Thiamine HCL "3-600+mg BID" [p:2035080019039678603].
+11. 1,433 likes, 2025-02-06. DHEA for his mother; no dose [p:1887609498577027246], and "This isn't for everyone" in his reply [p:1887712589934723494].
+12. 1,126 likes, 2026-10-23. What Pinealon, Epithalon and Vilon each feel like [p:2113702147766243766].
+13. 1,116 likes, 2025-09-10. Red light to the sternum a few times a week [p:1965832124076011870].
+14. 1,110 likes, 2026-11-06. Users on Epithalon asleep "around 10-11pm" and up "by 5/6am" [p:2118691640403497000].
+15. 944 likes, 2025-01-22. Four minutes of HIIT a week [p:1882139596924092606].
+16. 902 likes, 2026-03-27. The morning stack [p:2037549314566926574].
+17. 897 likes, 2025-02-10. The sleep list with 1g L-theanine [p:1888815982967427266].
+18. 660 likes, 2025-01-22. The HIIT menu [p:1882148236661854698].
+19. 596 likes, 2025-12-19. 6mg oral Epithalon on 6 hours of sleep [p:2002035933349347657].
+20. 568 likes, 2026-06-10. The travel protocol: fewer likes, but the most complete dosed regimen in the set (interpretation) [p:2064729559325405309].
 
 ## Open questions
 
 - **Which way does Pinealon's dose run?** He says low doses stimulate and high doses sedate (2026-12-15) [p:2132923151512469612], yet reports that 1mg made him "so sleepy" at first (2026-01-25) [p:2015468312835264851] and that 2-3mg helped his HIIT (2026-01-03) [p:2007527982034989209]. He says the dose "will vary person to person, and by route" [p:2132923151512469612]. Habituation could also explain it (interpretation).
 - **What are his doses for the thymus protocol?** Thymalin is quarterly and TA1 prophylactic, with no dose, route or course length (2026-11-13) [p:2121255615897165838]. He explains the delay as wanting "to be thorough" (2026-03-25) [p:2036596267699282326].
-- **How much melatonin?** 600mg+ [p:1999324475826012518], 120+mg [p:2064729559325405309], 240mg [p:2066338935882785008]. He gives no rule for choosing, and notes that the lethal dose is "not established for humans" (2026-09-02) [p:2094951416980963498].
+- **How much melatonin?** He separates doses by purpose: under .3mg for sleep signalling and higher doses for "whole body mitochondrial effects" (2026-07-07) [p:2074563962000347267], and during travel "we aren't targeting sleep directly" (2026-07-07) [p:2074567107367555275]. What he does not say is how to choose between his own high doses: 120+mg [p:2064729559325405309], 240mg [p:2066338935882785008] and 600mg+ [p:1999324475826012518]. He notes that the lethal dose is "not established for humans" (2026-09-02) [p:2094951416980963498].
 - **Epithalon cycle.** 6mg oral appears twice, as a sleep test [p:2002035933349347657] and before travel [p:2064729559325405309]. Days per course, courses per year and the injectable dose are not stated in the captured posts cited here.
 - **Thiamine.** "3-600+mg" (2026-03-20) can be read as 300 to 600+ mg or literally [p:2035080019039678603].
 - **BPC-157 for his own injuries.** No dose, route or schedule [p:2018409592196304916]; "Do we know the optimal dosing? No" (2026-02-03) [p:2018501213688586748].

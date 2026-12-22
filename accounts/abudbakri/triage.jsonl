@@ -34,11 +34,11 @@
 {"id":"2130860127079297416","keep":true,"reason":"auto: substantive length"}
 {"id":"2130850392082907587","keep":true,"reason":"auto: substantive length"}
 {"id":"2130840923575873720","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
-{"id":"2130840283877343432","keep":true,"reason":"auto: substantive length"}
+{"id":"2130840283877343432","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2130840281591460158","keep":true,"reason":"auto: substantive length"}
 {"id":"2130826109675770201","keep":true,"reason":"auto: substantive length"}
 {"id":"2130476993783427441","keep":true,"reason":"auto: substantive length"}
-{"id":"2130342376313139545","keep":true,"reason":"auto: substantive length"}
+{"id":"2130342376313139545","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2130341997089305081","keep":true,"reason":"auto: substantive length"}
 {"id":"2130340285398028775","keep":true,"reason":"auto: substantive length"}
 {"id":"2130337403332329716","keep":true,"reason":"auto: substantive length"}
@@ -59,9 +59,9 @@
 {"id":"2128229621976137877","keep":false,"reason":"judged skip: engagement question with no protocol content"}
 {"id":"2128213090831667229","keep":true,"reason":"auto: substantive length"}
 {"id":"2128151068286800310","keep":true,"reason":"auto: substantive length"}
-{"id":"2128147561592852751","keep":true,"reason":"auto: substantive length"}
+{"id":"2128147561592852751","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2128147265718194566","keep":true,"reason":"auto: substantive length"}
-{"id":"2128145999839605025","keep":true,"reason":"auto: substantive length"}
+{"id":"2128145999839605025","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2127922651431829948","keep":true,"reason":"auto: substantive length"}
 {"id":"2127912584087318877","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2127905880607998007","keep":true,"reason":"judged keep: warns of bunk epithalon on the market"}
@@ -172,7 +172,7 @@
 {"id":"2122897184442273844","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2122839398479966482","keep":true,"reason":"auto: substantive length"}
 {"id":"2122565122262806595","keep":true,"reason":"judged keep: endorses the quoted author's protocol or claim (sunlight for hospital patients)"}
-{"id":"2122456077572964630","keep":false,"reason":"judged skip: reaction with no protocol content"}
+{"id":"2122456077572964630","keep":true,"reason":"judged keep: comments on the quoted Thymalin and Thymulin dream report"}
 {"id":"2122376805349003489","keep":true,"reason":"auto: substantive length"}
 {"id":"2122009021544911341","keep":true,"reason":"judged keep: position: Chonluten as the lung counterpart of BPC"}
 {"id":"2121770149271498920","keep":false,"reason":"judged skip: joke; no protocol content"}
@@ -184,7 +184,7 @@
 {"id":"2121396661000008102","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2121388393129226463","keep":true,"reason":"auto: substantive length"}
 {"id":"2121321112273637870","keep":false,"reason":"judged skip: engagement question with no protocol content"}
-{"id":"2121296571677729205","keep":true,"reason":"auto: substantive length"}
+{"id":"2121296571677729205","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2121295226489000285","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
 {"id":"2121292354632266007","keep":true,"reason":"auto: substantive length"}
 {"id":"2121291171951685652","keep":true,"reason":"auto: substantive length"}
@@ -222,7 +222,7 @@
 {"id":"2119554968063537256","keep":true,"reason":"judged keep: asks about allergy change on TA1, quoted author reports his result"}
 {"id":"2119554836635046335","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2119554822773096772","keep":true,"reason":"auto: substantive length"}
-{"id":"2119553745319006526","keep":true,"reason":"auto: substantive length"}
+{"id":"2119553745319006526","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2119547716640329970","keep":true,"reason":"auto: substantive length"}
 {"id":"2119545706482389007","keep":true,"reason":"auto: substantive length"}
 {"id":"2119539618567921763","keep":true,"reason":"auto: substantive length"}
@@ -250,15 +250,15 @@
 {"id":"2117992274487366135","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2117990382927761594","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2117990053586653589","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
-{"id":"2117600547406807232","keep":true,"reason":"auto: substantive length"}
+{"id":"2117600547406807232","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2117597968366710955","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
-{"id":"2117584465476346051","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2117584465476346051","keep":true,"reason":"judged keep: names a mechanism for the quoted cyclosporine hair result"}
 {"id":"2117301445364203815","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2117286923601653968","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
-{"id":"2117286778109669514","keep":true,"reason":"auto: substantive length"}
+{"id":"2117286778109669514","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2117286056374726674","keep":true,"reason":"auto: substantive length"}
 {"id":"2117279852915233206","keep":false,"reason":"judged skip: reaction with no protocol content"}
-{"id":"2116920976755638469","keep":true,"reason":"auto: substantive length"}
+{"id":"2116920976755638469","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2116903601134244189","keep":true,"reason":"auto: substantive length"}
 {"id":"2116646338775715916","keep":true,"reason":"auto: substantive length"}
 {"id":"2116641465137058005","keep":true,"reason":"judged keep: position: some bioregulators could count as naturally occurring supplements"}
@@ -284,10 +284,10 @@
 {"id":"2115522146583613558","keep":true,"reason":"judged keep: endorses the quoted author's protocol or claim (3mg oral epithalon on night shifts)"}
 {"id":"2115503442718507127","keep":true,"reason":"auto: substantive length"}
 {"id":"2115502602368512111","keep":true,"reason":"auto: substantive length"}
-{"id":"2115496061624013076","keep":true,"reason":"auto: substantive length"}
+{"id":"2115496061624013076","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2115480474458247427","keep":true,"reason":"auto: substantive length"}
 {"id":"2115479929340969004","keep":true,"reason":"auto: substantive length"}
-{"id":"2115475519013843084","keep":true,"reason":"auto: substantive length"}
+{"id":"2115475519013843084","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2115471343483506881","keep":true,"reason":"auto: substantive length"}
 {"id":"2115470183355834706","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2115469917877121433","keep":true,"reason":"auto: substantive length"}
@@ -306,12 +306,12 @@
 {"id":"2114053180027973924","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2114052564933316949","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"2114035236510289968","keep":true,"reason":"judged keep: passes on the quoted pregnenolone 17OHP result as confirming his doubt"}
-{"id":"2114027537953386889","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
-{"id":"2114027096574161371","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
+{"id":"2114027537953386889","keep":true,"reason":"judged keep: rates the juice he takes S tier; quoted own post names urolithin A and B"}
+{"id":"2114027096574161371","keep":true,"reason":"judged keep: rates the juice he takes; thread names urolithin A and B"}
 {"id":"2114026641550909938","keep":true,"reason":"judged keep: reports taking urolithin A and B"}
 {"id":"2114022351042195951","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2113978681362383167","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
-{"id":"2113894523856458112","keep":false,"reason":"judged skip: reaction with no protocol content"}
+{"id":"2113894523856458112","keep":true,"reason":"judged keep: endorses the quoted report of a Dalargin phase 3 trial"}
 {"id":"2113884378489356720","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2113880135367893013","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2113705983407227172","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
@@ -326,10 +326,10 @@
 {"id":"2113188906074083509","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2113117847912354188","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2113005244502483407","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
-{"id":"2112987086013993301","keep":true,"reason":"auto: substantive length"}
+{"id":"2112987086013993301","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2112970520652341441","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2112970515036139803","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
-{"id":"2112915306725425283","keep":false,"reason":"judged skip: reaction with no protocol content"}
+{"id":"2112915306725425283","keep":true,"reason":"judged keep: endorses the quoted claim on tadalafil and NAION risk"}
 {"id":"2112905957701550106","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2112894973507158525","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2112894407259337188","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
@@ -362,7 +362,7 @@
 {"id":"2110644590789132325","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2110382411296997645","keep":true,"reason":"auto: substantive length"}
 {"id":"2110381925705957831","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
-{"id":"2110381176716227004","keep":true,"reason":"auto: substantive length"}
+{"id":"2110381176716227004","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2110379583077794054","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2110379321580028299","keep":true,"reason":"auto: substantive length"}
 {"id":"2110378997662044193","keep":true,"reason":"judged keep: endorses the quoted author's protocol or claim (Pinealon and Epitalon sleep regimen result)"}
@@ -391,7 +391,7 @@
 {"id":"2102416198483013849","keep":true,"reason":"auto: substantive length"}
 {"id":"2102415177362849807","keep":true,"reason":"auto: substantive length"}
 {"id":"2102410772634911145","keep":false,"reason":"judged skip: joke; no protocol content"}
-{"id":"2102376609596744131","keep":true,"reason":"auto: substantive length"}
+{"id":"2102376609596744131","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2102265481780662511","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2102197200877199458","keep":true,"reason":"auto: substantive length"}
 {"id":"2102086437617504336","keep":true,"reason":"auto: substantive length"}
@@ -402,7 +402,7 @@
 {"id":"2102063098521866363","keep":true,"reason":"auto: substantive length"}
 {"id":"2102037417972863119","keep":true,"reason":"auto: substantive length"}
 {"id":"2102031628935831820","keep":true,"reason":"judged keep: names Vesugen as the answer to the quoted stem cell claim"}
-{"id":"2101855486056464817","keep":true,"reason":"judged keep: endorses the quoted author's protocol or claim (orange juice does not raise uric acid)"}
+{"id":"2101855486056464817","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2101839379295854926","keep":true,"reason":"auto: substantive length"}
 {"id":"2101404095135584596","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"2101385860331798774","keep":false,"reason":"judged skip: reaction with no protocol content"}
@@ -500,7 +500,7 @@
 {"id":"2092410757233394110","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2092408602443366434","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2092406636921188722","keep":true,"reason":"auto: substantive length"}
-{"id":"2092318303851274503","keep":true,"reason":"auto: substantive length"}
+{"id":"2092318303851274503","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2092064554008359181","keep":true,"reason":"auto: substantive length"}
 {"id":"2090864898863780153","keep":true,"reason":"auto: substantive length"}
 {"id":"2090833016847536626","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
@@ -514,7 +514,7 @@
 {"id":"2089068504552964517","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2088949311056847296","keep":true,"reason":"auto: substantive length"}
 {"id":"2088796446069858349","keep":true,"reason":"judged keep: links calibrate.day and the quoted user result of his circadian protocol"}
-{"id":"2088634615628025988","keep":true,"reason":"auto: substantive length"}
+{"id":"2088634615628025988","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2088445433165049948","keep":true,"reason":"judged keep: advice: sun exposure across the whole day, not only the morning"}
 {"id":"2088350661855330394","keep":true,"reason":"auto: substantive length"}
 {"id":"2087924089537118421","keep":true,"reason":"auto: substantive length"}
@@ -538,7 +538,7 @@
 {"id":"2085872641349697966","keep":true,"reason":"auto: substantive length"}
 {"id":"2085870784741077122","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"2085866401265582182","keep":true,"reason":"auto: substantive length"}
-{"id":"2085836602291687665","keep":true,"reason":"auto: substantive length"}
+{"id":"2085836602291687665","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2085814155454693750","keep":true,"reason":"auto: substantive length"}
 {"id":"2085791087701176613","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2085791086077960497","keep":true,"reason":"auto: substantive length"}
@@ -623,7 +623,7 @@
 {"id":"2081053643495887268","keep":true,"reason":"judged keep: links the study described in the parent post"}
 {"id":"2081053638416621995","keep":true,"reason":"auto: substantive length"}
 {"id":"2081029906230804600","keep":true,"reason":"auto: substantive length"}
-{"id":"2080859230064759180","keep":true,"reason":"auto: substantive length"}
+{"id":"2080859230064759180","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2080833992685916273","keep":true,"reason":"auto: substantive length"}
 {"id":"2080823298674634958","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2080822868703846448","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
@@ -728,13 +728,13 @@
 {"id":"2078459533731758283","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2078459531512951207","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2078316893128327678","keep":false,"reason":"judged skip: joke; no protocol content"}
-{"id":"2078303758283579613","keep":false,"reason":"judged skip: reaction with no protocol content"}
+{"id":"2078303758283579613","keep":true,"reason":"judged keep: endorses the quoted report of peptides for a shoulder injury"}
 {"id":"2077912928326688939","keep":true,"reason":"auto: substantive length"}
 {"id":"2077810506778419684","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"2077599655484166279","keep":true,"reason":"auto: substantive length"}
 {"id":"2077596542039642370","keep":true,"reason":"auto: substantive length"}
 {"id":"2077590159374319706","keep":true,"reason":"auto: substantive length"}
-{"id":"2077534432282685529","keep":true,"reason":"auto: substantive length"}
+{"id":"2077534432282685529","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2077515277814972599","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2077491942200607123","keep":true,"reason":"auto: substantive length"}
 {"id":"2077482334077825407","keep":true,"reason":"judged keep: credits the quoted lymphocyte count study"}
@@ -777,7 +777,7 @@
 {"id":"2074536887876989229","keep":true,"reason":"auto: substantive length"}
 {"id":"2074336712772424151","keep":true,"reason":"auto: substantive length"}
 {"id":"2074313722521387120","keep":true,"reason":"auto: substantive length"}
-{"id":"2074298488180085194","keep":true,"reason":"auto: substantive length"}
+{"id":"2074298488180085194","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2074297709373321381","keep":true,"reason":"auto: substantive length"}
 {"id":"2074296987382620398","keep":true,"reason":"auto: substantive length"}
 {"id":"2074296624080425030","keep":true,"reason":"auto: substantive length"}
@@ -886,7 +886,7 @@
 {"id":"2063320208086102319","keep":false,"reason":"judged skip: clinical anecdote or diagnosis talk; no intervention"}
 {"id":"2063283822293291101","keep":true,"reason":"auto: substantive length"}
 {"id":"2062910300945625282","keep":true,"reason":"auto: substantive length"}
-{"id":"2061905907831992425","keep":true,"reason":"auto: substantive length"}
+{"id":"2061905907831992425","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2061606395724837242","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2061605504074543412","keep":true,"reason":"auto: substantive length"}
 {"id":"2061592082716996084","keep":true,"reason":"auto: substantive length"}
@@ -913,7 +913,7 @@
 {"id":"2061302227873243169","keep":true,"reason":"judged keep: marks the four focus areas as his direction"}
 {"id":"2061301332162888144","keep":true,"reason":"judged keep: names his four focus areas"}
 {"id":"2061288296924451254","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
-{"id":"2059123500091392440","keep":true,"reason":"auto: substantive length"}
+{"id":"2059123500091392440","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2059113171756171733","keep":true,"reason":"auto: substantive length"}
 {"id":"2059113168165867722","keep":true,"reason":"auto: substantive length"}
 {"id":"2058959203470082427","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
@@ -921,18 +921,18 @@
 {"id":"2058769226274578443","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2058627094096285806","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2058623422440386917","keep":true,"reason":"auto: substantive length"}
-{"id":"2058620338502860923","keep":true,"reason":"auto: substantive length"}
+{"id":"2058620338502860923","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2058617258424025421","keep":false,"reason":"judged skip: says a depicted protocol is wrong without stating the real one"}
 {"id":"2058600622786801994","keep":true,"reason":"auto: substantive length"}
-{"id":"2058596961805369405","keep":true,"reason":"auto: substantive length"}
+{"id":"2058596961805369405","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2058594586168291817","keep":true,"reason":"auto: substantive length"}
 {"id":"2058593433363841087","keep":true,"reason":"auto: substantive length"}
 {"id":"2058593104568234378","keep":true,"reason":"auto: substantive length"}
-{"id":"2058592064808620383","keep":true,"reason":"auto: substantive length"}
+{"id":"2058592064808620383","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2058590673306341384","keep":true,"reason":"auto: substantive length"}
-{"id":"2058589943950369132","keep":true,"reason":"auto: substantive length"}
+{"id":"2058589943950369132","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2058584760637862000","keep":false,"reason":"judged skip: joke; no protocol content"}
-{"id":"2058564178529636759","keep":true,"reason":"judged keep: recommends @DrAlexTatem's peptide videos"}
+{"id":"2058564178529636759","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2058281473875284061","keep":true,"reason":"auto: substantive length"}
 {"id":"2058226159243174257","keep":true,"reason":"auto: substantive length"}
 {"id":"2057856896204419221","keep":true,"reason":"auto: substantive length"}
@@ -1007,13 +1007,13 @@
 {"id":"2042369683672993983","keep":true,"reason":"auto: substantive length"}
 {"id":"2042281607890157773","keep":true,"reason":"auto: substantive length"}
 {"id":"2041956106831053024","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
-{"id":"2041922572267483509","keep":true,"reason":"auto: substantive length"}
+{"id":"2041922572267483509","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2041919137937813634","keep":true,"reason":"auto: substantive length"}
 {"id":"2041716641248243921","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2041318275293061207","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"2041318269039346143","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"2041317241116090448","keep":true,"reason":"auto: substantive length"}
-{"id":"2040901732205801725","keep":true,"reason":"auto: substantive length"}
+{"id":"2040901732205801725","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2040885726943060233","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2040885723747008523","keep":true,"reason":"judged keep: rejects the quoted author's claim about an intervention (sunshine and food replacing the pharma and supplement industry)"}
 {"id":"2040883874025427425","keep":true,"reason":"judged keep: position: GLP-1s are not longevity drugs"}
@@ -1027,7 +1027,7 @@
 {"id":"2040540631647625347","keep":false,"reason":"judged skip: relationship aphorism naming cortisol and progesterone; no intervention, dose or measured value"}
 {"id":"2039928829796667739","keep":true,"reason":"auto: substantive length"}
 {"id":"2039914846322671872","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
-{"id":"2039842789748625409","keep":true,"reason":"auto: substantive length"}
+{"id":"2039842789748625409","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2039837475032678585","keep":true,"reason":"auto: substantive length"}
 {"id":"2039781548027977978","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
 {"id":"2039781161346764859","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
@@ -1039,10 +1039,10 @@
 {"id":"2039731435335217296","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2039729406013501635","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"2039729143437517109","keep":true,"reason":"auto: substantive length"}
-{"id":"2039727369922191402","keep":true,"reason":"auto: substantive length"}
+{"id":"2039727369922191402","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2039727367145537685","keep":true,"reason":"auto: substantive length"}
 {"id":"2039725878872252752","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
-{"id":"2039724021298938193","keep":true,"reason":"auto: substantive length"}
+{"id":"2039724021298938193","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2039722025548488827","keep":true,"reason":"auto: substantive length"}
 {"id":"2039552011830698117","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"2039550840923664388","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
@@ -1066,7 +1066,7 @@
 {"id":"2038664281424793791","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2038657090995286290","keep":true,"reason":"auto: substantive length"}
 {"id":"2038617801993421029","keep":false,"reason":"judged skip: joke; no protocol content"}
-{"id":"2038617798835073100","keep":true,"reason":"auto: substantive length"}
+{"id":"2038617798835073100","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2038458371955966072","keep":true,"reason":"auto: substantive length"}
 {"id":"2038422070154162676","keep":true,"reason":"judged keep: limits the gut-clock hypothesis to the oral form of epithalon"}
 {"id":"2038421884535206122","keep":true,"reason":"auto: substantive length"}
@@ -1079,7 +1079,7 @@
 {"id":"2038383723025244308","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
 {"id":"2038381906761576710","keep":true,"reason":"auto: substantive length"}
 {"id":"2038378414068191309","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
-{"id":"2038378412440715633","keep":true,"reason":"auto: substantive length"}
+{"id":"2038378412440715633","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2038377272584122396","keep":true,"reason":"auto: substantive length"}
 {"id":"2038376506129580449","keep":true,"reason":"auto: substantive length"}
 {"id":"2038376279557451848","keep":true,"reason":"auto: substantive length"}
@@ -1101,11 +1101,11 @@
 {"id":"2037587922535567808","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2037587134765560298","keep":true,"reason":"auto: substantive length"}
 {"id":"2037569568521261218","keep":true,"reason":"judged keep: endorses the quoted thiamine 100 mg bid and compares thiamine with creatine"}
-{"id":"2037557447255314601","keep":true,"reason":"auto: substantive length"}
+{"id":"2037557447255314601","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2037554575599931732","keep":true,"reason":"auto: substantive length"}
 {"id":"2037549317142237446","keep":true,"reason":"auto: substantive length"}
 {"id":"2037549314566926574","keep":true,"reason":"auto: substantive length"}
-{"id":"2037531421343146248","keep":true,"reason":"auto: substantive length"}
+{"id":"2037531421343146248","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2037531027745513533","keep":true,"reason":"judged keep: reason for cycling pinealon: a break avoids tachyphylaxis"}
 {"id":"2037529836345086417","keep":true,"reason":"auto: substantive length"}
 {"id":"2037019011133956223","keep":true,"reason":"auto: substantive length"}
@@ -1127,9 +1127,9 @@
 {"id":"2036236115737452673","keep":true,"reason":"auto: substantive length"}
 {"id":"2036147281976762497","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2036141149702987962","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
-{"id":"2036141147371053111","keep":true,"reason":"auto: substantive length"}
+{"id":"2036141147371053111","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2036138406515007527","keep":true,"reason":"auto: substantive length"}
-{"id":"2036136881705156943","keep":true,"reason":"auto: substantive length"}
+{"id":"2036136881705156943","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2036136879830213093","keep":true,"reason":"auto: substantive length"}
 {"id":"2036133710786077078","keep":true,"reason":"auto: substantive length"}
 {"id":"2036133414735323268","keep":true,"reason":"auto: substantive length"}
@@ -1151,7 +1151,7 @@
 {"id":"2035550283552682048","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2035470636869657030","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2035467831853391945","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
-{"id":"2035146302640824824","keep":true,"reason":"auto: substantive length"}
+{"id":"2035146302640824824","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2035146300111692219","keep":true,"reason":"auto: substantive length"}
 {"id":"2035138447875399885","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
 {"id":"2035137467993792952","keep":true,"reason":"auto: substantive length"}
@@ -1160,7 +1160,7 @@
 {"id":"2035100842609786925","keep":true,"reason":"auto: substantive length"}
 {"id":"2035098459259511027","keep":true,"reason":"auto: substantive length"}
 {"id":"2035097649901445334","keep":true,"reason":"auto: substantive length"}
-{"id":"2035096325445013653","keep":true,"reason":"auto: substantive length"}
+{"id":"2035096325445013653","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2035090117401211274","keep":true,"reason":"auto: substantive length"}
 {"id":"2035086258444411000","keep":true,"reason":"auto: substantive length"}
 {"id":"2035086255797805065","keep":true,"reason":"auto: substantive length"}
@@ -1199,17 +1199,17 @@
 {"id":"2031798751875252679","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2031798749614547125","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2031785806822851057","keep":true,"reason":"auto: substantive length"}
-{"id":"2031785803685527723","keep":true,"reason":"auto: substantive length"}
+{"id":"2031785803685527723","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2031782273599881566","keep":true,"reason":"auto: substantive length"}
 {"id":"2031724709474345327","keep":false,"reason":"judged skip: content is only an image"}
 {"id":"2031455159461753150","keep":true,"reason":"auto: substantive length"}
-{"id":"2031441123076669839","keep":true,"reason":"auto: substantive length"}
+{"id":"2031441123076669839","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2031441120312644063","keep":true,"reason":"auto: substantive length"}
-{"id":"2031169232676012511","keep":true,"reason":"auto: substantive length"}
+{"id":"2031169232676012511","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2031168639165255919","keep":false,"reason":"judged skip: career anecdote; no protocol content"}
 {"id":"2031154313591140621","keep":true,"reason":"auto: substantive length"}
 {"id":"2031154310151811075","keep":true,"reason":"auto: substantive length"}
-{"id":"2030048284501495921","keep":true,"reason":"auto: substantive length"}
+{"id":"2030048284501495921","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2030022250989265389","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"2030015151542521895","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
 {"id":"2030015128452878715","keep":false,"reason":"judged skip: joke; no protocol content"}
@@ -1223,7 +1223,7 @@
 {"id":"2028905409189421341","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2028893031882211749","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2028890734963851330","keep":true,"reason":"auto: substantive length"}
-{"id":"2028673232996647191","keep":true,"reason":"auto: substantive length"}
+{"id":"2028673232996647191","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2028639249088795056","keep":true,"reason":"auto: substantive length"}
 {"id":"2027812241844891777","keep":true,"reason":"auto: substantive length"}
 {"id":"2027809504428233096","keep":true,"reason":"auto: substantive length"}
@@ -1248,7 +1248,7 @@
 {"id":"2026378585616093312","keep":true,"reason":"auto: substantive length"}
 {"id":"2026374200068550913","keep":true,"reason":"judged keep: links Dr Patrick's and Khavinson's work as immunorestoration"}
 {"id":"2025948778294075835","keep":true,"reason":"judged keep: qualifies his Anktiva view: promising, not proven"}
-{"id":"2025948773709738154","keep":true,"reason":"auto: substantive length"}
+{"id":"2025948773709738154","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2025284213227094024","keep":true,"reason":"auto: substantive length"}
 {"id":"2024935322254278660","keep":true,"reason":"auto: substantive length"}
 {"id":"2024366684778484152","keep":false,"reason":"judged skip: joke; no protocol content"}
@@ -1334,7 +1334,7 @@
 {"id":"2017273187084750927","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2017273184182231502","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"2017271947118399646","keep":true,"reason":"auto: substantive length"}
-{"id":"2017271944207610062","keep":true,"reason":"auto: substantive length"}
+{"id":"2017271944207610062","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2017253615929581913","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2017058724075192703","keep":false,"reason":"judged skip: bare link without commentary"}
 {"id":"2017058721592136120","keep":true,"reason":"auto: substantive length"}
@@ -1397,13 +1397,13 @@
 {"id":"2013425102709268509","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2013425089606463613","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2013072258697498785","keep":true,"reason":"auto: substantive length"}
-{"id":"2013072256633651397","keep":true,"reason":"auto: substantive length"}
+{"id":"2013072256633651397","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2013071452568727644","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2013069874076238006","keep":false,"reason":"judged skip: content is only an image"}
 {"id":"2012917599189762557","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2012891767629328686","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2012583830369046972","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
-{"id":"2012554072444850660","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2012554072444850660","keep":true,"reason":"judged keep: endorses the quoted 40,000-patient lymphocyte study"}
 {"id":"2012270200314286398","keep":true,"reason":"auto: substantive length"}
 {"id":"2011920140540264612","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2011919057277038626","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
@@ -1422,7 +1422,7 @@
 {"id":"2009657287661744235","keep":true,"reason":"auto: substantive length"}
 {"id":"2009656604824899988","keep":true,"reason":"judged keep: defends using a peptide on the circadian rhythm: \"restoration not hacking\""}
 {"id":"2009652549784351213","keep":true,"reason":"judged keep: example for his point on drugs from animal cells (GLP-1 in Gila monster venom)"}
-{"id":"2009652543975203251","keep":true,"reason":"auto: substantive length"}
+{"id":"2009652543975203251","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2009390181892379101","keep":false,"reason":"judged skip: content is only an image"}
 {"id":"2009386131448848482","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2009386127862714666","keep":true,"reason":"auto: substantive length"}
@@ -1430,7 +1430,7 @@
 {"id":"2009364498034090328","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2009363453652439322","keep":false,"reason":"judged skip: remark on euphemisms, sellers or gym culture; no protocol content"}
 {"id":"2009362422344372621","keep":true,"reason":"auto: substantive length"}
-{"id":"2009362086921703722","keep":true,"reason":"auto: substantive length"}
+{"id":"2009362086921703722","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2009349606417813878","keep":true,"reason":"auto: substantive length"}
 {"id":"2009349149913997515","keep":true,"reason":"auto: substantive length"}
 {"id":"2009347787624992852","keep":true,"reason":"auto: substantive length"}
@@ -1480,7 +1480,7 @@
 {"id":"2006841570046390456","keep":true,"reason":"judged keep: compares metformin with berberine"}
 {"id":"2006841568259613029","keep":true,"reason":"auto: substantive length"}
 {"id":"2006799779377148077","keep":true,"reason":"auto: substantive length"}
-{"id":"2006649369362313438","keep":true,"reason":"judged keep: prediction that 2026 is the year of the thymus"}
+{"id":"2006649369362313438","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2006075903877734545","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2005768576595292412","keep":true,"reason":"auto: substantive length"}
 {"id":"2005345897874706692","keep":true,"reason":"auto: substantive length"}
@@ -1500,7 +1500,7 @@
 {"id":"2004578807437771041","keep":true,"reason":"judged keep: suggests pinealon before HIIT"}
 {"id":"2004576453179105411","keep":false,"reason":"judged skip: refers to an uncaptured post; compound not named"}
 {"id":"2004575658937327884","keep":true,"reason":"auto: substantive length"}
-{"id":"2004454046800007403","keep":true,"reason":"auto: substantive length"}
+{"id":"2004454046800007403","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2004255849712366050","keep":true,"reason":"auto: substantive length"}
 {"id":"2004251862904812021","keep":true,"reason":"auto: substantive length"}
 {"id":"2004250201838821527","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
@@ -1511,11 +1511,11 @@
 {"id":"2003958270374096911","keep":true,"reason":"auto: substantive length"}
 {"id":"2003957941893050662","keep":true,"reason":"auto: substantive length"}
 {"id":"2003675803939410416","keep":true,"reason":"auto: substantive length"}
-{"id":"2003616701661999553","keep":true,"reason":"auto: substantive length"}
+{"id":"2003616701661999553","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2003615684841066839","keep":true,"reason":"auto: substantive length"}
 {"id":"2003613907676725712","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2003613746753863717","keep":true,"reason":"auto: substantive length"}
-{"id":"2003613744841318577","keep":true,"reason":"auto: substantive length"}
+{"id":"2003613744841318577","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2003504121618514268","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"2003503279750414793","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
 {"id":"2003496888948129794","keep":true,"reason":"auto: substantive length"}
@@ -1559,7 +1559,7 @@
 {"id":"2002093024814502264","keep":true,"reason":"auto: substantive length"}
 {"id":"2002050542881948145","keep":true,"reason":"auto: substantive length"}
 {"id":"2002049155494216091","keep":true,"reason":"auto: substantive length"}
-{"id":"2002047600082776300","keep":true,"reason":"auto: substantive length"}
+{"id":"2002047600082776300","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2002046890884648961","keep":true,"reason":"auto: substantive length"}
 {"id":"2002035935685570852","keep":true,"reason":"auto: substantive length"}
 {"id":"2002035933349347657","keep":true,"reason":"auto: substantive length"}
@@ -1619,8 +1619,8 @@
 {"id":"1997725663021961216","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"1997462977197551745","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"1997461427435843719","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
-{"id":"1997073554765148302","keep":true,"reason":"auto: substantive length"}
-{"id":"1997071050966966712","keep":true,"reason":"auto: substantive length"}
+{"id":"1997073554765148302","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
+{"id":"1997071050966966712","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1996715215187222927","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"1996674446711836688","keep":true,"reason":"judged keep: qualifies his low-dose GH prediction: supervision and cancer screening"}
 {"id":"1996660793140826600","keep":true,"reason":"auto: substantive length"}
@@ -1639,9 +1639,9 @@
 {"id":"1995554123291525422","keep":true,"reason":"judged keep: recommends the quoted Glen Jeffery red-light episode"}
 {"id":"1993812806303666339","keep":true,"reason":"auto: substantive length"}
 {"id":"1993393400243274215","keep":true,"reason":"auto: substantive length"}
-{"id":"1993393398599106906","keep":true,"reason":"auto: substantive length"}
-{"id":"1993392699463082348","keep":true,"reason":"auto: substantive length"}
-{"id":"1993392697571463313","keep":true,"reason":"auto: substantive length"}
+{"id":"1993393398599106906","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
+{"id":"1993392699463082348","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
+{"id":"1993392697571463313","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1992622432272990596","keep":true,"reason":"auto: substantive length"}
 {"id":"1992324332241186960","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"1992317655790075943","keep":true,"reason":"auto: substantive length"}
@@ -1676,7 +1676,7 @@
 {"id":"1989140868276887757","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"1989136598131438016","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
 {"id":"1989136595858124967","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
-{"id":"1989073142980178405","keep":true,"reason":"auto: substantive length"}
+{"id":"1989073142980178405","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1989073136357372050","keep":true,"reason":"auto: substantive length"}
 {"id":"1989056309795393558","keep":true,"reason":"auto: substantive length"}
 {"id":"1988416858966708718","keep":true,"reason":"auto: substantive length"}
@@ -1686,7 +1686,7 @@
 {"id":"1987956520307617799","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"1987892588146540577","keep":true,"reason":"auto: substantive length"}
 {"id":"1987891656805532097","keep":true,"reason":"auto: substantive length"}
-{"id":"1987889697792888900","keep":true,"reason":"auto: substantive length"}
+{"id":"1987889697792888900","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1987681265005548020","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"1987681263109771757","keep":true,"reason":"auto: substantive length"}
 {"id":"1987630309970731216","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
@@ -1710,9 +1710,9 @@
 {"id":"1986454945017778422","keep":true,"reason":"auto: substantive length"}
 {"id":"1986240018290237725","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"1986220666019090593","keep":true,"reason":"auto: substantive length"}
-{"id":"1986220151881277449","keep":true,"reason":"auto: substantive length"}
+{"id":"1986220151881277449","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1986219919391006773","keep":true,"reason":"auto: substantive length"}
-{"id":"1986166077794222221","keep":true,"reason":"auto: substantive length"}
+{"id":"1986166077794222221","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1985832643913793790","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"1985782770078224819","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"1985485421875511674","keep":true,"reason":"auto: substantive length"}
@@ -1745,7 +1745,7 @@
 {"id":"1982473634276081828","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"1982186853773291980","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"1982172236434792622","keep":true,"reason":"auto: substantive length"}
-{"id":"1982145193001296150","keep":true,"reason":"auto: substantive length"}
+{"id":"1982145193001296150","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1982140015628214297","keep":true,"reason":"auto: substantive length"}
 {"id":"1981735336716996968","keep":true,"reason":"auto: substantive length"}
 {"id":"1981541371761872934","keep":false,"reason":"judged skip: joke; no protocol content"}
@@ -1762,15 +1762,15 @@
 {"id":"1978134034992558374","keep":false,"reason":"judged skip: news on an electric company's EMF notice; no protocol of his own"}
 {"id":"1978126413665321122","keep":false,"reason":"judged skip: news on an electric company's EMF notice; no protocol of his own"}
 {"id":"1978126398410588536","keep":false,"reason":"judged skip: news on an electric company's EMF notice; no protocol of his own"}
-{"id":"1978109327475871807","keep":true,"reason":"judged keep: discloses wearing yellow blue-light-blocking glasses"}
-{"id":"1977785023693750321","keep":true,"reason":"judged keep: answers how to make space travel healthy with \"Russian pharmaceuticals\""}
+{"id":"1978109327475871807","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
+{"id":"1977785023693750321","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1977782736711717049","keep":false,"reason":"judged skip: space-travel commentary; no intervention"}
 {"id":"1977774849037889742","keep":false,"reason":"judged skip: space-travel commentary; no intervention"}
 {"id":"1977774343813001418","keep":false,"reason":"judged skip: space-travel commentary; no intervention"}
 {"id":"1977762710940004396","keep":false,"reason":"judged skip: space-travel commentary; no intervention"}
 {"id":"1977762228842442818","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
-{"id":"1977761772045292027","keep":true,"reason":"auto: substantive length"}
-{"id":"1977760672802103312","keep":true,"reason":"auto: substantive length"}
+{"id":"1977761772045292027","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
+{"id":"1977760672802103312","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1977733949183971813","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"1977409987824746955","keep":true,"reason":"auto: substantive length"}
 {"id":"1977400972302512136","keep":false,"reason":"judged skip: reaction with no protocol content"}
@@ -1813,14 +1813,14 @@
 {"id":"1975319934499790862","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
 {"id":"1975318351577817093","keep":true,"reason":"auto: substantive length"}
 {"id":"1975296255523013117","keep":true,"reason":"auto: substantive length"}
-{"id":"1974507821317435820","keep":true,"reason":"auto: substantive length"}
+{"id":"1974507821317435820","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1974154816323793222","keep":true,"reason":"auto: substantive length"}
 {"id":"1974153797632201160","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"1974126004064137692","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"1974108241144787216","keep":true,"reason":"auto: substantive length"}
 {"id":"1973971008358101488","keep":true,"reason":"judged keep: names glycine a secondary circadian therapeutic"}
-{"id":"1973913871523225990","keep":true,"reason":"auto: substantive length"}
-{"id":"1973589180690342272","keep":true,"reason":"auto: substantive length"}
+{"id":"1973913871523225990","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
+{"id":"1973589180690342272","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1973580458081611832","keep":true,"reason":"auto: substantive length"}
 {"id":"1973545290738409669","keep":true,"reason":"auto: substantive length"}
 {"id":"1973545286879613044","keep":true,"reason":"auto: substantive length"}
@@ -1843,7 +1843,7 @@
 {"id":"1968840358206279816","keep":true,"reason":"auto: substantive length"}
 {"id":"1968797771076346119","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"1968797767058194559","keep":true,"reason":"auto: substantive length"}
-{"id":"1968454920769769813","keep":true,"reason":"auto: substantive length"}
+{"id":"1968454920769769813","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1968396012378063130","keep":true,"reason":"auto: substantive length"}
 {"id":"1968334194024825080","keep":true,"reason":"auto: substantive length"}
 {"id":"1968326607275516400","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
@@ -1866,16 +1866,16 @@
 {"id":"1967295025748082841","keep":true,"reason":"judged keep: adds exogenous hormones to light and peptides as tools"}
 {"id":"1967295023713792060","keep":true,"reason":"auto: substantive length"}
 {"id":"1967288955541561733","keep":true,"reason":"auto: substantive length"}
-{"id":"1967259663419990140","keep":true,"reason":"auto: substantive length"}
+{"id":"1967259663419990140","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1967083193724793059","keep":true,"reason":"auto: substantive length"}
 {"id":"1967036689077203427","keep":true,"reason":"auto: substantive length"}
-{"id":"1967031946883854442","keep":true,"reason":"judged keep: prediction on thymus interventions as a trend"}
+{"id":"1967031946883854442","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1967024247035023692","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"1967021747565383791","keep":true,"reason":"auto: substantive length"}
 {"id":"1967020438363812134","keep":true,"reason":"auto: substantive length"}
 {"id":"1967019951207874567","keep":true,"reason":"auto: substantive length"}
 {"id":"1967019412751609952","keep":true,"reason":"auto: substantive length"}
-{"id":"1967018668241637805","keep":true,"reason":"auto: substantive length"}
+{"id":"1967018668241637805","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1967018016258093095","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"1967017471363477688","keep":true,"reason":"auto: substantive length"}
 {"id":"1965832974932521167","keep":false,"reason":"judged skip: reaction with no protocol content"}
@@ -1908,7 +1908,7 @@
 {"id":"1962260612555403753","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"1962256449255682329","keep":true,"reason":"auto: substantive length"}
 {"id":"1962226613782991266","keep":false,"reason":"judged skip: reaction with no protocol content"}
-{"id":"1961562068315943377","keep":true,"reason":"auto: substantive length"}
+{"id":"1961562068315943377","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1961510158439498102","keep":true,"reason":"judged keep: endorses the quoted author's protocol or claim (moving a desk into sunlight)"}
 {"id":"1961211723089596609","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"1961190091285774457","keep":true,"reason":"auto: substantive length"}
@@ -1941,7 +1941,7 @@
 {"id":"1957948183251939492","keep":true,"reason":"auto: link with commentary"}
 {"id":"1957947465195483322","keep":true,"reason":"auto: substantive length"}
 {"id":"1957518973140189648","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
-{"id":"1957518933592072305","keep":true,"reason":"auto: substantive length"}
+{"id":"1957518933592072305","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1957513476240470256","keep":true,"reason":"auto: substantive length"}
 {"id":"1957505983376420986","keep":true,"reason":"auto: substantive length"}
 {"id":"1957502618605121564","keep":true,"reason":"auto: substantive length"}
@@ -1961,21 +1961,21 @@
 {"id":"1955715105628545200","keep":false,"reason":"judged skip: science-in-general or AI remark; no intervention"}
 {"id":"1955670488220639269","keep":true,"reason":"judged keep: sarcastic endorsement of the quoted peptide list (\"Peptides don't work\")"}
 {"id":"1955670363884650926","keep":true,"reason":"judged keep: points to his own labs from an n=1 experiment"}
-{"id":"1955670360923455625","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"1955670360923455625","keep":true,"reason":"judged keep: calls the quoted NK cell therapy result promising"}
 {"id":"1955669376121893352","keep":true,"reason":"auto: substantive length"}
 {"id":"1955669260212326765","keep":true,"reason":"auto: substantive length"}
 {"id":"1955669256584212926","keep":true,"reason":"auto: substantive length"}
 {"id":"1955668281370775889","keep":false,"reason":"judged skip: science-in-general or AI remark; no intervention"}
 {"id":"1955445479803851113","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"1955445470840623226","keep":true,"reason":"auto: substantive length"}
-{"id":"1955404397753913855","keep":true,"reason":"auto: substantive length"}
-{"id":"1955404387104498170","keep":true,"reason":"auto: substantive length"}
-{"id":"1955400826337497276","keep":true,"reason":"auto: substantive length"}
+{"id":"1955404397753913855","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
+{"id":"1955404387104498170","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
+{"id":"1955400826337497276","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1955381405380383110","keep":false,"reason":"judged skip: science-in-general or AI remark; no intervention"}
 {"id":"1955379620045594798","keep":false,"reason":"judged skip: science-in-general or AI remark; no intervention"}
 {"id":"1955376855143551226","keep":false,"reason":"judged skip: science-in-general or AI remark; no intervention"}
 {"id":"1955376852803129732","keep":false,"reason":"judged skip: science-in-general or AI remark; no intervention"}
-{"id":"1955375602900545718","keep":true,"reason":"auto: substantive length"}
+{"id":"1955375602900545718","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1955375045519495188","keep":true,"reason":"auto: substantive length"}
 {"id":"1955374338502430848","keep":true,"reason":"auto: substantive length"}
 {"id":"1955366401893601733","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
@@ -1985,7 +1985,7 @@
 {"id":"1954935945306026231","keep":true,"reason":"auto: substantive length"}
 {"id":"1954933359014199322","keep":true,"reason":"auto: substantive length"}
 {"id":"1954920709001744444","keep":true,"reason":"auto: substantive length"}
-{"id":"1954899950032310381","keep":true,"reason":"auto: substantive length"}
+{"id":"1954899950032310381","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1954899397038543085","keep":true,"reason":"auto: substantive length"}
 {"id":"1954738697913696487","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"1954651040609157326","keep":false,"reason":"judged skip: joke; no protocol content"}
@@ -2000,7 +2000,7 @@
 {"id":"1953946329933369603","keep":true,"reason":"auto: substantive length"}
 {"id":"1953942434540610016","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"1953942030658547922","keep":false,"reason":"judged skip: joke; no protocol content"}
-{"id":"1953941931723305062","keep":true,"reason":"judged keep: criticises sellers pushing peptides they know do not work"}
+{"id":"1953941931723305062","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1953941099502088279","keep":true,"reason":"auto: substantive length"}
 {"id":"1953939666803339644","keep":true,"reason":"auto: substantive length"}
 {"id":"1953937823633150460","keep":true,"reason":"auto: substantive length"}
@@ -2067,7 +2067,7 @@
 {"id":"1944573166501916820","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"1944567443869127125","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"1944567303196360996","keep":true,"reason":"auto: substantive length"}
-{"id":"1944563752680235158","keep":true,"reason":"auto: substantive length"}
+{"id":"1944563752680235158","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1944556743067046386","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"1944383273360298336","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"1944383269870444888","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
@@ -2081,13 +2081,13 @@
 {"id":"1942953474607698377","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"1942950920951885856","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"1942947894493122853","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
-{"id":"1942947891515109441","keep":true,"reason":"auto: substantive length"}
+{"id":"1942947891515109441","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1942944532687118521","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"1942644387022020958","keep":false,"reason":"judged skip: only tags another account"}
 {"id":"1942644017235435570","keep":true,"reason":"auto: substantive length"}
 {"id":"1942641173560234365","keep":true,"reason":"auto: substantive length"}
 {"id":"1942633033263374846","keep":true,"reason":"auto: substantive length"}
-{"id":"1942630543952355524","keep":true,"reason":"auto: substantive length"}
+{"id":"1942630543952355524","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1942598873777852610","keep":true,"reason":"auto: substantive length"}
 {"id":"1942597366554742942","keep":true,"reason":"auto: substantive length"}
 {"id":"1942596845697696170","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
@@ -2139,7 +2139,7 @@
 {"id":"1937316009444278724","keep":true,"reason":"auto: substantive length"}
 {"id":"1937315750152405132","keep":true,"reason":"auto: substantive length"}
 {"id":"1937264780705955857","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
-{"id":"1937264594273378713","keep":true,"reason":"auto: substantive length"}
+{"id":"1937264594273378713","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1937233605518152131","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"1936129963243221099","keep":true,"reason":"auto: substantive length"}
 {"id":"1936089670284370238","keep":false,"reason":"judged skip: reaction with no protocol content"}
@@ -2170,7 +2170,7 @@
 {"id":"1932538989430648988","keep":true,"reason":"auto: substantive length"}
 {"id":"1932533394610737359","keep":true,"reason":"auto: substantive length"}
 {"id":"1932235557633167617","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
-{"id":"1932234929263538266","keep":true,"reason":"judged keep: recommends @LaraWeed as a circadian source and passes on her claim"}
+{"id":"1932234929263538266","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1932233316557816185","keep":true,"reason":"auto: substantive length"}
 {"id":"1932232883588251694","keep":true,"reason":"judged keep: states he is very pro-fasting, qualifying the rejection above"}
 {"id":"1932232606168518841","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
@@ -2187,12 +2187,12 @@
 {"id":"1931365681032999068","keep":true,"reason":"judged keep: links the study behind his Energetic Alopecia post"}
 {"id":"1931365674330603594","keep":true,"reason":"auto: substantive length"}
 {"id":"1931154782145966242","keep":true,"reason":"auto: substantive length"}
-{"id":"1931143097414734187","keep":true,"reason":"auto: substantive length"}
+{"id":"1931143097414734187","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1931142618265870548","keep":true,"reason":"auto: substantive length"}
 {"id":"1931142098709045542","keep":true,"reason":"auto: substantive length"}
 {"id":"1930749206853300366","keep":false,"reason":"judged skip: only says the previous post was sarcasm"}
 {"id":"1930744276474094061","keep":true,"reason":"auto: substantive length"}
-{"id":"1930742819020587180","keep":true,"reason":"judged keep: opinion on mass distribution of ketamine"}
+{"id":"1930742819020587180","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1930733021470355498","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
 {"id":"1930731525475279321","keep":false,"reason":"judged skip: reposts a claim on androgens and aggression; no intervention"}
 {"id":"1930723222380839055","keep":false,"reason":"judged skip: joke; no protocol content"}
@@ -2218,17 +2218,17 @@
 {"id":"1929723567274692728","keep":true,"reason":"auto: substantive length"}
 {"id":"1929238826863509630","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"1929237749648728220","keep":true,"reason":"auto: substantive length"}
-{"id":"1929216498469323097","keep":true,"reason":"auto: substantive length"}
+{"id":"1929216498469323097","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1929215476829454812","keep":true,"reason":"auto: substantive length"}
 {"id":"1929212952902828314","keep":true,"reason":"auto: substantive length"}
 {"id":"1929212565927960627","keep":true,"reason":"auto: substantive length"}
-{"id":"1929209655185625276","keep":true,"reason":"auto: substantive length"}
+{"id":"1929209655185625276","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1929208399020867648","keep":true,"reason":"auto: substantive length"}
 {"id":"1929208103364436143","keep":false,"reason":"judged skip: reaction with no protocol content"}
-{"id":"1929207697909653768","keep":true,"reason":"auto: substantive length"}
+{"id":"1929207697909653768","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1929207056579621106","keep":true,"reason":"auto: substantive length"}
 {"id":"1928904886051328296","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
-{"id":"1928827302663553138","keep":true,"reason":"auto: substantive length"}
+{"id":"1928827302663553138","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1928825808828903848","keep":true,"reason":"auto: substantive length"}
 {"id":"1928824629168423214","keep":true,"reason":"auto: substantive length"}
 {"id":"1928817646750806105","keep":true,"reason":"auto: substantive length"}
@@ -2303,15 +2303,15 @@
 {"id":"1924090474190782480","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"1924085665702285734","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"1923911048123514989","keep":false,"reason":"judged skip: joke; no protocol content"}
-{"id":"1923906320761225230","keep":true,"reason":"auto: substantive length"}
+{"id":"1923906320761225230","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1923900045759492416","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
 {"id":"1923899064451813722","keep":false,"reason":"judged skip: clinical anecdote or diagnosis talk; no intervention"}
 {"id":"1923889527887888545","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"1923885968517644478","keep":true,"reason":"judged keep: eats thymus: sheep sweetbreads"}
-{"id":"1923793950109991175","keep":true,"reason":"judged keep: reacts to Montana as a place for peptides (\"Peptides galore\")"}
+{"id":"1923793950109991175","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1923498244547674530","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"1922746322932871462","keep":false,"reason":"judged skip: reaction with no protocol content"}
-{"id":"1922691679854673923","keep":true,"reason":"auto: substantive length"}
+{"id":"1922691679854673923","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1922678947659043196","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"1922675411668091048","keep":true,"reason":"auto: substantive length"}
 {"id":"1922669022249640332","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
@@ -2322,14 +2322,14 @@
 {"id":"1922395599808188613","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
 {"id":"1922379867750072594","keep":true,"reason":"auto: substantive length"}
 {"id":"1922379352974754022","keep":true,"reason":"auto: substantive length"}
-{"id":"1922078008329785645","keep":true,"reason":"auto: substantive length"}
+{"id":"1922078008329785645","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1922076727217442991","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"1922076724038402126","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"1921949386906480757","keep":true,"reason":"auto: substantive length"}
 {"id":"1921740702381408620","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"1921680525258858780","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"1921581052147175847","keep":true,"reason":"auto: substantive length"}
-{"id":"1921558858574491753","keep":true,"reason":"auto: substantive length"}
+{"id":"1921558858574491753","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1921557392963076121","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"1921556603221823858","keep":true,"reason":"auto: substantive length"}
 {"id":"1921321697761808751","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
@@ -2346,7 +2346,7 @@
 {"id":"1920117725697126813","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"1920116249280860412","keep":true,"reason":"auto: substantive length"}
 {"id":"1920116246613467595","keep":true,"reason":"auto: substantive length"}
-{"id":"1920104132087873907","keep":true,"reason":"auto: substantive length"}
+{"id":"1920104132087873907","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1920102471277670759","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"1919899334289555614","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"1919860337962320114","keep":true,"reason":"auto: substantive length"}
@@ -2388,7 +2388,7 @@
 {"id":"1915063370698592518","keep":true,"reason":"auto: substantive length"}
 {"id":"1914099446440501323","keep":true,"reason":"auto: substantive length"}
 {"id":"1914086349428383939","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
-{"id":"1914086343950680082","keep":true,"reason":"auto: substantive length"}
+{"id":"1914086343950680082","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1909341706853687789","keep":true,"reason":"auto: substantive length"}
 {"id":"1909321581714886891","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
 {"id":"1909321140063076414","keep":true,"reason":"auto: substantive length"}
@@ -2448,7 +2448,7 @@
 {"id":"1903104938768732386","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"1903104936222790055","keep":true,"reason":"auto: substantive length"}
 {"id":"1902835545350529393","keep":false,"reason":"judged skip: joke; no protocol content"}
-{"id":"1902835539222634795","keep":true,"reason":"auto: substantive length"}
+{"id":"1902835539222634795","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1902714072921223285","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
 {"id":"1902558750436888637","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
 {"id":"1902558695424454774","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
@@ -2502,8 +2502,8 @@
 {"id":"1899990158466048393","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"1899897910676119658","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"1899882311967268994","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
-{"id":"1899881259117269045","keep":true,"reason":"auto: substantive length"}
-{"id":"1899878537399845247","keep":true,"reason":"auto: substantive length"}
+{"id":"1899881259117269045","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
+{"id":"1899878537399845247","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1899872005299855648","keep":true,"reason":"auto: substantive length"}
 {"id":"1899871160227291352","keep":true,"reason":"auto: substantive length"}
 {"id":"1899870720941056434","keep":true,"reason":"auto: substantive length"}
@@ -2533,7 +2533,7 @@
 {"id":"1898451036358180996","keep":false,"reason":"judged skip: asks readers to answer; no claim of his own"}
 {"id":"1898448513320763769","keep":true,"reason":"auto: link with commentary"}
 {"id":"1898403425643384893","keep":true,"reason":"judged keep: raises pinealon re-sensitizing the pineal gland"}
-{"id":"1898397213128356207","keep":true,"reason":"auto: substantive length"}
+{"id":"1898397213128356207","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1898395539567501520","keep":true,"reason":"auto: substantive length"}
 {"id":"1898391290351640720","keep":true,"reason":"auto: substantive length"}
 {"id":"1898377484099592484","keep":true,"reason":"auto: substantive length"}
@@ -2554,41 +2554,41 @@
 {"id":"1897004879245357521","keep":true,"reason":"auto: substantive length"}
 {"id":"1896978057875034313","keep":false,"reason":"judged skip: satire on telehealth personality drugs; no protocol content"}
 {"id":"1896977555133227430","keep":false,"reason":"judged skip: satire on telehealth personality drugs; no protocol content"}
-{"id":"1896975285373067623","keep":true,"reason":"auto: substantive length"}
+{"id":"1896975285373067623","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1896967643221111255","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
 {"id":"1896967597796810853","keep":false,"reason":"judged skip: satire on telehealth personality drugs; no protocol content"}
 {"id":"1896959720071799001","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
-{"id":"1896958845609795968","keep":true,"reason":"auto: substantive length"}
+{"id":"1896958845609795968","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1896926192173039903","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
 {"id":"1896925469540495826","keep":true,"reason":"auto: substantive length"}
 {"id":"1896923972983206205","keep":true,"reason":"auto: substantive length"}
 {"id":"1896921778116768117","keep":true,"reason":"auto: substantive length"}
 {"id":"1896712685297045612","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
 {"id":"1896602594786869285","keep":true,"reason":"judged keep: endorses the quoted author's protocol or claim (history of light as medicine)"}
-{"id":"1896600612051292356","keep":true,"reason":"auto: substantive length"}
-{"id":"1896573131856486501","keep":true,"reason":"auto: substantive length"}
+{"id":"1896600612051292356","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
+{"id":"1896573131856486501","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1896570326374592937","keep":true,"reason":"auto: substantive length"}
-{"id":"1896567204491260059","keep":true,"reason":"auto: substantive length"}
+{"id":"1896567204491260059","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1896563843243147766","keep":true,"reason":"auto: substantive length"}
 {"id":"1896563840516870206","keep":true,"reason":"auto: substantive length"}
 {"id":"1896292594113798184","keep":true,"reason":"auto: substantive length"}
 {"id":"1896283216035852698","keep":true,"reason":"auto: substantive length"}
 {"id":"1896262200924471636","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
-{"id":"1896227317523038649","keep":true,"reason":"auto: substantive length"}
+{"id":"1896227317523038649","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1896219771957567986","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
-{"id":"1896218859772010592","keep":true,"reason":"auto: substantive length"}
+{"id":"1896218859772010592","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1896212781831201158","keep":true,"reason":"auto: substantive length"}
-{"id":"1896210635517833677","keep":true,"reason":"auto: substantive length"}
+{"id":"1896210635517833677","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1896210632418210134","keep":true,"reason":"auto: substantive length"}
 {"id":"1895855643892040145","keep":false,"reason":"judged skip: Ramadan greeting; mentions his book without content"}
 {"id":"1895501167192662244","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"1895501154265743761","keep":true,"reason":"auto: substantive length"}
 {"id":"1895491567005352375","keep":true,"reason":"auto: substantive length"}
-{"id":"1895482053073985750","keep":true,"reason":"auto: substantive length"}
+{"id":"1895482053073985750","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1895269459377692951","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
 {"id":"1895267234853056692","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
 {"id":"1895261618713567239","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
-{"id":"1895254367084913110","keep":true,"reason":"auto: substantive length"}
+{"id":"1895254367084913110","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1895254080001581566","keep":true,"reason":"judged keep: claim that thymic reserves can be regrown"}
 {"id":"1895203987252826408","keep":true,"reason":"auto: substantive length"}
 {"id":"1895182442711130344","keep":true,"reason":"auto: substantive length"}
@@ -2597,8 +2597,8 @@
 {"id":"1895142670294753304","keep":true,"reason":"auto: substantive length"}
 {"id":"1895140479437808060","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"1895133528322646406","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
-{"id":"1895128385694929236","keep":true,"reason":"auto: substantive length"}
-{"id":"1895126993274053068","keep":true,"reason":"auto: substantive length"}
+{"id":"1895128385694929236","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
+{"id":"1895126993274053068","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1895126991675986210","keep":true,"reason":"auto: substantive length"}
 {"id":"1894807642461348224","keep":true,"reason":"auto: substantive length"}
 {"id":"1894807405386703099","keep":true,"reason":"auto: substantive length"}
@@ -2609,10 +2609,10 @@
 {"id":"1894088711207620923","keep":true,"reason":"auto: substantive length"}
 {"id":"1894078167033205133","keep":true,"reason":"auto: substantive length"}
 {"id":"1893869660547780663","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
-{"id":"1893852107419086873","keep":true,"reason":"auto: substantive length"}
+{"id":"1893852107419086873","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1893848223946813479","keep":true,"reason":"auto: substantive length"}
 {"id":"1893689009106305479","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
-{"id":"1893688293352415720","keep":true,"reason":"auto: substantive length"}
+{"id":"1893688293352415720","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1893680374259093680","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"1893679815133114504","keep":true,"reason":"auto: substantive length"}
 {"id":"1893679250915397902","keep":true,"reason":"auto: substantive length"}
@@ -2643,8 +2643,8 @@
 {"id":"1892225827644825768","keep":true,"reason":"auto: substantive length"}
 {"id":"1892225346134560813","keep":true,"reason":"auto: substantive length"}
 {"id":"1892225340858392739","keep":true,"reason":"auto: substantive length"}
-{"id":"1892019734851293547","keep":true,"reason":"auto: substantive length"}
-{"id":"1892018811941028283","keep":true,"reason":"auto: substantive length"}
+{"id":"1892019734851293547","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
+{"id":"1892018811941028283","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1892017823515374058","keep":true,"reason":"auto: substantive length"}
 {"id":"1891985404804415673","keep":true,"reason":"auto: substantive length"}
 {"id":"1891984131413659954","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
@@ -2668,7 +2668,7 @@
 {"id":"1891581427180814577","keep":true,"reason":"auto: substantive length"}
 {"id":"1891566251144573261","keep":true,"reason":"auto: substantive length"}
 {"id":"1891498109626208560","keep":false,"reason":"judged skip: circadian slogan pointing to a 2023 post; no intervention"}
-{"id":"1891246011412005373","keep":true,"reason":"auto: substantive length"}
+{"id":"1891246011412005373","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1891222944241647917","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"1891221302104707337","keep":true,"reason":"auto: substantive length"}
 {"id":"1891212724383760854","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
@@ -2676,7 +2676,7 @@
 {"id":"1890215571821855154","keep":true,"reason":"auto: substantive length"}
 {"id":"1890111409469689923","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"1890111145475977684","keep":false,"reason":"judged skip: bare news link, no commentary"}
-{"id":"1890110871139148183","keep":true,"reason":"auto: substantive length"}
+{"id":"1890110871139148183","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1890093309475066084","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"1890090507323470138","keep":true,"reason":"auto: substantive length"}
 {"id":"1890088885067346379","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
@@ -2707,8 +2707,8 @@
 {"id":"1888735322856628631","keep":true,"reason":"auto: substantive length"}
 {"id":"1888696095087477022","keep":true,"reason":"auto: substantive length"}
 {"id":"1888346425723068708","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
-{"id":"1887990160912257305","keep":true,"reason":"auto: substantive length"}
-{"id":"1887975432546607478","keep":true,"reason":"judged keep: claim about hormone treatment and marriages"}
+{"id":"1887990160912257305","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
+{"id":"1887975432546607478","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1887940815391179244","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
 {"id":"1887712589934723494","keep":true,"reason":"auto: substantive length"}
 {"id":"1887609752034636238","keep":true,"reason":"auto: substantive length"}
@@ -2719,7 +2719,7 @@
 {"id":"1887333761794372017","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"1887332742784065682","keep":true,"reason":"auto: substantive length"}
 {"id":"1887331289810043083","keep":true,"reason":"auto: substantive length"}
-{"id":"1887257772846424375","keep":true,"reason":"auto: substantive length"}
+{"id":"1887257772846424375","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1884466386027831761","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"1884375178593067124","keep":true,"reason":"auto: substantive length"}
 {"id":"1884311382147096990","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
@@ -2732,7 +2732,7 @@
 {"id":"1883974668186730811","keep":true,"reason":"auto: substantive length"}
 {"id":"1883972242192884055","keep":true,"reason":"auto: substantive length"}
 {"id":"1883965328482525660","keep":true,"reason":"auto: substantive length"}
-{"id":"1883892000182935887","keep":true,"reason":"auto: link with commentary"}
+{"id":"1883892000182935887","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1883889418538459492","keep":true,"reason":"auto: substantive length"}
 {"id":"1883887677814268096","keep":true,"reason":"judged keep: endorses the quoted author's protocol or claim (sunlight effects beyond vitamin D)"}
 {"id":"1883638479365775733","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
@@ -2793,8 +2793,8 @@
 {"id":"1880684529998000160","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
 {"id":"1880684502508527845","keep":true,"reason":"judged keep: tells readers to do the quoted HIIT protocol"}
 {"id":"1880637571149308293","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
-{"id":"1880334818539630943","keep":true,"reason":"auto: substantive length"}
-{"id":"1880316366131196010","keep":true,"reason":"auto: substantive length"}
+{"id":"1880334818539630943","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
+{"id":"1880316366131196010","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1880283696462454854","keep":false,"reason":"judged skip: remark on Khavinson's age at death; no intervention"}
 {"id":"1880283689793540558","keep":true,"reason":"auto: substantive length"}
 {"id":"1880272854094369128","keep":true,"reason":"auto: substantive length"}
@@ -2833,11 +2833,11 @@
 {"id":"1878539979502055934","keep":true,"reason":"auto: substantive length"}
 {"id":"1878499072547459132","keep":true,"reason":"judged keep: recommends incandescents for home lighting; endorses the quoted author's protocol or claim"}
 {"id":"1878494029735973245","keep":true,"reason":"auto: substantive length"}
-{"id":"1878203243064607148","keep":true,"reason":"auto: substantive length"}
+{"id":"1878203243064607148","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"1878200850813944082","keep":false,"reason":"judged skip: advice to food brands on testing; no intervention"}
 {"id":"1878181670047605216","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"1878159603919368636","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
-{"id":"1878153418327658578","keep":true,"reason":"auto: substantive length"}
+{"id":"1878153418327658578","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1878145027429573075","keep":true,"reason":"judged keep: endorses the quoted author's protocol or claim (ivermectin research)"}
 {"id":"1878144782691877122","keep":true,"reason":"auto: substantive length"}
 {"id":"1878143443198714301","keep":true,"reason":"auto: substantive length"}
@@ -2850,7 +2850,7 @@
 {"id":"1877513053861814474","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"1877507938568507507","keep":true,"reason":"auto: substantive length"}
 {"id":"1877468048069718284","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
-{"id":"1877465667752047061","keep":true,"reason":"auto: substantive length"}
+{"id":"1877465667752047061","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1877371594244305051","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"1877210892351238494","keep":true,"reason":"auto: substantive length"}
 {"id":"1877152263753371986","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
@@ -2859,7 +2859,7 @@
 {"id":"1877129256792133794","keep":true,"reason":"judged keep: names his source on light engineering"}
 {"id":"1877129252786651517","keep":true,"reason":"auto: substantive length"}
 {"id":"1877128423862317439","keep":true,"reason":"auto: substantive length"}
-{"id":"1877121318308507800","keep":true,"reason":"auto: substantive length"}
+{"id":"1877121318308507800","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1877108564881293633","keep":true,"reason":"auto: substantive length"}
 {"id":"1876727221404004832","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"1876721470866366470","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
@@ -2885,12 +2885,12 @@
 {"id":"1876037813038452892","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"1876030683170386418","keep":true,"reason":"judged keep: self-quote of a hormone-pathway/TRT claim whose original is not in the dataset"}
 {"id":"1876030347458367933","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
-{"id":"1876022959577633135","keep":true,"reason":"auto: substantive length"}
+{"id":"1876022959577633135","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1875967031134376136","keep":true,"reason":"judged keep: endorses a reader's infrared-light use (\"Light is medicine\")"}
 {"id":"1875965078333542858","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"1875914204865245281","keep":true,"reason":"auto: substantive length"}
 {"id":"1875732449466183739","keep":false,"reason":"judged skip: DHT and behaviour musing; states no claim (\"more data needed\")"}
-{"id":"1875731723872563408","keep":true,"reason":"auto: substantive length"}
+{"id":"1875731723872563408","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1875691356515111226","keep":true,"reason":"auto: substantive length"}
 {"id":"1875688546675409251","keep":true,"reason":"auto: substantive length"}
 {"id":"1875665197391868030","keep":true,"reason":"auto: substantive length"}
@@ -2906,9 +2906,9 @@
 {"id":"1874149485862924458","keep":true,"reason":"auto: substantive length"}
 {"id":"1874122364801474993","keep":true,"reason":"auto: substantive length"}
 {"id":"1874122045635846527","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
-{"id":"1873751096444789082","keep":true,"reason":"auto: substantive length"}
+{"id":"1873751096444789082","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"1873496426510229785","keep":false,"reason":"judged skip: engagement question with no protocol content; sled push photo only"}
 {"id":"1873424503851933755","keep":true,"reason":"auto: substantive length"}
-{"id":"1873389577735680100","keep":true,"reason":"auto: substantive length"}
+{"id":"1873389577735680100","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1873018127732359661","keep":true,"reason":"auto: substantive length"}
 {"id":"1584632806566920192","keep":true,"reason":"auto: substantive length"}
