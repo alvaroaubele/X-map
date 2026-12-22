@@ -1,0 +1,24 @@
+{
+  "handle": "abudbakri",
+  "added": "2026-12-22",
+  "gate": {
+    "confirmed": null,
+    "note": "Draft written 2026-12-22 from the operator's request. `focus` is the operator's own statement; `capture.since`, `capture.surfaces`, `relevance` and `amplification` are recommended answers that the operator confirms at the review gate in prompts/abudbakri.md. Set `confirmed` to the date of that answer; signed-in capture refuses to start while it is null."
+  },
+  "capture": {
+    "since": "2025-12-22",
+    "surfaces": [
+      "posts"
+    ],
+    "max_posts": 6000,
+    "max_minutes": 300,
+    "max_permalinks": 60,
+    "max_reposts": 300
+  },
+  "focus": "Protocols and supplement stacks, not investing or machine learning. The peptides and supplements he takes and recommends, and how he combines them with exercise, circadian, nutrition and rest protocols to get the most out of performance: which compounds, doses, timing and cycles he states, which stacks and daily protocols he puts on record, the reasons and results he gives, and the sources he relies on.",
+  "relevance": {
+    "rule": "the map considers only posts that carry protocol content of their own: a named peptide, supplement, drug, device or food used as an intervention; a dose, timing, route, cycle or duration; a stack or a daily protocol for exercise, circadian rhythm, nutrition, sleep or recovery; a lab value, biomarker or measured result; a mechanism or reason for an intervention; a result he reports from his own use; a study, vendor or product link with his commentary; a disclosed commercial tie (discount code, affiliate link, sponsorship). Posts with no protocol content of their own (bare reactions, emoji, engagement bait, greetings, general lifestyle or personal chatter with no intervention in it, one-line agreement) are skipped. posts.jsonl stays complete; the keep/skip decision per post is recorded in triage.jsonl and the map's counts of considered posts come from it.",
+    "endorsements": "a quote whose own words only endorse or reject the quoted post ('this', 'he's right', 'works', 'wrong') is kept when the quoted post carries a protocol, a dose, a claim about an intervention or a study; the map attributes that content to the quoted author and records the account's endorsement or rejection as a separate fact."
+  },
+  "amplification": "Recommended: the map needs to show whose protocols, studies and products he amplifies. Signed-in `posts` shows that through quotes only; reposts and replies need the `reposts` and `replies` surfaces, which add reads and have not run signed-in yet. Recommended first run: `posts` only; add `replies` or `reposts` only if the operator wants them."
+}
