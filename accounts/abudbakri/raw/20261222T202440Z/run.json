@@ -1,0 +1,47 @@
+{
+  "run_id": "20261222T202440Z",
+  "handle": "abudbakri",
+  "tool_version": "1.2.0",
+  "started_at": "2026-12-22T20:24:42.159Z",
+  "ended_at": "2026-12-22T20:25:13.324Z",
+  "auth": "none",
+  "browser": "chromium 159.0.8154.112 headed",
+  "since": "2025-12-22",
+  "max_posts": 30,
+  "incremental": null,
+  "read_budget_left_at_start": null,
+  "surfaces": [
+    {
+      "surface": "posts",
+      "url": "https://x.com/abudbakri",
+      "steps": 7,
+      "new_posts": 5,
+      "stop_reason": "signin_wall"
+    }
+  ],
+  "posts_captured": 5,
+  "profile": {
+    "handle": "AbudBakri",
+    "name": "Abud Bakri MD",
+    "user_id": "945743775162183680",
+    "verified": true,
+    "bio": "Physician 👨🏻‍⚕️ Most BASED doctor on 🐦 Not medical advice. sleep better @calibrateday",
+    "location": "Doctor",
+    "website": {
+      "text": "abudbakri.com",
+      "via": "https://t.co/vtmZwNLjO4",
+      "url": null
+    },
+    "joined": "Joined December 2017",
+    "following": "2,025",
+    "followers": "81.3K",
+    "posts_count": "32.9K posts",
+    "avatar": "https://pbs.twimg.com/profile_images/1606045879441293312/FAX_sZwj_400x400.jpg",
+    "banner": "https://pbs.twimg.com/profile_banners/945743775162183680/1669934538/1500x500",
+    "raw_html": "<div class=\"@container mb-4 flex flex-col gap-3 px-4 [--profile-avatar-size:clamp(48px,25cqw,136px)]\"><div><div><a aria-label=\"Opens profile photo\" href=\"/AbudBakri/photo\"><div><img draggable=\"false\" fetchpriority=\"high\" alt=\"@AbudBakri\" decoding=\"async\" loading=\"eager\" sizes=\"clamp(48px, 25vw, 136px)\" src=\"https://pbs.twimg.com/profile_images/1606045879441293312/FAX_sZwj_400x400.jpg\"></div></a></div><div><span><h1 dir=\"auto\">Abud Bakri MD</h1><div><span aria-label=\"Verified account\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id=\"base-ui-_r_e_\" aria-haspopup=\"dialog\" aria-expanded=\"false\"></span></div></span><span><span dir=\"ltr\">@AbudBakri</span></span></div></div><div dir=\"auto\"><span>Physician 👨🏻‍⚕️ Most BASED doctor on 🐦 Not medical advice. sleep better </span><span><a id=\"base-ui-_r_g_\" href=\"/calibrateday\">@calibrateday</a></span></div><div><div><button type=\"button\">Doctor</button></div><div><div>United States</div></div><div><a href=\"https://t.co/vtmZwNLjO4\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">abudbakri.com</a></div><div><a id=\"base-ui-_r_l_\" href=\"/AbudBakri/about\">Joined December 2017</a></div></div><div><a id=\"base-ui-_r_n_\" href=\"/AbudBakri/following\" data-trigger-disabled=\"\"><div><span>2,025</span> <span>Following</span></div></a><a id=\"base-ui-_r_p_\" data-base-ui-tooltip-trigger=\"\" href=\"/AbudBakri/verified_followers\"><div><span>81.3K</span> <span>Followers</span></div></a><a id=\"base-ui-_r_r_\" href=\"/AbudBakri/creator-subscriptions/subscriptions\" data-trigger-disabled=\"\"><div><span>2</span> <span>Subscriptions</span></div></a></div></div>",
+    "captured_at": "2026-12-22T20:25:08.687Z"
+  },
+  "status": "ok",
+  "stop_detail": "",
+  "net_responses": 3
+}
