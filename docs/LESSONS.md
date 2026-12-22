@@ -14,6 +14,7 @@ First signed-in read: 2,914 posts in 65.7 min, stopped by X at 2024-12-28 with t
 | J3 | X dropped the view count from the metrics label in late 2026. The API record has it. | 3 of 2,914 posts without views after the fix | Fixed in `normalize.mjs`, with a test |
 | J4 | First-pass triage keeps by structure, not by topic. With a topical relevance rule the automatic keeps need reading as well as the review list. | mapper round 1 reversed 774 automatic keeps over two rounds, all to skip | Note, in PLAYBOOK §6 |
 | J5 | Theme counts need their exact term list stored. "and similar" in a printed list made three counts impossible to reproduce. | verifier round 1, finding 5 | Fixed for this account: `themes.json` |
+| J6 | X did not block run 1. `rate_limited` was matched against the whole page text, and the next post on the page read "the rate limiting appears to have stopped". So A6's "about 6,800 reads" is no measured limit, and @astridwilde has posts before 2023-07-14 that were never read. X does limit this session: a real, temporary 429 came around 2026-12-04 00:00 UTC after heavy loading of single post pages, gone by 07:05 UTC. | `net/` of astridwilde `20261127T122804Z`, post 1679520579836317697, served but not captured | Fixed: signals read only X's own text, a 429 on a profile timeline request counts as a block, with a test. The daily cap of 6,000 stays for scheduled runs until a real timeline limit is seen; `--until-blocked` is for a read the operator orders. |
 
 ## Daily refresh, 2026-12-02
 
