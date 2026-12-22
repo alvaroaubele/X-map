@@ -3,6 +3,7 @@
 //   - the quoted post's id (a signed-in quote card has no permalink),
 //   - the expanded target of each t.co link (signed-in anchors carry no title with the full URL),
 //   - URLs X hides from the text and shows only as a link card,
+//   - the view count (X dropped it from the signed-in metrics label in late 2026),
 //   - the reply parent of self-thread continuations (the profile shows no "Replying to" for those).
 import fs from 'node:fs';
 import path from 'node:path';
@@ -22,6 +23,7 @@ function info(t) {
   const q = tweetOf(t.quoted_status_result && t.quoted_status_result.result);
   return {
     id: t.rest_id, handle: screenName(t), urls,
+    views: t.views && /^\d+$/.test(String(t.views.count ?? '')) ? Number(t.views.count) : null,
     in_reply_to_id: L.in_reply_to_status_id_str || null, in_reply_to: L.in_reply_to_screen_name || null,
     quoted_id: L.quoted_status_id_str || (isTweet(q) ? q.rest_id : null),
     quoted: isTweet(q) ? info(q) : null,
@@ -100,6 +102,7 @@ export function enrich(raw, net) {
   out.links = expandLinks(raw.links, n.urls, out.text);
   if (!(raw.replying_to || []).length && n.in_reply_to) out.replying_to = [n.in_reply_to];
   out.in_reply_to_id = n.in_reply_to_id;
+  out.api_views = n.views;
   const q = raw.quoted;
   if (q && !q.ref && n.quoted_id && (q.unavailable || sameHandle(q.handle, n.quoted && n.quoted.handle))) {
     const qn = n.quoted || { urls: [] };

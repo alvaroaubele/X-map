@@ -179,6 +179,8 @@ test('normalize re-reads stale rows from raw_html and fills gaps from the run\'s
   fs.mkdirSync(path.join(rd, 'net'), { recursive: true });
   // Rows as extractor 1.0.0 recorded them from this markup: no quote, no name, no context.
   const stale = signedIn.posts.map((p, i) => ({ run_id: runId, surface: 'posts', seq: i, captured_at: '2026-11-27T10:20:00.000Z', extractor_version: '1.0.0', ...p, handle: 'signedin', name: '', context: '', quoted: null, raw_html: p.raw_html.replaceAll('astridwilde', 'signedin') }));
+  // One row as X has rendered the label since late 2026: no view count in it.
+  stale[0].raw_html = stale[0].raw_html.replace(/, \d[\d,]* views/, '');
   fs.writeFileSync(path.join(rd, 'articles.jsonl.gz'), zlib.gzipSync(stale.map(r => JSON.stringify(r)).join('\n')));
   fs.writeFileSync(path.join(rd, 'run.json'), JSON.stringify({ run_id: runId, handle: 'signedin', status: 'ok', auth: 'session', posts_captured: stale.length, since: '2026-08-29', profile: { ...snapshot.profile, handle: 'signedin' }, surfaces: [{ surface: 'posts', stop_reason: 'reached_since' }] }));
   fs.writeFileSync(path.join(rd, 'net', '0001-UserByScreenName.json.gz'), zlib.gzipSync(fs.readFileSync(path.join(here, 'fixtures/net-UserByScreenName.json'), 'utf8').replaceAll('"astridwilde"', '"signedin"')));
@@ -188,6 +190,7 @@ test('normalize re-reads stale rows from raw_html and fills gaps from the run\'s
   assert.equal(r.reparsed, 10);
   const posts = Object.fromEntries(fs.readFileSync(path.join(dir, 'posts.jsonl'), 'utf8').trim().split('\n').map(l => JSON.parse(l)).map(p => [p.id, p]));
   assert.equal(posts['1926763616964899185'].pinned, true);
+  assert.equal(posts['1926763616964899185'].metrics.views, 135386, 'view count from the API record when the label has none');
   assert.equal(posts['2126204678702792894'].kind, 'quote');
   assert.equal(posts['2126204678702792894'].author_name, 'Astrid Wilde 🌞');
   // Quoted id from the API record; the card text stays what the page showed.

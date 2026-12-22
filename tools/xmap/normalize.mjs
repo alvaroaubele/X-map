@@ -43,6 +43,12 @@ const quotedOf = q => {
   };
 };
 
+// The page's label is the primary reading; the view count falls back to the API record when the label omits it.
+const metricsOf = raw => {
+  const m = parseMetrics(raw.metrics_label);
+  return m.views == null && raw.api_views != null ? { ...m, views: raw.api_views } : m;
+};
+
 export function toPost(raw, handle) {
   const d = snowflakeDate(raw.id);
   return {
@@ -56,7 +62,7 @@ export function toPost(raw, handle) {
     media: (raw.media || []).map(m => ({ type: m.type, url: m.url || m.poster || '', alt: m.alt || '' })),
     replying_to: raw.replying_to || [], in_reply_to_id: raw.in_reply_to_id || null,
     quoted: quotedOf(raw.quoted),
-    metrics: parseMetrics(raw.metrics_label), metrics_at: raw.captured_at,
+    metrics: metricsOf(raw), metrics_at: raw.captured_at,
     first_seen: raw.captured_at, last_seen: raw.captured_at,
     surfaces: [raw.surface], runs: [raw.run_id],
   };
