@@ -3,6 +3,18 @@
 Lessons from real runs, each with the evidence behind it and the prompt or tool change it calls for. Read this
 before changing `prompts/lead.md`, `.claude/agents/*.md` or `tools/xmap/`. Add new runs at the top.
 
+## Second account: @abudbakri, 2026-12-22
+
+First signed-in read: 2,914 posts in 65.7 min, stopped by X at 2024-12-28 with the window start at 2024-01-01.
+
+| # | Lesson | Evidence | Status |
+|---|---|---|---|
+| J1 | The A5 recovery cleared the timeline error before the page had asked again. The page never did, so three stale steps later the run was recorded as `end_of_timeline` with status `ok`, and `run.latest_ok` and `data.contiguous` would have passed with a year missing. | `run.json` of `20261222T202558Z`: `stop_reason: end_of_timeline`, `retries: 1`; its last response `net/0129` is a `DependencyError` | Fixed: the error stands until X serves a timeline page; each retry waits longer and scrolls back further. `stopReason` in `lib/net.mjs` re-judges stored runs from their last timeline response, with a test. Open: whether the longer scroll-back makes the page ask again. |
+| J2 | The timeline clips long posts behind "Show more" (435 of 2,914 here, 0 on @astridwilde), and long posts are where protocols sit. X sends the full text in the same response (`note_tweet`), so no post page has to be opened. Quoted long posts are clipped too, with no "Show more" to give it away. | `data.full_text` `truncated=435`; 0 after `normalize`, 355 quoted texts completed (371 or more on @astridwilde) | Fixed in `lib/net.mjs` `fullText`, with a test; `max_permalinks: 0` is safe |
+| J3 | X dropped the view count from the metrics label in late 2026. The API record has it. | 3 of 2,914 posts without views after the fix | Fixed in `normalize.mjs`, with a test |
+| J4 | First-pass triage keeps by structure, not by topic. With a topical relevance rule the automatic keeps need reading as well as the review list. | mapper round 1 reversed 645 automatic keeps, all to skip | Note, in PLAYBOOK §6 |
+| J5 | Theme counts need their exact term list stored. "and similar" in a printed list made three counts impossible to reproduce. | verifier round 1, finding 5 | Fixed for this account: `themes.json` |
+
 ## Daily refresh, 2026-12-02
 
 The scheduled "Daily scraper health check" (08:00 Europe/Berlin since 2026-12-01) ran `bin/xmap run astridwilde

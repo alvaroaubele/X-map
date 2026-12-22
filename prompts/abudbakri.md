@@ -37,9 +37,8 @@ follows.
   each, attributed to its author.
 - Sources and links: studies, labs, vendors and product pages he links, by domain with a count from
   `stats.json`.
-- Signal posts: the posts that carry the protocols others would copy. Rank by likes from `stats.json`;
-  `top_by_views` is incomplete for recent posts until the view-count label defect in `tools/xmap/` is fixed,
-  so say that wherever a ranking uses views and check `metrics.views` coverage with a command first.
+- Signal posts: the posts that carry the protocols others would copy. Rank by likes from `stats.json`,
+  and check `metrics.views` coverage with a command before ranking by views.
 - Open questions: protocol parameters he leaves unstated, doses that differ between dates, and claims he
   makes without a source.
 
@@ -110,8 +109,7 @@ You run the capture yourself; it is one command and a wait. Then, in sequence:
    independent judgment. Add to its brief, from `<profile_focus>`: every dose, unit, route and schedule in
    the map is checked against the cited post; a field the post does not state must read `not stated`; use,
    recommendation and a quoted author's claim must not be merged; a cited study must not be given findings
-   he did not state. For its omissions pass use `top_by_likes`, and say in its return that `top_by_views` is
-   incomplete.
+   he did not state. Its omissions pass uses both `top_by_likes` and `top_by_views`.
 4. Converge as in the astridwilde run: send the verifier's findings to the same account-mapper; where it
    disputes one, you decide from the cited post and record the decision. Repeat 3 and 4 until the objective's
    finish condition holds, then make the account commit and finish per CLAUDE.md's Git section.
