@@ -103,7 +103,8 @@ You run the capture yourself; it is one command and a wait. Then, in sequence:
 2. account-mapper (claude-opus-5-5, high). Mechanism: context isolation; the post corpus and the triage
    judgments stay in the worker. Brief it with the handle and the full text of `<profile_focus>`, and tell it
    that first-pass triage keeps any post with a cashtag and skips posts of two words or fewer without a
-   digit, so a bare compound name or a post carrying a dose in one word is judged on reading, not on length.
+   digit, so a bare compound name posted alone is skipped without judgment (it states no claim, and the verifier's
+   triage sample checks this); posts with a digit or a quoted post go to review.
    Triage judgments go into `triage_overrides.jsonl` as CLAUDE.md describes.
 3. map-verifier (claude-opus-5-5, high), a new instance every round, with `seed: <round number>`. Mechanism:
    independent judgment. Add to its brief, from `<profile_focus>`: every dose, unit, route and schedule in
