@@ -180,9 +180,10 @@ try {
   const deadline = Date.now() + maxMinutes * 60000;
   let seq = 0;
   let budgetSpent = false;
+  let searchCapped = false; // max_posts or max_minutes was reached inside a search: the older queries are not opened at all
   for (const job of searches.length ? searches : surfaces.map(surface => ({ surface }))) {
     const { surface } = job;
-    if (budgetSpent) break;
+    if (budgetSpent || searchCapped) break;
     const first = manifest.surfaces.find(s => s.surface === 'posts');
     if (untilBlocked && first && !['reached_since', 'end_of_timeline'].includes(first.stop_reason)) { log(`${surface} not read: posts stopped at ${first.stop_reason}`); break; }
     const url = job.url || SURFACE_URL[surface](handle);
@@ -222,8 +223,8 @@ try {
       if (tail.length === 5 && tail.every(d => d < new Date(from + 'T00:00:00Z'))) { rec.stop_reason = 'reached_since'; break; }
       if (SURFACE_CAP[surface] && rec.new_posts >= SURFACE_CAP[surface]) { rec.stop_reason = 'surface_cap'; break; }
       if (manifest.reads >= readsLeft) { rec.stop_reason = 'read_budget'; budgetSpent = true; break; }
-      if (seen.size >= maxPosts) { rec.stop_reason = 'max_posts'; break; }
-      if (Date.now() > deadline) { rec.stop_reason = 'max_minutes'; break; }
+      if (seen.size >= maxPosts) { rec.stop_reason = 'max_posts'; searchCapped = surface === 'search'; break; }
+      if (Date.now() > deadline) { rec.stop_reason = 'max_minutes'; searchCapped = surface === 'search'; break; }
       // X answered the next timeline page with a server error: do what a reader does. Wait, press the page's own
       // Retry / Try again control if it shows one, otherwise reopen the tab and read down again. At most three times
       // without getting deeper and MAX_RESTARTS in all; after that the stop is reported as server_error.
