@@ -2197,3 +2197,7 @@
 {"id": "2134151490117996600", "keep": false, "reason": "engagement bait (asks followers to nominate accounts)"}
 {"id": "2135234114555195420", "keep": false, "reason": "bare reaction, no claim"}
 {"id": "2135096951825920100", "keep": false, "reason": "bare reaction, no endorsement"}
+{"id": "2135556061474304072", "keep": false, "reason": "reaction"}
+{"id": "2135551963010109760", "keep": true, "reason": "own claim"}
+{"id": "2135539228759212480", "keep": false, "reason": "emoji only"}
+{"id": "2135521150189133936", "keep": true, "reason": "own comment, link"}
