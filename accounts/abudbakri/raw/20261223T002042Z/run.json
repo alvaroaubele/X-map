@@ -1,0 +1,33 @@
+{
+  "run_id": "20261223T002042Z",
+  "handle": "abudbakri",
+  "tool_version": "1.4.0",
+  "started_at": "2026-12-23T00:20:42.000Z",
+  "ended_at": "2026-12-23T01:59:07.000Z",
+  "auth": "session",
+  "browser": "chromium 159.0.8154.112 headed",
+  "since": "2024-01-01",
+  "max_posts": null,
+  "incremental": null,
+  "until_blocked": true,
+  "read_budget_left_at_start": null,
+  "surfaces": [
+    {
+      "surface": "replies",
+      "url": "https://x.com/abudbakri/with_replies",
+      "since": "2024-01-01",
+      "steps": 1650,
+      "new_posts": 4039,
+      "retries": 2,
+      "restarts": 2,
+      "stop_reason": "interrupted",
+      "stop_detail": "the container was restarted during the third pass; the first pass ended at 4039 rows on UserRepliesTimeline: DependencyError"
+    }
+  ],
+  "posts_captured": 4039,
+  "reads": 8900,
+  "profile": null,
+  "status": "interrupted",
+  "stop_detail": "run.json written afterwards from the capture log and the stored rows; reads is an estimate (4039 stored rows plus two passes over the same rows)",
+  "net_responses": 236
+}
