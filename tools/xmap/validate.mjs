@@ -20,14 +20,14 @@ const norm = s => s.normalize('NFKC').replace(/[\u2018\u2019]/g, "'").replace(/[
 const COMPLETE_STOPS = new Set(['reached_since', 'end_of_timeline', 'surface_cap', 'signin_wall', 'done']);
 
 // Every quoted fragment on a line that cites posts must be verbatim from one of the posts cited on that line (its
-// own text or the text of the post it quotes). Returns the fragments that are not.
+// own text, or the text of the post it quotes or answers). Returns the fragments that are not.
 export function inlineMisquotes(md, byId) {
   const bad = [];
   for (const line of md.split('\n')) {
     if (/^>/.test(line)) continue; // blockquote form has its own, stricter check
     const ids = [...line.matchAll(/\[p:(\d+)\]/g)].map(m => m[1]).filter(id => byId.has(id));
     if (!ids.length) continue;
-    const hay = norm(ids.map(id => byId.get(id)).map(p => p.text + ' ' + ((p.quoted && p.quoted.text) || '')).join(' \n '));
+    const hay = norm(ids.map(id => byId.get(id)).map(p => p.text + ' ' + ((p.quoted && p.quoted.text) || '') + ' ' + ((p.parent && p.parent.text) || '')).join(' \n '));
     for (const m of line.matchAll(/["\u201c]([^"\u201c\u201d]{2,}?)["\u201d]/g)) {
       const segs = m[1].split(/\s*(?:\[\u2026\]|\[\.\.\.\]|\u2026)\s*/).map(x => norm(x).replace(/[.,;:]$/, '')).filter(Boolean);
       if (!segs.every(x => hay.includes(x))) bad.push({ ids, fragment: m[1] });
@@ -65,15 +65,28 @@ export function validate(handle, opts = {}) {
   const complete = lastRun && lastRun.status === 'ok' && lastRun.stops.length > 0 && lastRun.stops.every(x => COMPLETE_STOPS.has(x.slice(x.indexOf(':') + 1)));
   let covered = '';
   if (lastRun && !complete && since) {
-    const iv = runInterval(path.join(dir, 'raw', lastRun.run_id), handle);
-    if (iv && iv.lo < since.getTime()) covered = ` window_covered: read back to ${new Date(iv.lo).toISOString().slice(0, 10)}, before since=${sinceStr}`;
+    // Each surface that stopped early is judged against its own window start.
+    const open = [...new Set(lastRun.stops.filter(x => !COMPLETE_STOPS.has(x.slice(x.indexOf(':') + 1))).map(x => x.slice(0, x.indexOf(':'))))];
+    if (!open.length) open.push('posts');
+    const parts = open.map(s => {
+      const from = windowStart(acct, lastRun.run_id, s), iv = /^(posts|replies)$/.test(s) && runInterval(path.join(dir, 'raw', lastRun.run_id), handle, s);
+      return iv && iv.lo < Date.parse(from + 'T00:00:00Z') ? `read back to ${new Date(iv.lo).toISOString().slice(0, 10)}, before since=${from}${s === 'posts' ? '' : ` (${s})`}` : null;
+    });
+    if (parts.every(Boolean)) covered = ` window_covered: ${parts.join('; ')}`;
   }
+  // A search run reads chosen stretches, never the window from its newest post down. The window is then judged on all
+  // runs together, by the same chains as data.contiguous and data.contiguous_replies below.
+  if (lastRun && !complete && !covered && lastRun.stops.length && lastRun.stops.every(x => x.startsWith('search:'))
+    && coverage(handle).contiguous && (c => !c.runs || c.contiguous)(coverage(handle, 'replies'))) covered = ' window_covered: by the runs together (search run)';
   check('run.latest_ok', lastRun && (complete || covered), lastRun ? `run=${lastRun.run_id} status=${lastRun.status} ${lastRun.stops.join(' ')}${covered}${complete || covered ? '' : ' (window not fully read)'}` : 'no run');
   // The runs together must read the window without a hole: an incremental run that stopped before reaching what was
   // already stored leaves posts nobody read, and no single-run check can see that.
   const cov = coverage(handle);
   if (cov.runs) check('data.contiguous', cov.contiguous, `window=${cov.window_start}..${cov.through} latest_run_start=${cov.latest_run_start} runs=${cov.connected}/${cov.runs}`
     + (cov.gap ? ` gap after ${cov.gap.after}: ${cov.gap.next_run} reads back only to ${cov.gap.next_reads_from} (bin/xmap run <handle> --incremental re-reads it)` : ''));
+  const covR = coverage(handle, 'replies');
+  if (covR.runs) check('data.contiguous_replies', covR.contiguous, `window=${covR.window_start}..${covR.through} latest_run_start=${covR.latest_run_start} runs=${covR.connected}/${covR.runs}`
+    + (covR.gap ? ` gap after ${covR.gap.after}: ${covR.gap.next_run} reads back only to ${covR.gap.next_reads_from}` : ''));
   check('run.signed_in', (lastRun && lastRun.auth === 'session') || opts.allowLoggedOut, lastRun ? `auth=${lastRun.auth}` : '');
   const trunc = posts.filter(p => p.truncated).length;
   check('data.full_text', trunc === 0, `truncated=${trunc}`);

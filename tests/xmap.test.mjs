@@ -50,6 +50,21 @@ async function extractFixture(file) {
   return snap;
 }
 
+test('block signals come from X, never from what posts, bios or the sidebar say', async () => {
+  const { chromium } = createRequire(import.meta.url)('playwright');
+  const browser = await chromium.launch(); const page = await browser.newPage();
+  const src = fs.readFileSync(path.join(here, '../tools/xmap/extract.js'), 'utf8');
+  const signals = async html => { await page.setContent(`<main>${html}</main>`); return (await page.evaluate(src)).signals; };
+  const words = 'the rate limiting appears to have stopped. captcha. something went wrong. sign in to X';
+  let s = await signals(`<article>${words}</article><div data-testid="sidebarColumn">${words}</div><div data-testid="UserDescription">${words}</div><div style="display:none">${words}</div>`);
+  assert.deepEqual(s, { login_flow: false, challenge: false, rate_limited: false, error: false, signin_wall: false });
+  s = await signals('<article>hi</article><div><span>Rate limit exceeded</span></div>');
+  assert.equal(s.rate_limited, true);
+  s = await signals('<div>Verify you are human</div>');
+  assert.equal(s.challenge, true);
+  await browser.close();
+});
+
 let snapshot;
 test('extractor reads the real profile markup', async () => {
   snapshot = await extractFixture('profile-logged-out.html');
@@ -179,6 +194,8 @@ test('normalize re-reads stale rows from raw_html and fills gaps from the run\'s
   fs.mkdirSync(path.join(rd, 'net'), { recursive: true });
   // Rows as extractor 1.0.0 recorded them from this markup: no quote, no name, no context.
   const stale = signedIn.posts.map((p, i) => ({ run_id: runId, surface: 'posts', seq: i, captured_at: '2026-11-27T10:20:00.000Z', extractor_version: '1.0.0', ...p, handle: 'signedin', name: '', context: '', quoted: null, raw_html: p.raw_html.replaceAll('astridwilde', 'signedin') }));
+  // One row as X has rendered the label since late 2026: no view count in it.
+  stale[0].raw_html = stale[0].raw_html.replace(/, \d[\d,]* views/, '');
   fs.writeFileSync(path.join(rd, 'articles.jsonl.gz'), zlib.gzipSync(stale.map(r => JSON.stringify(r)).join('\n')));
   fs.writeFileSync(path.join(rd, 'run.json'), JSON.stringify({ run_id: runId, handle: 'signedin', status: 'ok', auth: 'session', posts_captured: stale.length, since: '2026-08-29', profile: { ...snapshot.profile, handle: 'signedin' }, surfaces: [{ surface: 'posts', stop_reason: 'reached_since' }] }));
   fs.writeFileSync(path.join(rd, 'net', '0001-UserByScreenName.json.gz'), zlib.gzipSync(fs.readFileSync(path.join(here, 'fixtures/net-UserByScreenName.json'), 'utf8').replaceAll('"astridwilde"', '"signedin"')));
@@ -188,6 +205,7 @@ test('normalize re-reads stale rows from raw_html and fills gaps from the run\'s
   assert.equal(r.reparsed, 10);
   const posts = Object.fromEntries(fs.readFileSync(path.join(dir, 'posts.jsonl'), 'utf8').trim().split('\n').map(l => JSON.parse(l)).map(p => [p.id, p]));
   assert.equal(posts['1926763616964899185'].pinned, true);
+  assert.equal(posts['1926763616964899185'].metrics.views, 135386, 'view count from the API record when the label has none');
   assert.equal(posts['2126204678702792894'].kind, 'quote');
   assert.equal(posts['2126204678702792894'].author_name, 'Astrid Wilde 🌞');
   // Quoted id from the API record; the card text stays what the page showed.
@@ -264,7 +282,7 @@ test('normalize re-reads stale rows from raw_html and fills gaps from the run\'s
 });
 
 test('capture stores only target-profile API responses, never operator-session ones', () => {
-  for (const op of ['UserByScreenName', 'UserOriginalsTimeline', 'UserTweets', 'TweetDetail', 'ProfileSpotlightsQuery']) assert.ok(netOperationKept(op), op);
+  for (const op of ['UserByScreenName', 'UserOriginalsTimeline', 'UserTweetsAndReplies', 'UserRepliesTimeline', 'UserTweets', 'TweetDetail', 'ProfileSpotlightsQuery']) assert.ok(netOperationKept(op), op);
   for (const op of ['grokAccountJwtQuery', 'HomeTimeline', 'SidebarUserRecommendations', 'ExploreSidebar', 'PinnedTimelines', 'useStoryTopicQuery']) assert.ok(!netOperationKept(op), op);
   const src = fs.readFileSync(path.join(here, '..', 'tools', 'xmap', 'capture.mjs'), 'utf8');
   assert.match(src, /if \(!netOperationKept\(op\)\) return;/);
@@ -325,6 +343,11 @@ test('timelineOwnIds: own timeline entries only, never quoted posts; decides win
   const all = [...body.toString().matchAll(/"rest_id":"(\d{18,20})"/g)].map(m => m[1]);
   assert.ok(new Set(all).size > new Set(own).size);
   assert.deepEqual(timelineOwnIds(rd, 'someoneelse'), []);
+  // Search serves a repost as an "RT @author" row under the account's name: not an own post.
+  const row = (id, extra) => ({ tweet_results: { result: { __typename: 'Tweet', rest_id: id, core: { user_results: { result: { core: { screen_name: 'someoneelse' }, legacy: { screen_name: 'someoneelse' } } } }, legacy: extra } } });
+  fs.writeFileSync(path.join(rd, 'net', '0002-SearchTimeline.json.gz'), zlib.gzipSync(JSON.stringify([row('1796239871524409507', { full_text: 'RT @other: words' }), row('1796239871524409508', { full_text: 'my own words' })])));
+  assert.deepEqual(timelineOwnIds(rd, 'someoneelse', 'search'), ['1796239871524409508']);
+  fs.rmSync(path.join(rd, 'net', '0002-SearchTimeline.json.gz'));
   const dates = own.map(snowflakeDate);
   const oldest = new Date(Math.min(...dates));
   // A window starting after the oldest served post is covered; one starting before it is not.
@@ -430,6 +453,28 @@ test('triage-sample is reproducible per seed; cited lists each cited post with t
   assert.deepEqual(cited('astridwilde', 'Themes').map(x => x.id), ['1926763616964899185']);
 });
 
+test('a clipped post gets the full text X served, only when it continues what the page showed', async () => {
+  const { enrich } = await import('../tools/xmap/lib/net.mjs');
+  const rec = (id, full_text, extra = {}) => ({ id, handle: 'h', urls: [], full_text, in_reply_to_id: null, in_reply_to: null, quoted_id: null, quoted: null, ...extra });
+  const shown = 'My stack:\n\n1. Magnesium 400mg'; const full = shown + '\n\n2. Glycine 3g before bed';
+  const row = { id: '1', handle: 'h', text: shown, truncated: true, links: [], replying_to: [], quoted: null };
+  const q = rec('2', full + ' https://t.co/q', { urls: [{ url: 'https://t.co/q', expanded: 'https://twitter.com/x/status/9' }], quoted_id: '9' });
+  let out = enrich({ ...row, quoted: { id: '2', handle: 'h', text: shown + ' x.com/x/status/9\u2026', links: [] } }, new Map([['1', rec('1', full, { quoted_id: '2', quoted: q })]]));
+  assert.equal(out.text, full);
+  assert.equal(out.truncated, false);
+  // Quoted text that shows a link stub where it was clipped is completed too, without the link to its own quoted post.
+  assert.equal(out.quoted.text, full);
+  // Only a link was clipped: nothing but the link is missing, and the text counts as complete.
+  out = enrich(row, new Map([['1', rec('1', shown + ' https://t.co/a', { urls: [{ url: 'https://t.co/a', expanded: 'https://a.com' }] })]]));
+  assert.equal(out.truncated, false);
+  assert.ok(out.text.endsWith('https://a.com'));
+  // A different text, or none, leaves the row clipped for data.full_text to report.
+  for (const t of ['Something else entirely, and longer than what was shown on the page', null]) {
+    out = enrich(row, new Map([['1', rec('1', t)]]));
+    assert.equal(out.text, shown); assert.equal(out.truncated, true);
+  }
+});
+
 test('coverage chains runs newest-first, ignores the pinned post, finds a gap, and sets the incremental since', async () => {
   const { coverage, incrementalSince } = await import('../tools/xmap/lib/coverage.mjs');
   const { spawnSync } = await import('node:child_process');
@@ -475,11 +520,63 @@ test('coverage chains runs newest-first, ignores the pinned post, finds a gap, a
   assert.equal(c.gap.after, '2026-12-02T08:00:00.000Z');
   assert.equal(incrementalSince(c), '2026-12-01');
 
+  // A month read to its end on the search page closes a hole; one that stopped early does not.
+  const sd = path.join(dir, 'raw', '20261205T100000Z'); fs.mkdirSync(sd);
+  const search = (stop_reason, new_posts = 40, only) => fs.writeFileSync(path.join(sd, 'run.json'), JSON.stringify({ run_id: '20261205T100000Z', auth: 'session', surfaces: [{ surface: 'search', since: '2026-12-01', until: '2026-12-06', new_posts, stop_reason, only }] }));
+  search('server_error'); assert.ok(!coverage(h).contiguous);
+  search('end_of_timeline', 0); assert.ok(!coverage(h).contiguous); // an empty answer is not a read
+  search('end_of_timeline', 40, 'replies'); assert.ok(!coverage(h).contiguous); // replies only: says nothing about posts
+  search('end_of_timeline'); assert.ok(coverage(h).contiguous);
+  fs.rmSync(sd, { recursive: true });
+  assert.equal(run(['--search', '2026-12-01..2026-12-06']).status, 2); // not allowed for this account
+
   // Once a run reads back past the gap, the chain is whole again.
   mk('20261206T080000Z', '2026-12-01', 'reached_since', [pinned, '2026-12-06T07:00:00Z', '2026-11-30T23:00:00Z']);
   c = coverage(h);
   assert.ok(c.contiguous);
   assert.equal(c.connected, 4);
+
+  // A run stored as end_of_timeline whose last timeline response was an error did not reach the end: it covers only
+  // what it read. The same run with a served last page did.
+  fs.rmSync(path.join(dir, 'raw'), { recursive: true });
+  mk('20261207T080000Z', '2026-08-29', 'end_of_timeline', [pinned, '2026-12-07T07:00:00Z', '2026-10-01T00:00:00Z']);
+  assert.ok(coverage(h).contiguous);
+  const net = path.join(dir, 'raw', '20261207T080000Z', 'net'); fs.mkdirSync(net);
+  const page = j => zlib.gzipSync(JSON.stringify(j));
+  fs.writeFileSync(path.join(net, '0001-UserOriginalsTimeline.json.gz'), page({ data: {} }));
+  assert.ok(coverage(h).contiguous);
+  fs.writeFileSync(path.join(net, '0002-UserOriginalsTimeline.json.gz'), page({ data: {}, errors: [{ name: 'DependencyError' }] }));
+  assert.ok(!coverage(h).contiguous);
+  fs.rmSync(dir, { recursive: true });
+});
+
+test('replies tab: the answered post is context, not a post; its window is judged on its own', async () => {
+  const { normalize } = await import('../tools/xmap/normalize.mjs');
+  const { coverage } = await import('../tools/xmap/lib/coverage.mjs');
+  const { EXTRACTOR_VERSION } = await import('../tools/xmap/lib/reparse.mjs').then(async m => ({ EXTRACTOR_VERSION: m.EXTRACTOR_VERSION || fs.readFileSync(path.join(here, '../tools/xmap/extract.js'), 'utf8').match(/EXTRACTOR_VERSION = '([^']+)'/)[1] }));
+  const h = 'reptest'; const dir = path.join(tmp, 'accounts', h);
+  const idAt = iso => ((BigInt(Date.parse(iso)) - 1288834974657n) << 22n).toString();
+  const [old, ask, ans, ask2, ans2] = ['2024-02-01T00:00:00Z', '2026-12-10T08:00:00Z', '2026-12-10T09:00:00Z', '2026-11-01T08:00:00Z', '2026-11-01T09:00:00Z'].map(idAt);
+  const run = '20261220T080000Z', rd = path.join(dir, 'raw', run);
+  fs.mkdirSync(path.join(rd, 'net'), { recursive: true });
+  const row = (seq, id, handle, text) => JSON.stringify({ run_id: run, surface: 'replies', seq, id, handle, name: handle, text, extractor_version: EXTRACTOR_VERSION, captured_at: '2026-12-20T08:00:00Z', context: '', links: [], media: [], replying_to: [], metrics_label: '', quoted: null });
+  // One conversation opens with the account's own post of 2024: depth is not measured from it.
+  fs.writeFileSync(path.join(rd, 'articles.jsonl.gz'), zlib.gzipSync([row(0, old, h, 'old own post'), row(1, ask, 'asker', 'Morning or night for magnesium?'), row(2, ans, h, 'Night'), row(3, ask2, 'other', 'With food?'), row(4, ans2, h, 'Yes')].join('\n')));
+  const tw = (id, sn, to, toSn) => ({ tweet_results: { result: { __typename: 'Tweet', rest_id: id, core: { user_results: { result: { core: { screen_name: sn } } } }, legacy: { in_reply_to_status_id_str: to, in_reply_to_screen_name: toSn } } } });
+  fs.writeFileSync(path.join(rd, 'net', '0001-UserRepliesTimeline.json.gz'), zlib.gzipSync(JSON.stringify({ data: [tw(old, h), tw(ask, 'asker'), tw(ans, h, ask, 'asker'), tw(ask2, 'other'), tw(ans2, h, ask2, 'other')] })));
+  fs.writeFileSync(path.join(rd, 'run.json'), JSON.stringify({ run_id: run, auth: 'session', status: 'ok', since: '2024-01-01', started_at: '2026-12-20T08:00:00Z', surfaces: [{ surface: 'replies', stop_reason: 'server_error' }] }));
+  const acct = replies_since => fs.writeFileSync(path.join(dir, 'account.json'), JSON.stringify({ handle: h, capture: { since: '2024-01-01', replies_since } }));
+  acct();
+  await normalize(h);
+  const posts = fs.readFileSync(path.join(dir, 'posts.jsonl'), 'utf8').trim().split('\n').map(l => JSON.parse(l));
+  assert.deepEqual(posts.map(p => [p.id, p.kind]), [[ans, 'reply'], [ans2, 'reply'], [old, 'post']]);
+  assert.deepEqual(posts[0].parent, { id: ask, handle: 'asker', text: 'Morning or night for magnesium?', url: `https://x.com/asker/status/${ask}` });
+  assert.equal(firstPass(posts[0]).decision, 'review'); // a one-word answer is judged with its question
+  assert.ok(!('parent' in posts[2]));
+  assert.equal(coverage(h).runs, 0); // no posts surface was read
+  assert.ok(!coverage(h, 'replies').contiguous);
+  acct('2026-12-15');
+  assert.ok(coverage(h, 'replies').contiguous);
   fs.rmSync(dir, { recursive: true });
 });
 

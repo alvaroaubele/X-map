@@ -1,0 +1,72 @@
+{
+  "run_id": "20261223T042635Z",
+  "handle": "abudbakri",
+  "tool_version": "1.5.0",
+  "started_at": "2026-12-23T04:26:35.456Z",
+  "ended_at": "2026-12-23T04:30:27.017Z",
+  "auth": "session",
+  "browser": "chromium 159.0.8154.112 headed",
+  "since": "2024-01-01",
+  "max_posts": null,
+  "incremental": null,
+  "until_blocked": true,
+  "read_budget_left_at_start": null,
+  "surfaces": [
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2026-02-26%20until%3A2026-03-01%20filter%3Areplies&src=typed_query&f=live",
+      "since": "2026-02-26",
+      "until": "2026-03-01",
+      "only": "replies",
+      "steps": 11,
+      "new_posts": 42,
+      "stop_reason": "end_of_timeline"
+    },
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2026-02-21%20until%3A2026-02-26%20filter%3Areplies&src=typed_query&f=live",
+      "since": "2026-02-21",
+      "until": "2026-02-26",
+      "only": "replies",
+      "steps": 7,
+      "new_posts": 24,
+      "stop_reason": "end_of_timeline"
+    },
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2026-02-16%20until%3A2026-02-21%20filter%3Areplies&src=typed_query&f=live",
+      "since": "2026-02-16",
+      "until": "2026-02-21",
+      "only": "replies",
+      "steps": 8,
+      "new_posts": 32,
+      "stop_reason": "end_of_timeline"
+    },
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2026-02-11%20until%3A2026-02-16%20filter%3Areplies&src=typed_query&f=live",
+      "since": "2026-02-11",
+      "until": "2026-02-16",
+      "only": "replies",
+      "steps": 8,
+      "new_posts": 32,
+      "stop_reason": "end_of_timeline"
+    },
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2026-02-06%20until%3A2026-02-11%20filter%3Areplies&src=typed_query&f=live",
+      "since": "2026-02-06",
+      "until": "2026-02-11",
+      "only": "replies",
+      "steps": 13,
+      "new_posts": 100,
+      "stop_reason": "blocked:login_flow"
+    }
+  ],
+  "posts_captured": 201,
+  "reads": 230,
+  "profile": null,
+  "status": "blocked",
+  "stop_detail": "login_flow on search",
+  "net_responses": 18
+}

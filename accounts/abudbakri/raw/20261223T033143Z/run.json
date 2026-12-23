@@ -1,0 +1,112 @@
+{
+  "run_id": "20261223T033143Z",
+  "handle": "abudbakri",
+  "tool_version": "1.5.0",
+  "started_at": "2026-12-23T03:31:43.712Z",
+  "ended_at": "2026-12-23T04:09:04.561Z",
+  "auth": "session",
+  "browser": "chromium 159.0.8154.112 headed",
+  "since": "2024-01-01",
+  "max_posts": null,
+  "incremental": null,
+  "until_blocked": true,
+  "read_budget_left_at_start": null,
+  "surfaces": [
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2024-02-29%20until%3A2024-03-01&src=typed_query&f=live",
+      "since": "2024-02-29",
+      "until": "2024-03-01",
+      "steps": 26,
+      "new_posts": 80,
+      "stop_reason": "end_of_timeline"
+    },
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2024-02-24%20until%3A2024-02-29&src=typed_query&f=live",
+      "since": "2024-02-24",
+      "until": "2024-02-29",
+      "steps": 81,
+      "new_posts": 239,
+      "stop_reason": "end_of_timeline"
+    },
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2024-02-19%20until%3A2024-02-24&src=typed_query&f=live",
+      "since": "2024-02-19",
+      "until": "2024-02-24",
+      "steps": 72,
+      "new_posts": 205,
+      "stop_reason": "end_of_timeline"
+    },
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2024-02-14%20until%3A2024-02-19&src=typed_query&f=live",
+      "since": "2024-02-14",
+      "until": "2024-02-19",
+      "steps": 50,
+      "new_posts": 153,
+      "stop_reason": "end_of_timeline"
+    },
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2024-02-09%20until%3A2024-02-14&src=typed_query&f=live",
+      "since": "2024-02-09",
+      "until": "2024-02-14",
+      "steps": 53,
+      "new_posts": 134,
+      "stop_reason": "end_of_timeline"
+    },
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2024-02-04%20until%3A2024-02-09&src=typed_query&f=live",
+      "since": "2024-02-04",
+      "until": "2024-02-09",
+      "steps": 57,
+      "new_posts": 142,
+      "stop_reason": "end_of_timeline"
+    },
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2024-01-30%20until%3A2024-02-04&src=typed_query&f=live",
+      "since": "2024-01-30",
+      "until": "2024-02-04",
+      "steps": 6,
+      "new_posts": 0,
+      "stop_reason": "end_of_timeline"
+    },
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2024-01-25%20until%3A2024-01-30&src=typed_query&f=live",
+      "since": "2024-01-25",
+      "until": "2024-01-30",
+      "steps": 59,
+      "new_posts": 179,
+      "stop_reason": "end_of_timeline"
+    },
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2024-01-20%20until%3A2024-01-25&src=typed_query&f=live",
+      "since": "2024-01-20",
+      "until": "2024-01-25",
+      "steps": 25,
+      "new_posts": 78,
+      "stop_reason": "end_of_timeline"
+    },
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2024-01-15%20until%3A2024-01-20&src=typed_query&f=live",
+      "since": "2024-01-15",
+      "until": "2024-01-20",
+      "steps": 40,
+      "new_posts": 119,
+      "stop_reason": "end_of_timeline"
+    }
+  ],
+  "posts_captured": 1110,
+  "reads": 1329,
+  "profile": null,
+  "status": "ok",
+  "stop_detail": "",
+  "net_responses": 82
+}

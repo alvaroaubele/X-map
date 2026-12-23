@@ -3,6 +3,8 @@
 //   - the quoted post's id (a signed-in quote card has no permalink),
 //   - the expanded target of each t.co link (signed-in anchors carry no title with the full URL),
 //   - URLs X hides from the text and shows only as a link card,
+//   - the view count (X dropped it from the signed-in metrics label in late 2026),
+//   - the full text of long posts the timeline clips behind "Show more" (own and quoted),
 //   - the reply parent of self-thread continuations (the profile shows no "Replying to" for those).
 import fs from 'node:fs';
 import path from 'node:path';
@@ -21,7 +23,8 @@ function info(t) {
     .filter(u => u.url && u.expanded_url).map(u => ({ url: u.url, expanded: u.expanded_url }));
   const q = tweetOf(t.quoted_status_result && t.quoted_status_result.result);
   return {
-    id: t.rest_id, handle: screenName(t), urls,
+    id: t.rest_id, handle: screenName(t), urls, full_text: (note && note.text) || null,
+    views: t.views && /^\d+$/.test(String(t.views.count ?? '')) ? Number(t.views.count) : null,
     in_reply_to_id: L.in_reply_to_status_id_str || null, in_reply_to: L.in_reply_to_screen_name || null,
     quoted_id: L.quoted_status_id_str || (isTweet(q) ? q.rest_id : null),
     quoted: isTweet(q) ? info(q) : null,
@@ -92,19 +95,33 @@ const expandLinks = (links, urls, text) => {
 };
 const sameHandle = (a, b) => !a || !b || a.toLowerCase() === b.toLowerCase();
 
+// The full text X served for a long post, when it is the same text the page showed the beginning of; null otherwise.
+// A trailing link to the quoted post is dropped, as the page drops it.
+const squash = s => (s || '').replace(/https?:\/\/\S+|\b(?:x|twitter)\.com\/\S+/g, '').replace(/\s+/g, '');
+export function fullText(shown, n, quotedId) {
+  if (!n || !n.full_text) return null;
+  let full = expand(n.full_text, n.urls || []).trim();
+  if (quotedId) full = full.replace(new RegExp(`\\s*https?://(?:x|twitter)\\.com/\\w+/status/${quotedId}\\S*$`), '');
+  const a = squash(shown), b = squash(full);
+  return b.length >= a.length && b.startsWith(a.slice(0, 60)) ? full : null;
+}
+
 // Returns the raw row with gaps filled from its API record; the row is returned unchanged when there is none.
 export function enrich(raw, net) {
   const n = net.get(raw.id);
   if (!n || !sameHandle(n.handle, raw.handle)) return raw;
   const out = { ...raw, text: expand(raw.text, n.urls) };
+  const full = raw.truncated && fullText(out.text, n, n.quoted_id);
+  if (full) { out.text = full; out.truncated = false; }
   out.links = expandLinks(raw.links, n.urls, out.text);
   if (!(raw.replying_to || []).length && n.in_reply_to) out.replying_to = [n.in_reply_to];
   out.in_reply_to_id = n.in_reply_to_id;
+  out.api_views = n.views;
   const q = raw.quoted;
   if (q && !q.ref && n.quoted_id && (q.unavailable || sameHandle(q.handle, n.quoted && n.quoted.handle))) {
     const qn = n.quoted || { urls: [] };
     out.quoted = { ...q, id: q.id || n.quoted_id, handle: q.handle || qn.handle || null };
-    if (!q.unavailable) { out.quoted.text = expand(q.text, qn.urls); out.quoted.links = expandLinks(q.links, qn.urls, out.quoted.text); }
+    if (!q.unavailable) { const qt = expand(q.text, qn.urls); out.quoted.text = qt; const qf = fullText(qt, qn, qn.quoted_id); if (qf && squash(qf).length > squash(qt).length) out.quoted.text = qf; out.quoted.links = expandLinks(q.links, qn.urls, out.quoted.text); }
   } else if (!q && n.quoted && n.quoted_id) {
     // The page rendered no quote card for a post the API records as a quote.
     out.quoted = { id: n.quoted_id, handle: n.quoted.handle, name: '', text: '', links: [], media: [], from: 'net' };
@@ -115,7 +132,10 @@ export function enrich(raw, net) {
 // Ids of the account's own posts that X served as timeline entries (tweet_results, never quoted or reposted
 // posts) in one run's stored profile-timeline responses. Shows how far back the timeline was actually served,
 // independently of how far the page rendered before the run stopped.
-export function timelineOwnIds(runDir, handle) {
+// `surface` narrows it to one profile tab; by default the posts tab, the replies tab and searches count.
+const TAB_FILES = { posts: /-User(Originals\w*|Tweets(?!AndReplies)\w*)\.json\.gz$/, replies: /-User(Replies\w*|TweetsAndReplies\w*)\.json\.gz$/, search: /-SearchTimeline\.json\.gz$/ };
+export function timelineOwnIds(runDir, handle, surface) {
+  const tabs = surface ? [TAB_FILES[surface]] : Object.values(TAB_FILES);
   const ids = []; const h = handle.toLowerCase();
   const walk = o => {
     if (Array.isArray(o)) { o.forEach(walk); return; }
@@ -123,15 +143,35 @@ export function timelineOwnIds(runDir, handle) {
     for (const [k, v] of Object.entries(o)) {
       if (k === 'tweet_results' && v && v.result) {
         const t = tweetOf(v.result);
-        if (isTweet(t) && (screenName(t) || '').toLowerCase() === h) ids.push(t.rest_id);
+        // The search page serves the account's reposts as "RT @author" rows under the account's name; the page shows
+        // them as the original author's post, so they are not own posts the capture could have missed.
+        const repost = t && t.legacy && (t.legacy.retweeted_status_result || t.legacy.retweeted_status_id_str || /^RT @\w+: /.test(t.legacy.full_text || ''));
+        if (isTweet(t) && !repost && (screenName(t) || '').toLowerCase() === h) ids.push(t.rest_id);
       }
       if (k !== 'quoted_status_result' && k !== 'retweeted_status_result') walk(v);
     }
   };
   const net = path.join(runDir, 'net');
   if (!fs.existsSync(net)) return ids;
-  for (const f of fs.readdirSync(net).filter(f => /User(Originals|Tweets\w*)Timeline|UserTweets\w*\.json\.gz$/.test(f)).sort()) {
+  for (const f of fs.readdirSync(net).filter(f => tabs.some(re => re.test(f))).sort()) {
     try { walk(JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(net, f))).toString('utf8'))); } catch { /* not JSON: skip */ }
   }
   return ids;
+}
+
+// How a run's surface really stopped. capture up to 1.2.0 cleared the timeline error when it tried to recover, so a
+// run whose last timeline response was an error could be stored as end_of_timeline. run.json is immutable evidence;
+// the stored responses decide: a tab did not end when the last page X answered carried errors.
+export function stopReason(runDir, surf) {
+  const stop = surf.stop_reason || '';
+  const net = path.join(runDir, 'net');
+  if (stop !== 'end_of_timeline' || !TAB_FILES[surf.surface] || !fs.existsSync(net)) return stop;
+  // 1.3.1 changed tab to recover, which reopened the timeline at the top, and then stored a standstill there as the end.
+  if (surf.retries && !('restarts' in surf)) return 'server_error';
+  const last = fs.readdirSync(net).filter(f => TAB_FILES[surf.surface].test(f)).sort().pop();
+  if (!last) return stop;
+  try {
+    const j = JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(net, last))).toString('utf8'));
+    return j.errors && j.errors.length ? 'server_error' : stop;
+  } catch { return stop; }
 }

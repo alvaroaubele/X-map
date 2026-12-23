@@ -239,10 +239,11 @@ function barList(items, title, link) {
 }
 
 function postCard(p, extra = '') {
+  const r = p.r ? `<div class="q">Answers <b>@${esc(p.r.h)}</b> ${esc(p.r.x)}</div>` : '';
   const q = p.q ? `<div class="q"><b>@${esc(p.q.h)}</b> ${esc(p.q.x)}</div>` : '';
   const tags = p.c ? `<div class="tags">${p.c.map(c => `<button class="tag" data-search="$${esc(c)}">$${esc(c)}</button>`).join('')}</div>` : '';
   const m = [p.v != null ? `${compact(p.v)} views` : '', p.l != null ? `${compact(p.l)} likes` : ''].filter(Boolean).join(' · ');
-  return `<article class="post"><div class="meta">${extra}<span class="kind">${p.k}</span><a href="${xurl(p.a, p.id)}" target="_blank" rel="noopener">${zurich(p.t)}</a><span class="m">${m}</span></div><div class="text">${esc(p.x) || '<span class="empty">(media only)</span>'}</div>${q}${tags}</article>`;
+  return `<article class="post"><div class="meta">${extra}<span class="kind">${p.k}</span><a href="${xurl(p.a, p.id)}" target="_blank" rel="noopener">${zurich(p.t)}</a><span class="m">${m}</span></div><div class="text">${esc(p.x) || '<span class="empty">(media only)</span>'}</div>${r}${q}${tags}</article>`;
 }
 
 // Trade-by-trade return vs SPY over the same weeks: diverging bars.
@@ -357,7 +358,7 @@ function render(a) {
   <section class="section" id="tickers"><h2>Tickers</h2><p class="sub">The ${a.tickerGrid.length} most-named cashtags and when the account talked about them.</p><div class="panel">${tickerHeat(a)}</div></section>
   <section class="section" id="reach"><h2>Most read</h2><p class="sub">Top posts by views across everything captured, kept or not. Views and likes as of the last time each post was read.</p><div class="posts">${a.topReach.map(p => postCard(p, `<span class="rank">#${p.rank}</span>`)).join('')}</div></section>
   <section class="section" id="network"><h2>Network</h2><p class="sub">Who the account quotes and mentions, and where its links go. ${a.network.self_quotes ? `It also quotes itself ${fmt(a.network.self_quotes)} times.` : ''}</p><div class="grid g3">
-    ${barList(a.network.quoted, 'Quoted authors', k => `https://x.com/${k}`)}${barList(a.network.mentions, 'Mentions', k => `https://x.com/${k}`)}${barList(a.network.domains, 'Link domains')}
+    ${barList(a.network.quoted, 'Quoted authors', k => `https://x.com/${k}`)}${(a.network.answered || []).length ? barList(a.network.answered, 'Replies to', k => `https://x.com/${k}`) : ''}${barList(a.network.mentions, 'Mentions', k => `https://x.com/${k}`)}${barList(a.network.domains, 'Link domains')}
   </div></section>
   <section class="section dossier" id="dossier"><h2>Dossier</h2><p class="sub">The account map (map.md)${map ? `, written against ${fmt(map.stamp_posts)} posts from run ${runDate(map.stamp_run)}` : ''}. Dated chips are citations: hover for the post, click to open it on X.</p>${dossier}</section>
   <section class="section" id="posts"><h2>Posts</h2><p class="sub">${a.totals.kept != null ? `The ${fmt(a.explorer.length)} posts triage kept as carrying content.` : `All ${fmt(a.explorer.length)} posts.`} Search covers the post and the post it quotes.</p>
@@ -374,7 +375,7 @@ function explorer(a) {
     const terms = q.value.toLowerCase().split(/\s+/).filter(Boolean);
     rows = a.explorer.filter(p => (!kind.value || p.k === kind.value) && terms.every(t => {
       if (t.startsWith('$')) return (p.c || []).some(c => ('$' + c).toLowerCase() === t) || p.x.toLowerCase().includes(t);
-      const hay = (p.x + ' ' + (p.q ? '@' + p.q.h + ' ' + p.q.x : '')).toLowerCase();
+      const hay = (p.x + ' ' + (p.q ? '@' + p.q.h + ' ' + p.q.x : '') + (p.r ? ' @' + p.r.h + ' ' + p.r.x : '')).toLowerCase();
       return hay.includes(t);
     }));
     const key = { new: (x, y) => y.t.localeCompare(x.t), old: (x, y) => x.t.localeCompare(y.t), views: (x, y) => (y.v ?? -1) - (x.v ?? -1), likes: (x, y) => (y.l ?? -1) - (x.l ?? -1) }[sort.value];

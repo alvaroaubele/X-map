@@ -23,7 +23,7 @@ export function readsLast24h(now = Date.now()) {
       const man = readJson(path.join(raw, r, 'run.json'), null);
       if (man && man.auth !== 'session') continue;
       const open = path.join(raw, r, 'articles.jsonl');
-      const reads = man ? Number(man.posts_captured || 0) : fs.existsSync(open) ? fs.readFileSync(open, 'utf8').split('\n').filter(Boolean).length : 0;
+      const reads = man ? Number(man.reads ?? man.posts_captured ?? 0) : fs.existsSync(open) ? fs.readFileSync(open, 'utf8').split('\n').filter(Boolean).length : 0;
       out.push({ handle: h, run_id: r, reads, finished: !!man });
     }
   }

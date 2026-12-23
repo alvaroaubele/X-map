@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { accountDir, readJson, writeJson, readJsonl, parseArgs } from './lib/util.mjs';
+import { stopReason } from './lib/net.mjs';
 
 const top = (m, n = 25) => [...m.entries()].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).slice(0, n).map(([k, v]) => ({ key: k, n: v }));
 const inc = (m, k) => m.set(k, (m.get(k) || 0) + 1);
@@ -34,7 +35,7 @@ export function stats(handle) {
   const out = {
     handle, posts_total: posts.length, own_total: own.length,
     window: { oldest: dated[0] || null, newest: dated[dated.length - 1] || null },
-    runs: runs.map(r => ({ run_id: r.run_id, status: r.status, auth: r.auth, posts_captured: r.posts_captured, since: r.since, stops: r.surfaces.map(s => `${s.surface}:${s.stop_reason}`) })),
+    runs: runs.map(r => ({ run_id: r.run_id, status: r.status, auth: r.auth, posts_captured: r.posts_captured, since: r.since, stops: r.surfaces.map(s => `${s.surface}:${stopReason(path.join(runsDir, r.run_id), s)}`) })),
     latest_run: last ? last.run_id : null, latest_auth: last ? last.auth : null,
     by_kind: Object.fromEntries([...kinds.entries()].sort()),
     by_month: Object.fromEntries([...months.entries()].sort()),

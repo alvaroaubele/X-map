@@ -40,11 +40,15 @@ npm test                      extractor and pipeline tests against real X markup
 - `run.latest_ok` is about the window, not the exit status. It passes when every surface was read to its
   end (`reached_since`, `end_of_timeline`, `surface_cap`), or when a run that stopped early (`blocked:*`,
   `server_error`, `max_posts`, `max_minutes`, `read_budget`) had already been served the account's own posts
-  from before the window start.
+  from before the window start. A run made only of search queries is judged by the two contiguity checks below.
 - `data.contiguous` checks the runs together: chained newest-first, each run reaching back past the start of
   the one before, they cover the window start up to the latest run with no hole (`tools/xmap/lib/coverage.mjs`).
   An incremental run that stops before reaching the stored posts fails it, and the next incremental run starts
   where the hole starts.
+- The replies tab is a second timeline with its own window (`capture.replies_since`, else `since`) and its own
+  check, `data.contiguous_replies`. It shows other authors' posts beside the account's answers: `normalize`
+  attaches each answered post to its reply as `parent` (id, handle, text) and never stores it as a post. Parent
+  text is the other person's words: triage and the map read a reply with it and never attribute it to the account.
 - `xcheck.*` compares the page reading with the API responses the same pages requested: every own post X
   served inside the window is in `posts.jsonl`, and the page and the API agree on which posts are quotes. A
   failure there is an extractor or capture defect to fix in `tools/xmap/`, never a row to edit by hand.
@@ -72,7 +76,7 @@ The map is the deliverable the operator reads instead of scrolling the account.
   `posts.jsonl` only.
 - A quotation is a blockquote line of the form `> "verbatim text" [p:<id>]`; mark elisions with `[...]`.
 - On any other line that carries a citation, quotation marks enclose only verbatim text from a post cited on
-  that line (its own text, or the text of the post it quotes). Paraphrase goes without quotation marks, and
+  that line (its own text, or the text of the post it quotes or answers). Paraphrase goes without quotation marks, and
   a reference to another part of the map is written in italics.
 - Counts, rankings, dates and medians come from `stats.json` or are computed from `posts.jsonl` with a
   command, never estimated by reading.
@@ -88,11 +92,12 @@ The map is the deliverable the operator reads instead of scrolling the account.
 ## Capture conduct
 
 - The session belongs to the operator and the work is read-only. All browsing goes through
-  `bin/xmap capture`, which opens only profile surfaces and post pages. Nothing posts, likes, follows,
+  `bin/xmap capture`, which opens only profile surfaces and post pages, and, for an account whose `account.json` has
+  `capture.search_confirmed` (the operator's yes), searches for that account's own posts (`--search`). Nothing posts, likes, follows,
   messages, or opens notifications, messages or settings.
 - One capture runs at a time, accounts in sequence, because they share one session and one reading pace.
-- Reads are budgeted. X rate-limits the operator's session by posts served, across all accounts (run 1 was
-  blocked after about 6,800 in a day), and every capture reads from the newest post down, so a second run
+- Reads are budgeted. X rate-limits the operator's session by posts served, across all accounts (it ended
+  the session after about 21,000 in a day, LESSONS J11), and every capture reads from the newest post down, so a second run
   over the same account re-reads all of the first unless it is `--incremental`, which stops one day into what
   is stored. `capture` stops at the day's remaining budget
   (`read_budget` stop) and refuses to start when none is left (exit code 5). The first signed-in run of an

@@ -24,9 +24,10 @@ widening re-reads from the newest post, A6), a run killed by the harness's 2-hou
 
 | Quantity | Run 1 value | Source |
 |---|---|---|
-| Session limit | blocked after ~6,800 posts served in one day; budget set to 6,000 | `xmap.json`, run `20261127T122804Z` |
+| Session limit | not measured on timelines: run 1's block was a false alarm (J6). A real 429 followed heavy single-post page loads on 2026-12-04. Cap kept at 6,000 for scheduled runs | `xmap.json`, run `20261127T122804Z` |
 | Budget clock | rolling 24 h, each signed-in run counted from its start time (`run_id`), all accounts together | `tools/xmap/lib/budget.mjs` |
 | Read speed | ~48 posts/min (508 in 10.6 min; 3,183 in 65.7 min) | `run.json` `started_at`/`ended_at` |
+| Read speed, second account | ~44 posts/min (2,914 in 65.7 min, @abudbakri) | `run.json` of `20261222T202558Z` |
 | Posts per scroll step | ~2.9 (3,183 posts / 1,101 steps) | `run.json` surfaces |
 | Own-post density | 3,183 posts in 3.37 years, rising from 338 (2023 H2) to 1,397 (2026) | `stats.json` `by_month` |
 | Own posts vs. profile `posts_count` | 943 per year captured vs. 42,007 lifetime over 17.4 years (2,414 per year); the lifetime count includes reposts and replies | `profile.json` |
@@ -88,7 +89,9 @@ passed misread data (A2), so `xcheck.*` now compares the page against the API re
    with text always go to review; phrase lists miss endorsements (C2).
 2. Every per-post judgment goes into `triage_overrides.jsonl` in the repo, so `triage` rebuilds
    `triage.jsonl` byte-identical (C3). Budget for roughly two thirds of posts needing a judgment.
-3. A rule change after triage costs a full re-triage, re-map and verifier round; tell the operator once,
+3. When the rule is about a topic, have the mapper read the automatic keeps too: the first pass keeps by
+   structure (length, cashtags), not by subject (J4).
+4. A rule change after triage costs a full re-triage, re-map and verifier round; tell the operator once,
    then do it.
 
 ## 7. Map and verify
@@ -150,8 +153,8 @@ Run 1 added a trade ledger and an IBKR price backtest after the map (PR #6,
 
 | Path | Status after run 1 | First-use check |
 |---|---|---|
-| `replies` surface signed-in | never run | `xcheck.*` ok and replies present in `posts.jsonl` `kind=reply` with other-account targets |
+| `replies` surface signed-in | first run 2026-12-23 (abudbakri), xcheck ok; long reads fail at random on X server errors (J7) | a full window read of the replies tab without a server error |
 | `reposts` surface signed-in | never run; capture opens `x.com/<handle>/reposts` | confirm X serves a reposts timeline at that URL before relying on it [verify]; if not, reposts may only appear on the `with_replies` surface |
-| `DependencyError` recovery (Retry / scroll-back, max 3) | the one run with the code (`20261127T122804Z`) met no such error | look in the `bin/xmap start` log for `timeline error (DependencyError); waiting, then Retry control 1/3` (or `scroll back`), and for a stop reason other than `server_error` |
+| `DependencyError` recovery (Retry / scroll-back, max 3) | met one live error (`20261222T202558Z`): the short scroll-back did not make the page ask again. Now up to three tries, each longer (J1) | in the `bin/xmap start` log, `timeline error (DependencyError)` followed by growing `posts=`; if it still fails the stop is `server_error` |
 | Resume a window without re-reading from the top | not built for older history; newer posts are read with `--incremental` | none; a wider window (earlier start) is still a full re-read |
-| Budget of 6,000 | set from one block at ~6,800 | lower it in `xmap.json` if a run is blocked below it |
+| Budget of 6,000 | set from a false alarm at ~6,800 (J6); X ended the session after about 21,000 in 24 hours (J11) | lower it in `xmap.json` if a run is blocked below it |

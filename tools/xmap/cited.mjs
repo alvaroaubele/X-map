@@ -34,7 +34,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (p) {
       console.log(`  own:    ${one(p.text) || '(no text)'}`);
       if (p.quoted) console.log(`  quotes: @${p.quoted.handle || '?'} ${p.quoted.created_at ? p.quoted.created_at.slice(0, 10) : 'undated'}: ${one(p.quoted.text) || '(no text)'}`);
-      if ((p.replying_to || []).length) console.log(`  reply to: ${p.replying_to.map(h => '@' + h).join(' ')}`);
+      if ((p.replying_to || []).length) console.log(`  reply to: ${p.replying_to.map(h => '@' + h).join(' ')}${p.parent && p.parent.text ? `: ${one(p.parent.text)}` : ''}`);
     }
     for (const l of r.lines) console.log(`  map ${l.n} (${l.section}): ${one(l.text).slice(0, 260)}`);
   }

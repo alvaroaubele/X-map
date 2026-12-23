@@ -46,6 +46,9 @@ export const REJECT = /^\W*(dead wrong|wrong|lol no|no|nope|cope|fake news|false
 const AGREE_EMOJI = /^[\s🎯💯✅👆☝️🤝]+$/u;
 export const SHORT_QUOTE_WORDS = 6;
 const quotedHasText = p => !!(p.quoted && p.quoted.handle && (p.quoted.text || '').trim() && !p.quoted.unavailable);
+// A reply to another author's post is read with the post it answers (operator added replies on 2026-12-22): "Yes, both"
+// under a dosing question is an answer, so a short one is judged with its parent and never auto-skipped.
+const answersText = p => !!(p.kind === 'reply' && p.parent && (p.parent.text || '').trim());
 const endorsementShaped = (p, t) => quotedHasText(p)
   && (ENDORSE.test(t) || REJECT.test(t) || (t && AGREE_EMOJI.test(t)));
 
@@ -64,6 +67,7 @@ export function firstPass(p) {
   // Structural backstop: phrase lists cannot enumerate every way to agree or disagree ("cry harder", "Veritas agrees",
   // "slowly and then all at once"). Any quote whose own words are this short, of a quoted post with text, is judged.
   if (quotedHasText(p) && w.length <= SHORT_QUOTE_WORDS) return { decision: 'review', reason: `review: short quote (${w.length} words) of a post with text` };
+  if (answersText(p) && w.length && w.length <= SHORT_QUOTE_WORDS) return { decision: 'review', reason: `review: short answer (${w.length} words) to a post with text` };
   if (!w.length && !contentLinks.length) return { decision: 'skip', reason: 'auto: no own words (media/emoji/link only)' };
   if (FILLER.test(norm) || FILLER.test(bare)) return { decision: 'skip', reason: 'auto: stock filler phrase' };
   if (w.length <= 2 && !/\d/.test(t) && !contentLinks.length) return { decision: 'skip', reason: 'auto: bare reaction (<=2 words)' };
