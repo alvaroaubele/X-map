@@ -1,12 +1,15 @@
 // bin/xmap dashboard: every mapped account -> dashboard/index.html, one self-contained page (no network needed
 // except fonts). Built only from files in the repository, so it is as current as the last merged refresh:
-// posts.jsonl, stats.json, profile.json, account.json, triage.jsonl, map.md and, where present, backtest/.
+// posts.jsonl, stats.json, profile.json, account.json, triage.jsonl, map.md and, where present, backtest/ and
+// protocols.json (an account with a regimen ledger opens on the protocol view and has no ticker section).
 // Deterministic: the same files give the same bytes, so a rebuild with no new data leaves no diff.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT, readJson, readJsonl } from './lib/util.mjs';
 import { esc, mapSections } from './lib/markdown.mjs';
+import { protocolView } from './lib/protocols.mjs';
+import { gapsIn } from './lib/coverage.mjs';
 
 const TEXT_CAP = 700;
 const QUOTE_CAP = 360;
@@ -90,6 +93,12 @@ export function accountData(dir) {
     };
   }
 
+  // The regimen ledger, with the stretches of replies nobody has read yet, so a thin lane is not taken for a pause.
+  const ledger = readJson(path.join(dir, 'protocols.json'), null);
+  const since = account.capture?.since;
+  const protocol = ledger ? protocolView(ledger, posts, kept, posts.find(p => !p.pinned)?.created_at || stats.window?.newest,
+    account.capture?.surfaces?.includes('replies') ? gapsIn(dir, handle, 'replies', since) : []) : null;
+
   const latest = stats.runs.find(r => r.run_id === stats.latest_run) || {};
   const newestOwn = posts.find(p => !p.pinned && p.author?.toLowerCase() === handle)?.created_at || stats.window?.newest;
 
@@ -116,6 +125,7 @@ export function accountData(dir) {
     },
     map,
     book: backtestData(dir, byId),
+    protocol,
   };
 }
 

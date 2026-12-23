@@ -34,6 +34,12 @@ npm test                      extractor and pipeline tests against real X markup
 - The signed-in Posts tab serves the account's own posts, quotes and self-threads only. Reposts and replies
   to other accounts need the `reposts` and `replies` surfaces. A repost row carries the original post's
   date, so `reposts` is read newest-first up to `max_reposts`, not cut at `since`.
+- `protocols.json` (accounts followed for regimens, today @abudbakri) is the regimen ledger: one line per dated
+  statement of what the account takes, tests, pauses, avoids or advises (dose, route, timing, duration, result,
+  verbatim quote), plus the time-of-day and situation routines. Field contract: `tools/xmap/lib/protocols.mjs`. It is
+  edited by whoever updates the map; `protocols.*` in `validate` checks quotes and numbers against the posts and that
+  every post the map's regimen subsections cite has an entry. The dashboard opens such an account on this ledger, and
+  shows kept posts newer than `read_through` that name a tracked item as not filed yet.
 - `triage.jsonl` holds one keep/skip decision per post, rebuilt by `bin/xmap triage` from first-pass rules plus
   the per-post judgments in `triage_overrides.jsonl`. When it exists the map cites kept posts only;
   `posts.jsonl` and `raw/` stay complete.
@@ -58,7 +64,7 @@ npm test                      extractor and pipeline tests against real X markup
   post id, so it is exact UTC regardless of the relative dates the page displays. `kind` is `post`, `quote`,
   `reply` or `repost` (a repost row is the other author's post).
 - `dashboard/index.html` is generated, never edited: `bin/xmap dashboard` rebuilds it from `posts.jsonl`,
-  `stats.json`, `profile.json`, `account.json`, `triage.jsonl`, `map.md` and `backtest/` of every account, and the
+  `stats.json`, `profile.json`, `account.json`, `triage.jsonl`, `map.md`, `protocols.json` and `backtest/` of every account, and the
   same files give the same bytes. A change to the page goes in `tools/xmap/dashboard.template.html` or
   `tools/xmap/dashboard.mjs`. Every pull request that changes an account's data or map rebuilds and commits it.
 - The extractor (`tools/xmap/extract.js`) anchors on semantic markup: `article`, status permalinks,

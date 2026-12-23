@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!--page-->
 <title>X-map Accounts</title>
+<meta name="claude:search" content="Dashboard of the X accounts followed in X-map, one tab per account. An account followed for its protocols opens on a time-of-day board of what the author takes, a timeline lane per compound with doses, breaks and changes, and advice by goal. Other accounts show activity, tickers and trades. Every line links to its post; a searchable post list and the written map follow.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
@@ -153,6 +154,76 @@ a.cite { font: 11px var(--f-mono); background: var(--accent-soft); padding: 0 4p
 .changes { padding-left: 0; list-style: none; font-size: 13px; margin: 8px 0 0; display: grid; gap: 4px; }
 .note { color: var(--ink-3); font-size: 12px; margin-top: 8px; }
 .empty { color: var(--ink-3); font-style: italic; }
+/* Protocol view: the day as a sky, then one lane per compound. */
+:root { --dawn: #ffd6bd; --day: #ffe79c; --noon: #c9e6fb; --dusk: #f1a98d; --night: #1c2647; --night-ink: #eef1fb; --sun: #ef8a00; --sun-low: #dd4f28; --moon: #e6ebfa; --adv: #c4501a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --dawn: #54332a; --day: #4c4019; --noon: #173c58; --dusk: #63301f; --night: #0a0f22; --night-ink: #dfe5f8; --sun: #ffb52e; --sun-low: #ff7d52; --moon: #c9d2ee; --adv: #ef8a55; } }
+:root[data-theme="dark"] { --dawn: #54332a; --day: #4c4019; --noon: #173c58; --dusk: #63301f; --night: #0a0f22; --night-ink: #dfe5f8; --sun: #ffb52e; --sun-low: #ff7d52; --moon: #c9d2ee; --adv: #ef8a55; }
+.pro { font-size: 15px; }
+.pro .sub { font-size: 15px; max-width: 70ch; }
+.lead-row { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; }
+.lead-row img { width: 56px; height: 56px; border-radius: 50%; background: var(--sunk); }
+.lead-row h1 { font-size: clamp(28px, 4.4vw, 42px); line-height: 1.05; }
+.lead-row p { margin: 4px 0 0; color: var(--ink-2); font-size: 14px; }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; margin: 20px 0 12px; }
+.seg button { min-height: 44px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font: 500 14px var(--f-body); cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.sky { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); border-radius: 14px; overflow: hidden; }
+.slot { padding: 0 14px 18px; min-width: 0; color: var(--ink); }
+.slot.dawn { background: var(--dawn); } .slot.day { background: var(--day); } .slot.noon { background: var(--noon); } .slot.dusk { background: var(--dusk); }
+.slot.night { background: var(--night); color: var(--night-ink); } .slot.none { background: var(--sunk); }
+.orb { height: 84px; position: relative; }
+.orb i { position: absolute; left: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--sun); }
+.dawn .orb i { top: 50px; background: var(--sun-low); } .day .orb i { top: 30px; } .noon .orb i { top: 12px; } .dusk .orb i { top: 50px; background: var(--sun-low); }
+.night .orb i { top: 22px; background: transparent; box-shadow: inset -9px -3px 0 0 var(--moon); }
+.none .orb i { top: 34px; background: transparent; border: 3px dashed var(--ink-3); }
+.slot h3 { font-size: 18px; line-height: 1.2; margin: 0 0 6px; }
+.step { display: block; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent); padding: 9px 0; color: inherit; font: 14px/1.4 var(--f-body); cursor: pointer; }
+.step b { display: block; font-weight: 600; font-size: 15px; } .step:hover b { text-decoration: underline; }
+.step small { display: block; font-size: 13px; opacity: .78; }
+.key { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--ink-2); margin: 0 0 10px; align-items: center; }
+.key span { display: inline-flex; align-items: center; gap: 7px; }
+.mk { display: inline-block; width: 11px; height: 11px; border-radius: 50%; box-sizing: border-box; flex: none; }
+.mk.dose { background: var(--s1); } .mk.use { background: var(--surface); border: 2.5px solid var(--s1); }
+.mk.rule { border-radius: 1px; transform: rotate(45deg) scale(.8); background: var(--adv); }
+.mk.break { border-radius: 0; border: solid var(--ink); border-width: 0 3.5px; }
+.mk.stop, .mk.avoid { border-radius: 0; background: linear-gradient(45deg, transparent 40%, var(--bad) 40% 60%, transparent 60%), linear-gradient(-45deg, transparent 40%, var(--bad) 40% 60%, transparent 60%); }
+.mk.plan { border: 2px dotted var(--ink-2); }
+.mk.hatch, .lane .gap { border-radius: 2px; background: repeating-linear-gradient(-45deg, var(--line) 0 2px, transparent 2px 6px); }
+.mk.hatch { width: 22px; } .mk.vol { border-radius: 0; background: var(--mid); height: 7px; }
+.track { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.tr { display: grid; grid-template-columns: 210px minmax(0, 1fr) 190px; gap: 16px; align-items: center; padding: 0 16px; }
+.track .axis-row { border-bottom: 1px solid var(--line); padding-block: 8px; font-size: 13px; color: var(--ink-2); }
+.axis-row .yrs { position: relative; height: 18px; } .axis-row .yrs span { position: absolute; }
+.track h3 { font-size: 14px; padding: 16px 16px 6px; color: var(--ink-2); font-weight: 600; letter-spacing: 0; }
+.track details { border-top: 1px solid var(--line); }
+.track summary { list-style: none; cursor: pointer; min-height: 48px; } .track summary::-webkit-details-marker { display: none; }
+.track summary:hover, .track details[open] > summary { background: var(--sunk); }
+.tr .nm b { font-weight: 600; font-size: 15px; display: block; line-height: 1.25; } .tr .nm small, .tr .now small { color: var(--ink-2); font-size: 13px; display: block; }
+.tr .nm small.recent { color: var(--good); } .tr .nm small.break { color: var(--warn); } .tr .nm small.stopped, .tr .nm small.avoids { color: var(--bad); }
+.tr .now { font-size: 15px; font-weight: 600; overflow-wrap: anywhere; line-height: 1.3; } .tr .now small { font-weight: 400; }
+.lane { position: relative; height: 48px; }
+.lane .yr, .lane .gap, .lane .v, .lane .mk { position: absolute; }
+.lane .yr { top: 0; bottom: 0; width: 1px; background: var(--line); } .lane .gap { top: 0; bottom: 0; opacity: .75; }
+.lane .v { bottom: 0; background: var(--mid); } .lane .mk { top: 6px; margin-left: -5.5px; box-shadow: 0 0 0 2px var(--surface); }
+.lane .mk.rule { top: 21px; }
+.lane .mk.break, .lane .mk.stop, .lane .mk.avoid { box-shadow: none; }
+.lane .mk::after { content: ""; position: absolute; inset: -3px -5px; }
+.open { padding: 4px 16px 18px; background: var(--sunk); }
+.four { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 10px 0 14px; }
+.four div { min-width: 0; } .four dt, .four .k { font-size: 13px; color: var(--ink-2); } .four b { display: block; font: 600 17px/1.25 var(--f-display); overflow-wrap: anywhere; } .four .none { color: var(--ink-3); font-weight: 500; }
+.log { list-style: none; margin: 0; padding: 0; }
+.log li { display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 4px 14px; border-top: 1px solid var(--line); padding: 10px 0; font-size: 14px; }
+.log .when { font-size: 13px; overflow-wrap: anywhere; } .log .when span { display: block; color: var(--ink-2); }
+.log .what b { font-weight: 600; } .log .what p { margin: 2px 0 0; color: var(--ink-2); } .log .what q { color: var(--ink); } .log .inf { font-size: 13px; font-style: italic; }
+.chg { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 0 32px; }
+.chg .log li { border-top: 1px solid var(--line); }
+.tagn { display: inline-block; font-size: 13px; padding: 0 7px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-left: 4px; }
+.goals { columns: 2; column-gap: 40px; } .goals section { break-inside: avoid; margin-bottom: 22px; } .goals h3 { font-size: 18px; margin-bottom: 4px; }
+.section, #day, .track details { scroll-margin-top: calc(64px + env(safe-area-inset-top, 0px)); }
+.goals details summary { cursor: pointer; padding: 10px 0; color: var(--accent); border-top: 1px solid var(--line); }
+@media (max-width: 900px) { .sky { grid-template-columns: repeat(2, minmax(0, 1fr)); } .goals { columns: 1; } .tr { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 14px; padding-block: 8px; } .tr .lane, .tr .yrs { grid-column: 1 / -1; grid-row: 2; } .axis-row > span { display: none; } .tr .now { text-align: right; } .four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 860px) { .section, #day, .track details { scroll-margin-top: calc(120px + env(safe-area-inset-top, 0px)); } }
+@media (max-width: 560px) { .sky { grid-template-columns: minmax(0, 1fr); } .orb { height: 0; } .orb i { left: auto; right: 0; top: 10px !important; } .slot { padding-top: 16px; } .slot h3 { padding-right: 44px; min-height: 30px; } .log li { grid-template-columns: minmax(0, 1fr); } .log .when span { display: inline; margin-left: 8px; } }
 @media (max-width: 640px) { nav.jump { display: none; } .brand small { display: block; margin-left: 0; } .who h1 { font-size: 22px; } .who { grid-template-columns: 52px 1fr; } .who img { width: 52px; height: 52px; } }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
 </style>
@@ -317,19 +388,128 @@ function bookSection(a) {
   </section>`;
 }
 
+// ---- Protocol view (accounts with protocols.json) ----
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const dmy = d => d ? `${+d.slice(8, 10)} ${MON[+d.slice(5, 7) - 1]} ${d.slice(0, 4)}` : '–';
+const my = d => d ? `${MON[+d.slice(5, 7) - 1]} ${d.slice(0, 4)}` : '–';
+const cap = s => s ? s[0].toUpperCase() + s.slice(1) : '';
+const VERB = { use: 'Own use', test: 'Tested', start: 'Started', resume: 'Restarted', break: 'On a break', stop: 'Stopped', plan: 'Considered', avoid: 'Avoids', rule: 'Advice' };
+const STATUS = { recent: 'Reported', year: 'Last reported', older: 'Not reported since', break: 'On a break since', stopped: 'Stopped', avoids: 'Says he avoids it', past: 'Used in the past', considered: 'No use reported', advice: 'Advice to others only' };
+const entryItem = (e, id) => e.items.find(i => i.item === id);
+const kindOf = (e, i) => (i && i.kind) || e.kind;
+const markOf = (e, i) => e.who !== 'own' ? 'rule' : ['break', 'stop', 'avoid', 'plan'].includes(kindOf(e, i)) ? kindOf(e, i) : i.dose && /\d/.test(i.dose) ? 'dose' : 'use';
+const regimen = i => [i.dose, i.route, i.timing, i.duration].filter(Boolean).join(' · ');
+const pstate = { routine: 0, view: 'now' };
+
+function sky(p) {
+  const r = p.routines[pstate.routine] || p.routines[0], nm = Object.fromEntries(p.items.map(i => [i.id, i.name]));
+  const yearAgo = `${+p.as_of.slice(0, 4) - 1}${p.as_of.slice(4)}`;
+  return `<p class="sub">${esc(r.lead)}</p><div class="sky" style="--n:${r.slots.length}">${r.slots.map(s => `<section class="slot ${s.sky}"><div class="orb"><i></i></div><h3>${esc(s.name)}</h3>${s.steps.map(x => {
+    const d = x.posts.map(id => p.dates[id]).sort().pop();
+    return `<button class="step" type="button" data-lane="${esc(x.item)}"><b>${esc(nm[x.item])}</b>${esc(x.text)}<small>${x.advice ? 'His advice, ' : ''}${d < yearAgo ? 'last said ' : ''}${my(d)}</small></button>`;
+  }).join('')}</section>`).join('')}</div>`;
+}
+
+function logRow(p, e, id) {
+  const nm = Object.fromEntries(p.items.map(i => [i.id, i.name])), its = id ? [entryItem(e, id)] : e.items;
+  const head = id ? esc(regimen(its[0])) : its.map(i => `<b>${esc(nm[i.item])}</b>${regimen(i) ? ' ' + esc(regimen(i)) : ''}`).join(', ');
+  const others = id && e.items.length > 1 ? `<p>With ${esc(e.items.filter(i => i.item !== id).map(i => nm[i.item] + (i.kind === 'avoid' ? ' (none)' : i.dose ? ' ' + i.dose : '')).join(', '))}</p>` : '';
+  const verb = e.who === 'endorses' ? `Endorses @${esc(e.by || '')}` : e.who === 'advises' ? 'Advice' : e.form ? 'One form only' : e.then ? 'Past use' : e.list ? 'Mention' : VERB[kindOf(e, id ? its[0] : null)];
+  const links = e.posts.length > 1 ? ` <span>${e.posts.slice(1).map((x, k) => `<a href="${xurl(e.a, x)}" target="_blank" rel="noopener" aria-label="Post ${k + 2}">+${k + 2}</a>`).join(' ')}</span>` : '';
+  return `<li><div class="when"><a href="${xurl(e.a, e.posts[0])}" target="_blank" rel="noopener">${dmy(e.d)}</a><span>${verb}</span>${links}</div><div class="what">${head ? `<div>${id ? `<b>${head}</b>` : head}</div>` : ''}${others}${e.purpose ? `<p>${esc(e.purpose)}</p>` : ''}${e.result ? `<p>Result: ${esc(e.result)}</p>` : ''}<p><q>${esc(e.quote)}</q></p>${e.inferred ? `<p class="inf">Reading: ${esc(e.inferred)}</p>` : ''}</div></li>`;
+}
+
+function tracker(p) {
+  const t0 = Date.parse(p.from), t1 = Date.parse(p.as_of), X = d => Math.max(0, Math.min(100, 100 * (Date.parse(d) - t0) / (t1 - t0)));
+  const years = []; for (let y = +p.from.slice(0, 4); y <= +p.as_of.slice(0, 4); y++) years.push(y);
+  const show = { now: i => ['recent', 'year', 'break'].includes(i.status), all: i => i.own > 0, advice: i => i.advice > 0 }[pstate.view];
+  const back = years.map(y => `<i class="yr" style="left:${X(y + '-01-01')}%"></i>`).join('') + p.gaps.map(g => `<i class="gap" style="left:${X(g.since)}%;width:${X(g.until) - X(g.since)}%"></i>`).join('');
+  const row = i => {
+    const es = p.entries.filter(e => entryItem(e, i.id)), top = Math.max(1, ...Object.values(i.months));
+    const vols = Object.entries(i.months).filter(([m]) => m + '-28' > p.from).map(([m, n]) => `<i class="v" style="left:${X(m + '-01')}%;width:${100 / p.n_months * .8}%;height:${Math.max(1, 13 * n / top)}px"></i>`).join('');
+    const marks = es.filter(e => !e.list && !e.then && !e.form).reverse().map(e => { const x = entryItem(e, i.id); return `<i class="mk ${markOf(e, x)}" style="left:${X(e.d)}%" data-tip="${esc(`<b>${dmy(e.d)}</b> ${e.who === 'own' ? VERB[kindOf(e, x)] : e.who === 'advises' ? 'Advice' : 'Endorses @' + esc(e.by || '')}${regimen(x) ? '<br>' + esc(regimen(x)) : '<br>no dose or schedule given'}`)}"></i>`; }).join('');
+    const now = i.dose || i.timing || i.duration || i.route;
+    const st = STATUS[i.status] + (['recent', 'year', 'older', 'break'].includes(i.status) ? ' ' + (i.status === 'recent' ? dmy : my)(i.last) : '');
+    const f = (k, v, no) => `<div><span class="k">${k}</span>${v ? `<b>${esc(v.v)}</b><span class="k"><a href="${xurl(p.handle, v.id)}" target="_blank" rel="noopener">${dmy(v.d)}</a></span>` : `<b class="none">${no}</b>`}</div>`;
+    return `<details id="lane-${i.id}" data-item="${i.id}"><summary class="tr"><span class="nm"><b>${esc(i.name)}</b><small class="${i.status}">${st}</small></span><span class="lane">${back}${vols}${marks}</span><span class="now">${now && i.own ? `${esc(cap(now.v))}<small>${i.dose ? 'dose stated' : 'no dose stated;'} ${my(now.d)}</small>` : `<small>${i.own ? 'No dose or schedule stated' : i.advice + (i.advice === 1 ? ' piece' : ' pieces') + ' of advice'}</small>`}</span></summary>
+    <div class="open">${i.own ? `<div class="four">${f('Dose', i.dose, 'Never stated')}${f('Route or form', i.route, 'Never stated')}${f('Timing', i.timing, 'Never stated')}${f('Cycle or length', i.duration, 'Never stated')}</div>` : ''}<ul class="log">${es.map(e => logRow(p, e, i.id)).join('')}</ul>${i.mentions ? `<button class="more" type="button" data-find="${i.id}">Read all ${fmt(i.mentions)} posts that name it</button>` : ''}</div></details>`;
+  };
+  return `<div class="track"><div class="tr axis-row"><span>Compound or habit</span><span class="yrs">${years.map(y => `<span style="left:${X(y + '-01-01')}%">${y}</span>`).join('')}</span><span>Last stated</span></div>${p.groups.map(g => {
+    const rows = p.items.filter(i => i.group === g.id && show(i)).sort((a, b) => pstate.view === 'advice' ? b.advice - a.advice : (b.last || '').localeCompare(a.last || '') || b.own - a.own);
+    return rows.length ? `<h3>${esc(g.name)}</h3>${rows.map(row).join('')}` : '';
+  }).join('')}</div>`;
+}
+
+function changes(p) {
+  const nm = Object.fromEntries(p.items.map(i => [i.id, i.name])), out = [];
+  for (const e of p.entries) {
+    if (e.who !== 'own' || e.list || e.then) continue;
+    const tags = [];
+    for (const i of e.items) { const k = kindOf(e, i); if (e.form) { tags.push(`${nm[i.item]}, ${i.route}: did not suit him`); continue; } if (i.first) tags.push(`${nm[i.item]}: first report`); if (i.was) tags.push(`${nm[i.item]}: ${i.was} to ${i.dose}`); if (['break', 'resume', 'stop'].includes(k)) tags.push(`${nm[i.item]}: ${VERB[k].toLowerCase()}`); }
+    if (tags.length) out.push({ e, tags });
+  }
+  return `<div class="chg">${out.slice(0, 9).map(({ e, tags }) => `<ul class="log"><li><div class="when"><a href="${xurl(e.a, e.posts[0])}" target="_blank" rel="noopener">${dmy(e.d)}</a></div><div class="what">${tags.map(t => `<div><b>${esc(t)}</b></div>`).join('')}${e.result || e.purpose ? `<p>${esc(e.result || e.purpose)}</p>` : ''}</div></li></ul>`).join('')}</div>`;
+}
+
+function unfiled(p) {
+  const nm = Object.fromEntries(p.items.map(i => [i.id, i.name]));
+  if (!p.unfiled.length) return `<p class="note" style="font-size:13px">Every post up to ${dmy(p.read_through)} has been read into the tracker.</p>`;
+  return `<h3 style="font-size:18px;margin-top:24px">New posts, not read into the tracker yet</h3><ul class="log">${p.unfiled.slice(0, 12).map(x => `<li><div class="when"><a href="${xurl(x.a, x.id)}" target="_blank" rel="noopener">${dmy(x.d)}</a></div><div class="what"><b>${esc(x.items.map(i => nm[i]).join(', '))}</b><p>${esc(x.x)}</p></div></li>`).join('')}</ul>${p.unfiled.length > 12 ? `<p class="note">And ${p.unfiled.length - 12} more under Posts.</p>` : ''}`;
+}
+
+function advice(p) {
+  return `<div class="goals">${p.goals.map(g => { const es = p.entries.filter(e => e.who !== 'own' && e.goal === g); return es.length ? `<section><h3>${esc(g)}</h3><ul class="log">${es.slice(0, 5).map(e => logRow(p, e)).join('')}</ul>${es.length > 5 ? `<details><summary>${es.length - 5} earlier</summary><ul class="log">${es.slice(5).map(e => logRow(p, e)).join('')}</ul></details>` : ''}</section>` : ''; }).join('')}</div>`;
+}
+
+function protocolTop(a) {
+  const p = a.protocol, live = p.items.filter(i => i.status === 'recent').length, dosed = p.items.filter(i => i.status === 'recent' && i.dose && /\d/.test(i.dose.v)).length;
+  const VIEWS = [['now', 'In use, last 12 months'], ['all', 'Everything he reported'], ['advice', 'What he advises']];
+  return `<div class="pro">
+  <section id="day"><div class="lead-row">${a.avatar ? `<img src="${esc(a.avatar)}" alt="" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">` : ''}<div><h1>${esc(a.name)}: what he takes, and when</h1><p><a href="https://x.com/${esc(a.handle)}" target="_blank" rel="noopener">@${esc(a.handle)}</a>. ${live} compounds and habits reported in the last 90 days, ${dosed} of them with a dose on record.</p></div></div>
+  <div class="seg" id="routines" role="group" aria-label="Situation">${p.routines.map((r, i) => `<button type="button" data-routine="${i}" aria-pressed="${i === pstate.routine}">${esc(r.name)}</button>`).join('')}</div><div id="sky">${sky(p)}</div></section>
+  <section class="section" id="tracker"><h2>Tracker</h2><p class="sub">One lane per compound or habit. Open a lane for its dose history, his words and what he never stated.</p>
+  <div class="seg" id="views" role="group" aria-label="Show">${VIEWS.map(([k, n]) => `<button type="button" data-view="${k}" aria-pressed="${k === pstate.view}">${n}</button>`).join('')}</div>
+  <div class="key"><span><i class="mk dose"></i>Own use, with a dose</span><span><i class="mk use"></i>Own use, no dose given</span><span><i class="mk break"></i>Break</span><span><i class="mk stop"></i>Stopped or avoids</span><span><i class="mk rule"></i>Advice to others</span><span><i class="mk vol"></i>Posts naming it</span>${p.gaps.length ? '<span><i class="mk hatch"></i>Most replies not captured</span>' : ''}</div><div id="lanes">${tracker(p)}</div></section>
+  <section class="section" id="changes"><h2>What changed</h2><p class="sub">First reports, new doses, breaks and restarts, newest first. "First report" means the first in the captured posts.</p>${changes(p)}${unfiled(p)}</section>
+  <section class="section" id="advice"><h2>What he tells others</h2><p class="sub">Advice, prescriptions and other people's regimens he endorses, by goal.</p>${advice(p)}</section>
+  </div>`;
+}
+
+document.addEventListener('click', e => {
+  const a = current, p = a && a.protocol; if (!p) return;
+  const r = e.target.closest('[data-routine]'), v = e.target.closest('[data-view]'), l = e.target.closest('[data-lane]'), f = e.target.closest('[data-find]');
+  const press = (box, b) => box.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const setView = k => { pstate.view = k; press($('#views'), $(`[data-view="${k}"]`)); $('#lanes').innerHTML = tracker(p); };
+  if (r) { pstate.routine = +r.dataset.routine; press($('#routines'), r); $('#sky').innerHTML = sky(p); }
+  else if (v) setView(v.dataset.view);
+  else if (l) { if (!document.getElementById('lane-' + l.dataset.lane)) setView('all'); if (!document.getElementById('lane-' + l.dataset.lane)) setView('advice'); const d = document.getElementById('lane-' + l.dataset.lane); if (d) { d.open = true; d.scrollIntoView({ behavior: 'smooth', block: 'start' }); d.querySelector('summary').focus({ preventScroll: true }); } }
+  else if (f) { $('#item').value = f.dataset.find; $('#q').value = ''; $('#kind').value = ''; $('#item').dispatchEvent(new Event('change')); $('#posts').scrollIntoView({ behavior: 'smooth' }); }
+});
+
+let current = null;
 function render(a) {
+  current = a;
+  if (a.protocol) { a.protocol.handle = a.handle; a.protocol.from = a.since || a.monthly[0].m + '-01'; a.protocol.n_months = Math.max(1, a.monthly.filter(m => m.m >= a.protocol.from.slice(0, 7)).length); }
   const t = a.totals, map = a.map;
   const lagCls = !map ? 'bad' : map.lag === 0 ? 'good' : 'warn';
   const lagTxt = !map ? 'No map yet' : map.lag === 0 ? 'Map current with the data' : `Map lags data by <b>${fmt(map.lag)}</b> posts`;
   const runCls = a.latest_status === 'ok' ? 'good' : a.latest_status === 'blocked' ? 'warn' : 'bad';
   const days = t.newest_own && a.latest_run ? Math.floor((Date.parse(runIso(a.latest_run)) - Date.parse(t.newest_own)) / 864e5) : null;
-  const sections = [['activity', 'Activity'], a.book && ['positions', 'Positions'], ['tickers', 'Tickers'], ['reach', 'Most read'], ['network', 'Network'], ['dossier', 'Dossier'], ['posts', 'Posts'], ['coverage', 'Coverage']].filter(Boolean);
+  const sections = a.protocol ? [['day', 'His day'], ['tracker', 'Tracker'], ['changes', 'What changed'], ['advice', 'Advice'], ['dossier', 'Dossier'], ['posts', 'Posts'], ['activity', 'About the data']]
+    : [['activity', 'Activity'], a.book && ['positions', 'Positions'], ['tickers', 'Tickers'], ['reach', 'Most read'], ['network', 'Network'], ['dossier', 'Dossier'], ['posts', 'Posts'], ['coverage', 'Coverage']].filter(Boolean);
   $('#jump').innerHTML = sections.map(([id, n]) => `<a href="#${a.handle}" data-jump="${id}">${n}</a>`).join('');
 
-  const dossier = map ? map.sections.map((s, i) => `<details${['Themes', 'Theses and claims'].includes(s.title) ? ' open' : ''}><summary>${esc(s.title)}</summary><div class="md">${s.html}</div></details>`).join('') : '<p class="empty">No map.md for this account yet.</p>';
+  const dossier = map ? map.sections.map((s, i) => `<details${!a.protocol && ['Themes', 'Theses and claims'].includes(s.title) ? ' open' : ''}><summary>${esc(s.title)}</summary><div class="md">${s.html}</div></details>`).join('') : '<p class="empty">No map.md for this account yet.</p>';
   const runs = a.runs.slice().reverse().map(r => `<tr><td class="mono">${runDate(r.id)}</td><td>${esc(r.auth)}</td><td>${esc(r.status)}</td><td class="mono">${esc(r.since || '')}</td><td class="r">${fmt(r.n)}</td><td class="mono">${esc((r.stops || []).join(', '))}</td></tr>`).join('');
 
-  $('#view').innerHTML = `
+  const captureBlock = `
+        <span class="pill ${runCls}">Last capture <b>${runDate(a.latest_run)}</b> · ${esc(a.latest_status)} · ${esc(a.latest_stops.join(', '))}</span>
+        <span class="pill ${lagCls}">${lagTxt}</span>
+        <span class="pill">Window <b>${day(t.window?.oldest)}</b> to <b>${day(t.window?.newest)}</b></span>
+        <span class="pill">Surfaces <b>${esc(a.surfaces.join(', ') || 'posts')}</b></span>
+      `;
+  // The same blocks for every account; the order follows what the account is followed for.
+  const whoBlock = `
   <section class="who">
     ${a.avatar ? `<img src="${esc(a.avatar)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">` : '<div></div>'}
     <div style="min-width:0">
@@ -337,43 +517,48 @@ function render(a) {
       <div class="handle"><a href="https://x.com/${esc(a.handle)}" target="_blank" rel="noopener">@${esc(a.handle)}</a>${a.verified ? ' · verified' : ''}</div>
       ${a.bio ? `<p class="bio">${esc(a.bio)}</p>` : ''}
       <div class="facts">${a.location ? `<span>${esc(a.location)}</span>` : ''}${a.website ? `<a href="${esc(a.website)}" target="_blank" rel="noopener">${esc(a.website.replace(/^https?:\/\//, ''))}</a>` : ''}<span><b class="num">${esc(a.followers || '–')}</b> followers</span><span><b class="num">${esc(a.following || '–')}</b> following</span><span>${esc(a.posts_count || '')}</span></div>
-      <div class="pills">
-        <span class="pill ${runCls}">Last capture <b>${runDate(a.latest_run)}</b> · ${esc(a.latest_status)} · ${esc(a.latest_stops.join(', '))}</span>
-        <span class="pill ${lagCls}">${lagTxt}</span>
-        <span class="pill">Window <b>${day(t.window?.oldest)}</b> to <b>${day(t.window?.newest)}</b></span>
-        <span class="pill">Surfaces <b>${esc(a.surfaces.join(', ') || 'posts')}</b></span>
-      </div>
+      <div class="pills">${captureBlock}</div>
       ${a.focus ? `<p class="focus"><span class="label">Focus</span> ${esc(a.focus)}</p>` : ''}
     </div>
-  </section>
+  </section>`;
+  const kpisBlock = `
   <div class="kpis">
     <div class="kpi"><div class="label">Posts captured</div><div class="v">${fmt(t.posts)}</div><div class="d">${Object.entries(t.by_kind).map(([k, n]) => `${k} ${fmt(n)}`).join(' · ')}</div></div>
     <div class="kpi"><div class="label">Kept by triage</div><div class="v">${t.kept != null ? fmt(t.kept) : 'all'}</div><div class="d">${t.kept != null ? Math.round(100 * t.kept / t.posts) + '% carry content' : 'no relevance rule'}</div></div>
     <div class="kpi"><div class="label">Median views</div><div class="v">${fmt(t.median.views)}</div><div class="d">${fmt(t.median.likes)} likes · ${fmt(t.median.reposts)} reposts</div></div>
     <div class="kpi"><div class="label">Newest post</div><div class="v" style="font-size:18px">${zurich(t.newest_own)}</div><div class="d">Europe/Zurich${days != null ? ` · ${days} d before last capture` : ''}</div></div>
-  </div>
-
-  <section class="section" id="activity"><h2>Activity</h2><p class="sub">Own posts per month in the captured window, by kind. Hover a month for the kept count. Why a month is thin is explained under Coverage in the dossier.</p><div class="panel">${activityChart(a)}</div></section>
-  ${bookSection(a)}
-  <section class="section" id="tickers"><h2>Tickers</h2><p class="sub">The ${a.tickerGrid.length} most-named cashtags and when the account talked about them.</p><div class="panel">${tickerHeat(a)}</div></section>
-  <section class="section" id="reach"><h2>Most read</h2><p class="sub">Top posts by views across everything captured, kept or not. Views and likes as of the last time each post was read.</p><div class="posts">${a.topReach.map(p => postCard(p, `<span class="rank">#${p.rank}</span>`)).join('')}</div></section>
+  </div>`;
+  const activityBlock = `
+  <section class="section" id="activity"><h2>Activity</h2><p class="sub">Own posts per month in the captured window, by kind. Hover a month for the kept count. Why a month is thin is explained under Coverage in the dossier.</p><div class="panel">${activityChart(a)}</div></section>`;
+  const tickersBlock = `
+  <section class="section" id="tickers"><h2>Tickers</h2><p class="sub">The ${a.tickerGrid.length} most-named cashtags and when the account talked about them.</p><div class="panel">${tickerHeat(a)}</div></section>`;
+  const reachBlock = `
+  <section class="section" id="reach"><h2>Most read</h2><p class="sub">Top posts by views across everything captured, kept or not. Views and likes as of the last time each post was read.</p><div class="posts">${a.topReach.map(p => postCard(p, `<span class="rank">#${p.rank}</span>`)).join('')}</div></section>`;
+  const networkBlock = `
   <section class="section" id="network"><h2>Network</h2><p class="sub">Who the account quotes and mentions, and where its links go. ${a.network.self_quotes ? `It also quotes itself ${fmt(a.network.self_quotes)} times.` : ''}</p><div class="grid g3">
     ${barList(a.network.quoted, 'Quoted authors', k => `https://x.com/${k}`)}${(a.network.answered || []).length ? barList(a.network.answered, 'Replies to', k => `https://x.com/${k}`) : ''}${barList(a.network.mentions, 'Mentions', k => `https://x.com/${k}`)}${barList(a.network.domains, 'Link domains')}
-  </div></section>
-  <section class="section dossier" id="dossier"><h2>Dossier</h2><p class="sub">The account map (map.md)${map ? `, written against ${fmt(map.stamp_posts)} posts from run ${runDate(map.stamp_run)}` : ''}. Dated chips are citations: hover for the post, click to open it on X.</p>${dossier}</section>
+  </div></section>`;
+  const dossierBlock = `
+  <section class="section dossier" id="dossier"><h2>Dossier</h2><p class="sub">The account map (map.md)${map ? `, written against ${fmt(map.stamp_posts)} posts from run ${runDate(map.stamp_run)}` : ''}. Dated chips are citations: hover for the post, click to open it on X.</p>${dossier}</section>`;
+  const postsBlock = `
   <section class="section" id="posts"><h2>Posts</h2><p class="sub">${a.totals.kept != null ? `The ${fmt(a.explorer.length)} posts triage kept as carrying content.` : `All ${fmt(a.explorer.length)} posts.`} Search covers the post and the post it quotes.</p>
-    <div class="controls"><input type="search" id="q" placeholder="Search text, $TICKER or @handle" aria-label="Search posts"><select id="kind" aria-label="Kind"><option value="">All kinds</option><option>post</option><option>quote</option><option>reply</option></select><select id="sort" aria-label="Sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="views">Most views</option><option value="likes">Most likes</option></select><span class="count" id="count"></span></div>
-    <div class="posts" id="list"></div><button class="more" id="more" hidden>Show more</button></section>
+    <div class="controls"><input type="search" id="q" placeholder="${a.protocol ? 'Search text or @handle' : 'Search text, $TICKER or @handle'}" aria-label="Search posts">${a.protocol ? `<select id="item" aria-label="Compound or habit"><option value="">Any compound</option>${a.protocol.items.filter(i => i.mentions).map(i => `<option value="${i.id}">${esc(i.name)}</option>`).join('')}</select>` : ''}<select id="kind" aria-label="Kind"><option value="">All kinds</option><option>post</option><option>quote</option><option>reply</option></select><select id="sort" aria-label="Sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="views">Most views</option><option value="likes">Most likes</option></select><span class="count" id="count"></span></div>
+    <div class="posts" id="list"></div><button class="more" id="more" hidden>Show more</button></section>`;
+  const coverageBlock = `
   <section class="section" id="coverage"><h2>Capture runs</h2><p class="sub">Every stored run for this account, newest first. Raw runs are immutable evidence under accounts/${esc(a.handle)}/raw/.</p><div class="panel table-wrap"><table><thead><tr><th>Run</th><th>Auth</th><th>Status</th><th>Since</th><th class="r">Posts</th><th>Stop</th></tr></thead><tbody>${runs}</tbody></table></div></section>`;
+  $('#view').innerHTML = (a.protocol
+    ? [protocolTop(a), dossierBlock, postsBlock, activityBlock, `<div class="pills">${captureBlock}</div>`, kpisBlock, reachBlock, networkBlock, coverageBlock]
+    : [whoBlock, kpisBlock, activityBlock, bookSection(a), tickersBlock, reachBlock, networkBlock, dossierBlock, postsBlock, coverageBlock]).join('');
   explorer(a);
 }
 
 function explorer(a) {
-  const q = $('#q'), kind = $('#kind'), sort = $('#sort'), list = $('#list'), more = $('#more'), count = $('#count');
+  const q = $('#q'), kind = $('#kind'), sort = $('#sort'), item = $('#item'), list = $('#list'), more = $('#more'), count = $('#count');
   let shown = 30, rows = [];
   const apply = () => {
     const terms = q.value.toLowerCase().split(/\s+/).filter(Boolean);
-    rows = a.explorer.filter(p => (!kind.value || p.k === kind.value) && terms.every(t => {
+    const def = item && item.value && a.protocol.items.find(i => i.id === item.value), re = def && new RegExp(def.match, 'i');
+    rows = a.explorer.filter(p => (!kind.value || p.k === kind.value) && (!re || re.test(p.x)) && terms.every(t => {
       if (t.startsWith('$')) return (p.c || []).some(c => ('$' + c).toLowerCase() === t) || p.x.toLowerCase().includes(t);
       const hay = (p.x + ' ' + (p.q ? '@' + p.q.h + ' ' + p.q.x : '') + (p.r ? ' @' + p.r.h + ' ' + p.r.x : '')).toLowerCase();
       return hay.includes(t);
@@ -385,7 +570,7 @@ function explorer(a) {
     list.innerHTML = rows.length ? rows.slice(0, shown).map(p => postCard(p)).join('') : '<p class="empty">No posts match.</p>';
     more.hidden = shown >= rows.length; count.textContent = `${fmt(rows.length)} posts`;
   };
-  q.addEventListener('input', apply); kind.addEventListener('change', apply); sort.addEventListener('change', apply);
+  item?.addEventListener('change', apply); q.addEventListener('input', apply); kind.addEventListener('change', apply); sort.addEventListener('change', apply);
   more.addEventListener('click', () => { shown += 30; draw(); });
   apply();
 }

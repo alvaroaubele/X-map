@@ -642,6 +642,36 @@ test('dashboard builds from the account files, deterministically, with every map
   assert.ok(!a1.html.split('const DATA = ')[1].split('\n')[0].includes('</'), 'embedded data cannot close the script tag');
 });
 
+test('protocol ledger: quotes, numbers, named items, routine backing and map coverage are checked against the posts', async () => {
+  const { checkProtocols, protocolView } = await import('../tools/xmap/lib/protocols.mjs');
+  const idAt = iso => ((BigInt(Date.parse(iso)) - 1288834974657n) << 22n).toString();
+  const mk = (iso, text, extra = {}) => ({ id: idAt(iso), created_at: iso, author: 'x', kind: 'post', text, ...extra });
+  const posts = [mk('2026-12-20T00:00:00.000Z', 'More zinc today'), mk('2026-12-01T00:00:00.000Z', 'Off zinc for 2 weeks'), mk('2026-11-01T00:00:00.000Z', 'Now 30mg zinc before bed'),
+    mk('2026-01-01T00:00:00.000Z', 'I take 15mg zinc at night'), mk('2025-06-01T00:00:00.000Z', 'Works.', { quoted: { handle: 'y', text: '50mg zinc daily' } })];
+  const [fresh, off, up, first, end] = posts.map(p => p.id), byId = new Map(posts.map(p => [p.id, p]));
+  const ledger = () => ({ read_through: off, groups: [{ id: 's', name: 'S' }], goals: ['Immunity'], items: [{ id: 'zinc', name: 'Zinc', group: 's', match: '\\bzinc\\b' }],
+    entries: [
+      { posts: [first], who: 'own', kind: 'use', items: [{ item: 'zinc', dose: '15mg', timing: 'at night' }], quote: 'I take 15mg zinc' },
+      { posts: [up], who: 'own', kind: 'use', items: [{ item: 'zinc', dose: '30mg', timing: 'before bed' }], quote: '30mg zinc before bed' },
+      { posts: [off], who: 'own', kind: 'break', items: [{ item: 'zinc', duration: '2 weeks' }], quote: 'Off zinc for 2 weeks' },
+      { posts: [end], who: 'endorses', kind: 'rule', by: 'y', goal: 'Immunity', items: [{ item: 'zinc', dose: '50mg' }], quote: 'Works.' }],
+    routines: [{ id: 'day', name: 'Day', lead: 'One post.', slots: [{ name: 'Night', sky: 'night', steps: [{ item: 'zinc', text: '30mg', posts: [up] }] }] }] });
+  const md = `### Regimens he reports using\n- a [p:${first}] [p:${up}]\n\n### Views that changed\n- b [p:${fresh}]\n`;
+  const fails = (L, m = md, kept = new Set(byId.keys())) => checkProtocols(L, byId, kept, m).filter(r => !r.ok).map(r => r.name);
+  assert.deepEqual(fails(ledger()), []);
+  const broken = (f, m, kept) => { const L = ledger(); f(L); return fails(L, m, kept); };
+  assert.deepEqual(broken(L => { L.entries[0].quote = 'I take 15mg of zinc'; }), ['protocols.quotes_verbatim']);
+  assert.deepEqual(broken(L => { L.entries[0].items[0].dose = '20mg'; }), ['protocols.numbers_in_post']);
+  assert.deepEqual(broken(L => { L.entries[3].who = 'advises'; }), ['protocols.numbers_in_post', 'protocols.items_named']); // the quoted author's dose is not his
+  assert.deepEqual(broken(L => { L.routines[0].slots[0].steps[0].posts = [fresh]; }), ['protocols.numbers_in_post', 'protocols.routines_backed']);
+  assert.deepEqual(broken(() => {}, md, new Set([up, off, end])), ['protocols.posts_kept']);
+  assert.deepEqual(broken(() => {}, `### Regimens he recommends\n- c [p:${fresh}]\n`), ['protocols.covers_map']);
+  const v = protocolView(ledger(), posts, () => true, posts[0].created_at), z = v.items[0];
+  assert.deepEqual([z.status, z.dose.v, z.own, z.advice, z.mentions], ['break', '30mg', 3, 1, 4]);
+  assert.equal(v.entries.find(e => e.posts[0] === up).items[0].was, '15mg');
+  assert.deepEqual(v.unfiled.map(p => p.id), [fresh]); // newer than read_through: shown as not filed
+});
+
 test('the committed dashboard is current with the committed account files (rebuild: bin/xmap dashboard)', async () => {
   const { buildDashboard } = await import('../tools/xmap/dashboard.mjs');
   const repo = path.resolve(here, '..');
