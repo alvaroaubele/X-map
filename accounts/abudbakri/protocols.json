@@ -1,0 +1,367 @@
+{
+  "read_through": "2135436042803216895",
+  "groups": [
+    {"id":"peptides","name":"Peptides and bioregulators"},
+    {"id":"hormones","name":"Hormones"},
+    {"id":"supplements","name":"Supplements"},
+    {"id":"stimulants","name":"Stimulants"},
+    {"id":"light","name":"Light and clock"},
+    {"id":"training","name":"Training, heat and cold"},
+    {"id":"food","name":"Fasting and food"},
+    {"id":"clinic","name":"Drugs and procedures"}
+  ],
+  "items": [
+    {"id":"pinealon","name":"Pinealon","group":"peptides","match":"pinealon|pinelaon|\\bepi and pin\\b"},
+    {"id":"epithalon","name":"Epithalon","group":"peptides","match":"epithal|epitalon|(?<!norepi )(?<!and )\\bepi\\b(?![ -]?pen)"},
+    {"id":"vilon","name":"Vilon","group":"peptides","match":"vilon"},
+    {"id":"thymalin","name":"Thymalin","group":"peptides","match":"thymalin"},
+    {"id":"thymus-oral","name":"Oral thymus extracts","group":"peptides","match":"thymus (?:extract|peptide)"},
+    {"id":"thymogen","name":"Thymogen","group":"peptides","match":"thymogen"},
+    {"id":"ta1","name":"Thymosin alpha-1 (TA1)","group":"peptides","match":"\\bta-?1\\b|thymosin a"},
+    {"id":"cortexin","name":"Cortexin and pineamin","group":"peptides","match":"cortexin|pineamin"},
+    {"id":"vesugen","name":"Vesugen","group":"peptides","match":"vesugen"},
+    {"id":"cartalax","name":"Cartalax","group":"peptides","match":"cartalax"},
+    {"id":"bpc-157","name":"BPC-157","group":"peptides","match":"\\bbpc"},
+    {"id":"ghk-cu","name":"GHK-cu (topical)","group":"peptides","match":"\\bghk"},
+    {"id":"pt-141","name":"PT-141","group":"peptides","match":"pt-?141|bremelanotide"},
+    {"id":"melatonin","name":"Melatonin","group":"hormones","match":"melatonin"},
+    {"id":"progesterone","name":"Progesterone","group":"hormones","match":"progesterone|\\bprog\\b"},
+    {"id":"pregnenolone","name":"Pregnenolone","group":"hormones","match":"pregnenolone"},
+    {"id":"thyroid","name":"Thyroid hormone","group":"hormones","match":"thyroxine|thyroid hormone|\\bt3\\b|\\bt4\\b"},
+    {"id":"growth-hormone","name":"Growth hormone","group":"hormones","match":"\\bhgh\\b|\\bgh\\b|growth hormone"},
+    {"id":"testosterone","name":"Testosterone","group":"hormones","match":"testosterone|\\btrt\\b|\\blow t\\b"},
+    {"id":"dhea","name":"DHEA","group":"hormones","match":"\\bdhea\\b"},
+    {"id":"adrenal","name":"Adrenal extracts","group":"hormones","match":"adrenal extract"},
+    {"id":"thiamine","name":"Thiamine (B1)","group":"supplements","match":"thiamine|\\bb1\\b|thiamax"},
+    {"id":"nac","name":"NAC","group":"supplements","match":"\\bnac\\b|acetyl ?cysteine"},
+    {"id":"zinc","name":"Zinc and oysters","group":"supplements","match":"\\bzinc\\b|oyster"},
+    {"id":"magnesium","name":"Magnesium","group":"supplements","match":"magnesium|\\bmag\\b"},
+    {"id":"glycine","name":"Glycine and inositol","group":"supplements","match":"glycine|inositol"},
+    {"id":"lactoferrin","name":"Lactoferrin","group":"supplements","match":"lactoferrin"},
+    {"id":"vitamin-c","name":"Vitamin C","group":"supplements","match":"vit(?:amin)? c\\b"},
+    {"id":"vitamin-d","name":"Vitamin D pills","group":"supplements","match":"vit(?:amin)? d\\b"},
+    {"id":"thymoquinone","name":"Thymoquinone (black seed)","group":"supplements","match":"thymoquinone|black seed"},
+    {"id":"tyrosine","name":"Tyrosine","group":"supplements","match":"tyrosine"},
+    {"id":"theanine","name":"L-theanine","group":"supplements","match":"theanine"},
+    {"id":"creatine","name":"Creatine","group":"supplements","match":"creatine"},
+    {"id":"collagen","name":"Collagen","group":"supplements","match":"collagen powder|collagen peptide"},
+    {"id":"electrolytes","name":"Electrolytes","group":"supplements","match":"electrolyte|\\blmnt\\b"},
+    {"id":"ashwagandha","name":"Ashwagandha","group":"supplements","match":"ashwagand?ha"},
+    {"id":"omega-3","name":"Omega-3","group":"supplements","match":"omega-?3|lovaza|fish oil"},
+    {"id":"deer-antler","name":"Deer antler velvet","group":"supplements","match":"deer antler"},
+    {"id":"caffeine","name":"Caffeine","group":"stimulants","match":"caffein|coffee|espresso"},
+    {"id":"nicotine","name":"Nicotine","group":"stimulants","match":"nicotine"},
+    {"id":"modafinil","name":"Modafinil","group":"stimulants","match":"modaf[ia]nil"},
+    {"id":"sunlight","name":"Sun exposure","group":"light","match":"sunrise|sunset|sunlight|sunshine|\\bsolar\\b|\\bsun\\b"},
+    {"id":"uv","name":"UV sessions","group":"light","match":"\\buv[ab]?\\b"},
+    {"id":"red-light","name":"Red and infrared lamps","group":"light","match":"red light|infrared|\\brlt\\b|\\bir\\b|skyportal|sky portal|trinity"},
+    {"id":"blue-block","name":"Blue light blocking","group":"light","match":"blue ?light|blockers|light blocking"},
+    {"id":"clock-shift","name":"Bed and wake time shift","group":"light","match":"jet lag|time travel|wake up time|\\bbed by\\b"},
+    {"id":"hiit","name":"HIIT","group":"training","match":"\\bhiit\\b|assault bike|battle rope|burpee"},
+    {"id":"cold-heat","name":"Cold plunge and sauna","group":"training","match":"cold plunge|ice bath|sauna"},
+    {"id":"strength","name":"Muscle after surgery","group":"training","match":"\\bbfr\\b|\\bnmes\\b"},
+    {"id":"fasting","name":"Fasting","group":"food","match":"\\bfast(?:ing|ed)?\\b(?! food)|ramadan"},
+    {"id":"morning-drink","name":"Juice, salt and MCT","group":"food","match":"orange juice|\\bmct\\b"},
+    {"id":"carbs","name":"Carbs and sugars","group":"food","match":"\\bcarbs?\\b|honey|\\bmilk\\b|kefir"},
+    {"id":"prp","name":"PRP, exosomes, marrow","group":"clinic","match":"\\bprp\\b|exosome|\\bbmc\\b"},
+    {"id":"aspirin","name":"Aspirin and nattokinase","group":"clinic","match":"aspirin|nattokinase"},
+    {"id":"tadalafil","name":"Tadalafil","group":"clinic","match":"tadalafil|cialis"},
+    {"id":"finasteride","name":"Finasteride","group":"clinic","match":"finasteride"},
+    {"id":"lipid-drugs","name":"Lipid drugs, rapamycin","group":"clinic","match":"rapamycin|statin|repatha|ezetimibe"},
+    {"id":"myostatin","name":"Myostatin inhibitor","group":"clinic","match":"myostatin inhibit"},
+    {"id":"glp-1","name":"GLP-1 drugs","group":"clinic","match":"glp-?1|tirzepatide|semaglutide|retatrutide|\\breta\\b|ozempic"},
+    {"id":"methylene-blue","name":"Methylene blue","group":"clinic","match":"methylene blue"},
+    {"id":"bp-meds","name":"Blood pressure and diabetes drugs","group":"clinic","match":"losartan|\\barb\\b|metformin|sglt2|pioglitazone|actos"}
+  ],
+  "goals": ["Sleep and energy","Travel","Immunity","Training","Focus","Injury","Weight and diabetes","Hormones","Fertility","Heart and blood pressure","Fasting","Hospital"],
+  "entries": [
+    {"posts":["1742939005753475542","1743691860739273035","1744525469532492273","1744540038501945609","1743691755902718366"],"who":"own","kind":"use","items":[{"item":"fasting","dose":"water only","duration":"5/6 day"},{"item":"electrolytes"},{"item":"caffeine","route":"coffee"}],"purpose":"Water fast through an 84 hour work week, with a full body workout before breaking it","result":"Down 14 lbs in 6 days; he expects about 5-6 lbs of it to be fat","quote":"5/6 day water only fast"},
+    {"posts":["1743691922127102151","1758513848120984059"],"who":"own","kind":"use","items":[{"item":"fasting","dose":"36 hrs","timing":"weekly"}],"purpose":"A reset","result":"Calls it remarkable; no measure given","quote":"fasting 36 hrs weekly for a while now"},
+    {"posts":["1744454118616572352"],"who":"own","kind":"use","items":[{"item":"electrolytes","timing":"before bed"},{"item":"magnesium","timing":"before bed"}],"quote":"I take flavorless LMNT with mag and magnesium before bed"},
+    {"posts":["1747392686926303283","1750970882380738860"],"who":"own","kind":"test","items":[{"item":"bpc-157","timing":"before and after","duration":"one meal"}],"purpose":"Protect the stomach when breaking a 6 day fast with a steak dinner","result":"No stomach trouble, where he expected pain and diarrhea","quote":"Took BPC before and after…"},
+    {"posts":["1747995843532296453","1767907853749334077"],"who":"own","kind":"use","items":[{"item":"bpc-157","route":"mixed into GHK copper serum applied","timing":"nightly"},{"item":"ghk-cu","route":"serum","timing":"nightly"},{"item":"red-light"}],"purpose":"Sauna burn on the leg","result":"\"Wound gone\", and he adds \"I did a mix of things\"","quote":"BPC-157 mixed into GHK copper serum applied nightly","inferred":"That the March reply is about this burn is inferred."},
+    {"posts":["1750535750721118530"],"who":"advises","kind":"rule","items":[{"item":"nicotine","dose":"7mg-14mg-21mg","route":"patch","timing":"wake up until 1-2 hours before bedtime"},{"item":"sunlight","dose":"30-60 minutes"}],"goal":"Weight and diabetes","purpose":"A study he would run on weight loss, not advice; no food 3 hours before bed","quote":"Ramp up nicotine patch dose from 7mg-14mg-21mg"},
+    {"posts":["1752472080313184651"],"who":"own","kind":"use","items":[{"item":"ghk-cu","route":"on my skin"}],"purpose":"Skin and the burn wound","result":"Calls the Mirror Skin product unmatched","quote":"GHK-cu peptide from Mirror Skin unmatched"},
+    {"posts":["1755685815177634176","1755687735430721847"],"who":"own","kind":"use","items":[{"item":"sunlight","dose":"3-4 hours of exposure"}],"purpose":"Build a \"solar callus\" before summer and get vitamin D from sun alone","result":"No burn","quote":"Now, with a solar callus, I dont burn in the sun despite 3-4 hours of exposure"},
+    {"posts":["1760106573303865367"],"who":"own","kind":"use","items":[{"item":"ashwagandha","timing":"before a 28 hour shift, or between a stretch of long work days"}],"purpose":"High stress days only, never daily","result":"Made a big difference","quote":"But I would never take it daily"},
+    {"posts":["1761423575263948971"],"who":"own","kind":"use","items":[{"item":"sunlight","timing":"sunrise and midday"}],"purpose":"Fit light and movement into a hospital day","result":"Small changes, large rewards","quote":"I write some of my notes outside to get vitamin d midday"},
+    {"posts":["1761453818846585315"],"who":"advises","kind":"rule","items":[{"item":"sunlight"}],"goal":"Hospital","purpose":"Sunshine therapy for hospitalized patients","quote":"Frequently order this for my hospitalized patients"},
+    {"posts":["1763942307739607407"],"who":"own","kind":"use","items":[{"item":"caffeine","dose":"450mg, then <100mg the next day"}],"purpose":"Stay sensitive to caffeine by alternating a heavy and a light day","quote":"This is how you make caffeine work FOR you"},
+    {"posts":["1764301828622303381"],"who":"advises","kind":"rule","items":[{"item":"caffeine","route":"extended release","timing":"at suhoor"},{"item":"fasting","timing":"Ramadan"}],"goal":"Fasting","purpose":"Ramadan: wean off a week before, drink it before dawn, or take extended release","quote":"Use extended release caffeine supplements at suhoor"},
+    {"posts":["1767266384080486758"],"who":"own","kind":"use","items":[{"item":"uv","route":"uvB","timing":"while fasting"},{"item":"fasting"}],"purpose":"Fat loss in Ramadan","quote":"Just got done with my uvB for the day"},
+    {"posts":["1767914087332389127","1782897581145940021","1803916898985472438"],"who":"own","kind":"use","items":[{"item":"ghk-cu","route":"Topical","timing":"at night"}],"purpose":"Keep the skin nice","quote":"I use it at night to keep the skin nice","inferred":"None of the three replies names the compound; GHK-cu is inferred from his other posts."},
+    {"posts":["1770865347656368391"],"who":"own","kind":"avoid","items":[{"item":"testosterone"}],"quote":"I don't use anabolic/androgenic steroid compounds"},
+    {"posts":["1771619008866894291"],"who":"own","kind":"avoid","items":[{"item":"finasteride"}],"purpose":"Protect sperm before having children","quote":"Not even going to risk it for hair","inferred":"The reply names no compound; finasteride is inferred from his post of the same day."},
+    {"posts":["1773705420076732647"],"who":"own","kind":"use","items":[{"item":"caffeine","route":"coffee","timing":"on waking, no delay"},{"item":"sunlight"}],"quote":"I don't believe in postponing caffeine intake"},
+    {"posts":["1774860921070117058"],"who":"advises","kind":"rule","items":[{"item":"caffeine"},{"item":"tyrosine"},{"item":"nicotine","route":"lozenge"}],"goal":"Focus","purpose":"Learning dense material: add alpha GPC or citicholine, and gingko or huperzine","quote":"a dash of dopamine and a mountain of acetylcholine"},
+    {"posts":["1777696140726817014"],"who":"own","kind":"use","items":[{"item":"carbs","dose":"milk, kefir, honey with salt, coconut water"}],"purpose":"Hydration; then he drinks water by thirst","quote":"I let my thirst dictate how much water to drink"},
+    {"posts":["1782891709375856783"],"who":"own","kind":"use","items":[{"item":"ghk-cu","route":"topical"},{"item":"sunlight"}],"purpose":"Offset UV skin aging, next to seafood and seasonal fruit","result":"Feel, look and perform amazing","quote":"topical GHK-cu (mitigate against potential UV skin aging)"},
+    {"posts":["1788358895242801463"],"who":"own","kind":"test","items":[{"item":"tadalafil"}],"purpose":"Training pump","result":"Not impressed","quote":"tried tadalafil but was meh"},
+    {"posts":["1788358935948431629","1788358895242801463"],"who":"own","kind":"use","items":[{"item":"caffeine","dose":"<100mg","timing":"after work, before the gym"}],"purpose":"Train after a hospital day, with rhodiola, a 20 minute nap, sodium nitrate and glycerol","result":"Good pump","quote":"20 minute mini nap"},
+    {"posts":["1788701380925878554"],"who":"advises","kind":"rule","items":[{"item":"caffeine","timing":"then a 20-35 minute nap"}],"goal":"Focus","purpose":"Caffeine nap on a short night; extended release for a ~90 min nap","quote":"Wake up as the caffeine is peaking"},
+    {"posts":["1790080850148851974","1896925469540495826"],"who":"advises","kind":"rule","items":[{"item":"methylene-blue","dose":"1-2 mg/kg","route":"IV push"}],"goal":"Hospital","purpose":"Severely ill ICU patient only","quote":"This dose would be terrible for almost anyone reading this"},
+    {"posts":["1793319803828294069"],"who":"own","kind":"use","items":[{"item":"bpc-157","route":"BPC-157/PDA"}],"result":"Wakes without wanting caffeine; 300mg of caffeine no longer makes him jittery","quote":"I wake up without a desire for caffeine"},
+    {"posts":["1800171161722183890"],"who":"own","kind":"use","items":[{"item":"caffeine","route":"extended release"}],"purpose":"18 hour hospital days","result":"No dips in energy","quote":"Using 2 different types of extended release caffeine to work 18 hour days in the hospital"},
+    {"posts":["1801666879423136183","1801667107727544576"],"who":"advises","kind":"rule","items":[{"item":"growth-hormone","dose":"2 IU","timing":"twice a day"}],"goal":"Sleep and energy","purpose":"Recovery order: 7-9 hr of sleep, nap, second nap, more food; the GH line may be a joke","quote":"Oh and I forgot 2 IU of GH twice a day","inferred":"Possibly a joke."},
+    {"posts":["1803115428576895274"],"who":"own","kind":"use","items":[{"item":"hiit","dose":"2500M of 20 seconds on, 60-80 secs off","timing":"to start the day, fasted"}],"purpose":"Outdoor row after a 1500M warmup","quote":"2500M HIIT 20 seconds on 60-80 secs off"},
+    {"posts":["1803122585036792190"],"who":"own","kind":"use","items":[{"item":"ghk-cu","route":"put on","timing":"sunrise and sunset"},{"item":"sunlight","timing":"sunrise and sunset"}],"quote":"I put on GHK cu and go out in the sun"},
+    {"posts":["1803419556570079563"],"who":"own","kind":"use","items":[{"item":"bpc-157","route":"BPC157/PDA","timing":"before spicy food"}],"purpose":"Avoid stomach trouble","result":"No distress","quote":"taking BPC157/PDA and then eating really spicy Indian food"},
+    {"posts":["1803820448007811263"],"who":"own","kind":"use","items":[{"item":"creatine","dose":"10g a day"}],"result":"No rise in cystatin C","quote":"10g creatine a day","inferred":"He does not say whose labs these are."},
+    {"posts":["1806140593812525354","1878539979502055934"],"who":"own","kind":"avoid","items":[{"item":"vitamin-d"}],"purpose":"Blood level from sun instead: around 50 ng/dl in winter, higher in summer","quote":"I don't take vitamin D supps"},
+    {"posts":["1807955956795576399"],"who":"own","kind":"use","items":[{"item":"aspirin","dose":"600mg"}],"purpose":"Knee injury, in place of 600mg ibuprofen","result":"Better mood","quote":"Instead of 600mg ibuprofen took 600mg aspirin"},
+    {"posts":["1813238745405268472"],"who":"own","kind":"start","items":[{"item":"thymoquinone","dose":"high concentration"}],"purpose":"Speed up knee recovery","quote":"Adding in some high concentration thymoquinone"},
+    {"posts":["1819742179323163021"],"who":"own","kind":"use","items":[{"item":"clock-shift","dose":"30mins to 1 hour a day","duration":"1 week"},{"item":"sunlight","timing":"first thing in the am"}],"purpose":"Reset sleep after anesthesia, treated as jet lag; plus a cool house, morning movement and earlier dinners","quote":"I'm moving my sleep/wake up time 30mins to 1 hour a day"},
+    {"posts":["1823538092093178110"],"who":"own","kind":"use","items":[{"item":"collagen","dose":"20-30g","route":"powder mixed in","timing":"nightly"}],"purpose":"Knee and sleep after surgery, in chamomile tea with raw honey and royal jelly","quote":"20-30g of collagen powder mixed in"},
+    {"posts":["1823853614215127442"],"who":"own","kind":"use","items":[{"item":"bpc-157","route":"orally and injectable","duration":"for 2 weeks"}],"purpose":"Blood flow before meniscus surgery","result":"Surgeon found good blood flow and could repair","quote":"I was using BPC157 orally and injectable for 2 weeks"},
+    {"posts":["1823853919942168912"],"who":"own","kind":"use","items":[{"item":"prp","timing":"during the operation"}],"purpose":"Keep the blood flow going","quote":"We also did PRP intra-operatively"},
+    {"posts":["1824158465939607779"],"who":"own","kind":"use","items":[{"item":"growth-hormone"}],"purpose":"Result only: what raised it is not stated","result":"IGF-1 probably closer to 500","quote":"Now my IGF-1 is prob closer to 500","inferred":"Filed under growth hormone because IGF-1 is its marker. He does not say he took it.","list":true},
+    {"posts":["1828616137044828305"],"who":"own","kind":"plan","items":[{"item":"testosterone"}],"purpose":"Left open for later","quote":"Will I need it someday? Perhaps"},
+    {"posts":["1831399596846936535"],"who":"own","kind":"use","items":[{"item":"cold-heat","dose":"10-15 minute cold plunge, 30 minute sauna, cold again"}],"result":"Feels alive","quote":"10-15 minute cold plunge"},
+    {"posts":["1835371386510135782"],"who":"own","kind":"use","items":[{"item":"bpc-157","timing":"daily"}],"purpose":"Surgical recovery","result":"Remarkably effective, by his account","quote":"I take BPC daily as part of my surgical recovery"},
+    {"posts":["1836043547256267203","1836044396741247048"],"who":"advises","kind":"rule","items":[{"item":"strength","route":"NMES and BFR"}],"goal":"Injury","purpose":"Keep muscle after surgery: stimulus first, then protein, no poor sleep or stress","quote":"You need STIMULUS. No stimulus = no muscle"},
+    {"posts":["1841112296107438128"],"who":"own","kind":"plan","items":[{"item":"growth-hormone","timing":"after the 3 month period"}],"purpose":"Strengthen the ACL graft","quote":"No final decision, will consult with my team and see"},
+    {"posts":["1849215275318534503"],"who":"own","kind":"use","items":[{"item":"magnesium","dose":"many forms","timing":"daily"}],"purpose":"Water and soil supply too little","quote":"I supplement with many forms of magnesium daily"},
+    {"posts":["1850311930650693928"],"who":"advises","kind":"rule","items":[{"item":"glp-1","dose":".5mg","route":"tirzepatide","timing":"every 5-7 days"}],"goal":"Weight and diabetes","purpose":"Start far below the usual 2.5mg weekly","result":"Fewer side effects","quote":"I have people starting at .5mg every 5-7 days with way better result"},
+    {"posts":["1872303505320632740"],"who":"advises","kind":"rule","items":[{"item":"glycine","route":"Inositol"},{"item":"nac"},{"item":"creatine"},{"item":"zinc"}],"goal":"Fertility","purpose":"Men: also carnitine, taurine and CoQ10","quote":"Many of these target the oxidative stress that is damaging testicles"},
+    {"posts":["1874811324703855030"],"who":"advises","kind":"rule","items":[{"item":"sunlight","dose":"30 minutes","timing":"10-15 mins at sunrise and 10-15 mins midday"},{"item":"clock-shift","timing":"bed by 10pm"}],"goal":"Sleep and energy","purpose":"Three steps before any supplement; no food 2-3 hours before bed","quote":"Go to bed by 10pm"},
+    {"posts":["1875601703594291524"],"who":"own","kind":"use","items":[{"item":"nicotine","route":"gum"}],"purpose":"Studying in medical school","result":"Good results with fewer side effects than classmates on Adderall","quote":"I chewed nicotine gum","then":"in medical school"},
+    {"posts":["1876121267444854974"],"who":"own","kind":"stop","items":[{"item":"deer-antler"}],"purpose":"Raise IGF-1, at 18","result":"A week of erectile failure","quote":"I now no longer take deer antler","then":"at age 18"},
+    {"posts":["1878140206219489613"],"who":"own","kind":"use","items":[{"item":"hiit","dose":"1 minute battle ropes, 4 minutes rest, 1 minute assault bike"}],"result":"More energy, better mood, easier to cut weight","quote":"ALL OUT EFFORT. Leave nothing in tank"},
+    {"posts":["1880035885338751147"],"who":"advises","kind":"rule","items":[{"item":"nac","route":"oral"}],"goal":"Hospital","purpose":"Early flu","quote":"I order oral NAC on my hospitalized patients with early flu"},
+    {"posts":["1882148236661854698","1932917429136724372"],"who":"own","kind":"use","items":[{"item":"hiit","dose":"8 rounds of 10 seconds on, 20 seconds off"}],"purpose":"His menu of all-out intervals: bike, ropes or rower (20 seconds on, 40 off, 10 rounds)","quote":"Assault bike 8 rounds of 10 seconds on, 20 seconds off"},
+    {"posts":["1882174449233137929"],"who":"advises","kind":"rule","items":[{"item":"hiit","dose":"10 burpees, rest 1 minute, 8-10 rounds"}],"goal":"Training","purpose":"No equipment; short form is 5 burpees, 30 seconds rest, 10 rounds","quote":"Expedited: 5 burpees. Rest 30 seconds. Repeat 10 rounds"},
+    {"posts":["1882545075944911268"],"who":"advises","kind":"rule","items":[{"item":"hiit","dose":"4 Minutes a week"},{"item":"sunlight","dose":"10 minutes at sunrise, 5 min midday"}],"goal":"Sleep and energy","purpose":"The weekly minimum, with 30 minutes off the phone before bed","quote":"HIIT 4 Minutes a week"},
+    {"posts":["1882887834736144855"],"who":"own","kind":"use","items":[{"item":"hiit","dose":"10 secs on 20 seconds off for 4 minutes","timing":"after a 5 minute cold plunge"},{"item":"cold-heat","dose":"5 minute cold plunge"}],"result":"Can do more work after the plunge","quote":"Did it after a 5 minute cold plunge, which enhances the amount of work I’m able to do"},
+    {"posts":["1887609498577027246","1887712589934723494"],"who":"advises","kind":"rule","items":[{"item":"dhea"}],"goal":"Hormones","purpose":"His mother; \"This isn’t for everyone\"","result":"Much more energy","quote":"I started my mom on some DHEA"},
+    {"posts":["1888815982967427266"],"who":"advises","kind":"rule","items":[{"item":"theanine","dose":"1g"},{"item":"magnesium"},{"item":"blue-block","timing":"at night"},{"item":"red-light","timing":"all day"},{"item":"caffeine"},{"item":"bpc-157","timing":"if too much caffeine"}],"goal":"Sleep and energy","purpose":"His nighttime list: low cortisol, high melatonin, GABA, CO2 and adenosine; sleep 16 hours after morning light","quote":"High GABA (1g L-theanine, chamomile)"},
+    {"posts":["1892996009300762653"],"who":"own","kind":"use","items":[{"item":"red-light"},{"item":"cold-heat"},{"item":"prp"}],"purpose":"ACL and meniscus, 6 months after surgery: light, cold/heat, peptides, PT, PRP, hormones, nerve stims","result":"The best regimen so far, no measure given","quote":"I think my team has figured out the best regiment","inferred":"He says only \"light\", \"cold/heat\" and \"PRP\", with no device, dose or schedule."},
+    {"posts":["1898108505107972375"],"who":"own","kind":"plan","items":[{"item":"caffeine","route":"pill delayed for 7-8 hours","timing":"before bed"}],"purpose":"Wake up alert","quote":"Excited to try this"},
+    {"posts":["1927385352789983601"],"who":"own","kind":"start","items":[{"item":"carbs","route":"honey/sugar diet"}],"purpose":"Experiment; outcome not reported","quote":"Time for honey/sugar diet experiment to begin"},
+    {"posts":["1928112045721014592"],"who":"advises","kind":"rule","items":[{"item":"bp-meds","route":"Metformin, Pioglitazone"},{"item":"glp-1"}],"goal":"Weight and diabetes","purpose":"Diabetes, three drugs from the start","quote":"Aggressive and early"},
+    {"posts":["1930319596155965609","2097138660026327502","2124185429595582626"],"who":"own","kind":"avoid","items":[{"item":"creatine"}],"result":"Agitation and mental fog, especially at higher doses","quote":"Don’t like the way I feel mentally on it","inferred":"A dislike, not a statement that he never takes it."},
+    {"posts":["1944924145088930089"],"who":"own","kind":"use","items":[{"item":"sunlight","timing":"intermittently throughout the work day"}],"purpose":"Small doses of sun through the day","quote":"Just gonna walk outside intermittently throughout the work day"},
+    {"posts":["1962594508182552830"],"who":"own","kind":"use","items":[{"item":"magnesium","route":"powder in your drink","timing":"everyday"},{"item":"glycine","route":"powder in your drink","timing":"everyday"}],"purpose":"Rumination","result":"Feels good","quote":"magnesium, glycine, and inositol powder in your drink everyday","inferred":"Worded in the second person."},
+    {"posts":["1965476292058644889"],"who":"own","kind":"use","items":[{"item":"ghk-cu","route":"topical"}],"purpose":"Skin and hair, after dermastamping","quote":"I personally dermastamp face/hair and apply topical GHK-cu"},
+    {"posts":["1965832124076011870","1965832126634594488"],"who":"own","kind":"use","items":[{"item":"red-light","route":"to my sternum","timing":"few times a week"}],"purpose":"Bone marrow and probably the thymus behind it, with a Chroma Iron Forge","result":"Early data but bullish","quote":"I’ve been doing red light to my sternum few times a week"},
+    {"posts":["1967301698688553060","2128244399465533603"],"who":"own","kind":"avoid","items":[{"item":"lipid-drugs"}],"purpose":"No rapamycin (\"Too young for that\") and nothing for lipids","result":"ApoB about 60, A1c under 5","quote":"so I take nothing for lipid management","inferred":"Rapamycin is named only in the question he quotes."},
+    {"posts":["1998492850691211725"],"who":"own","kind":"use","items":[{"item":"bpc-157","timing":"kept on hand"}],"purpose":"For the next injury, not in use","quote":"Always keep some on hand"},
+    {"posts":["1999324475826012518"],"who":"own","kind":"use","items":[{"item":"melatonin","dose":"600mg+","duration":"one sitting"}],"result":"Did not knock him out","quote":"I’ve taken 600mg+ in one sitting"},
+    {"posts":["2000248629555335317"],"who":"own","kind":"use","items":[{"item":"nac","timing":"on my weeks on"}],"purpose":"Prevention during hospital weeks","quote":"Been taking NAC on my weeks on as a prophylactic"},
+    {"posts":["2001405858513850376","2001669505697853864"],"who":"own","kind":"test","items":[{"item":"epithalon","route":"orally"}],"purpose":"Can it keep deep sleep after late bed, blue light and 6 hours in bed?","result":"37% deep sleep and 61% restorative on the second night","quote":"Somehow deep architecture was preserved","inferred":"He does not name the compound; probably Epithalon, since the next post calls itself the second experiment."},
+    {"posts":["2002035933349347657"],"who":"own","kind":"test","items":[{"item":"epithalon","dose":"6mg","route":"oral"}],"purpose":"Sleep test, alone","result":"6 hours of sleep, 30% deep, HRV up","quote":"6mg solo oral Epithalon. 6 hours of sleep. 30% deep"},
+    {"posts":["2002426262858723798"],"who":"own","kind":"test","items":[{"item":"pinealon","dose":"3mg","route":"oral","timing":"tonight"}],"purpose":"Sleep test, alone, on 6 hours","result":"Deep sleep 27%, REM up to 35%","quote":"Solo 3mg oral Pinealon tonight"},
+    {"posts":["2004575658937327884"],"who":"own","kind":"test","items":[{"item":"epithalon"},{"item":"pinealon"}],"purpose":"The two together","result":"Noticed it in himself first, then in most people he tested","quote":"First noticed it in myself using this combo...","inferred":"Pinealon is named in the post he quotes."},
+    {"posts":["2004949035745247499","2021029202213097510"],"who":"own","kind":"use","items":[{"item":"epithalon"},{"item":"blue-block"},{"item":"sunlight","timing":"sunrise every morning"}],"purpose":"The circadian combination","quote":"Epithalon + blue light blockers + sunrise every morning","inferred":"Not explicit whether this is his routine or a recommendation."},
+    {"posts":["2005345897874706692"],"who":"advises","kind":"rule","items":[{"item":"epithalon","timing":"am on empty stomach"},{"item":"pinealon","timing":"am for brain fog, PM for sleep"}],"goal":"Sleep and energy","purpose":"Some people do better with Epithalon in the morning","quote":"Some do better with Epithalon in the am on empty stomach"},
+    {"posts":["2007527982034989209"],"who":"own","kind":"use","items":[{"item":"pinealon","dose":"2-3mg","timing":"60 mins before HIIT"},{"item":"hiit"}],"purpose":"Training output","result":"More output per round, clearer afterwards","quote":"2-3mg Pinealon then HIIT 60 mins later"},
+    {"posts":["2009347787624992852"],"who":"own","kind":"use","items":[{"item":"red-light","route":"skyportal and red portal","timing":"almost all day when inside"}],"result":"Game changers","quote":"I keep a skyportal and red portal on almost all day when inside"},
+    {"posts":["2015468312835264851"],"who":"own","kind":"use","items":[{"item":"pinealon","dose":"1mg"}],"result":"Very sleepy in the first week, later subtle with no brain fog","quote":"The first week 1mg would make me so sleepy"},
+    {"posts":["2015468312835264851","2037318339266220463"],"who":"advises","kind":"rule","items":[{"item":"pinealon","dose":"1mg","timing":"before bed, or morning if it makes you alert"}],"goal":"Sleep and energy","purpose":"How to start: try it at night once","quote":"1mg Pinealon before bed, if it works great"},
+    {"posts":["2015495347754430779"],"who":"endorses","kind":"rule","items":[{"item":"pinealon","dose":"1mg","timing":"morning"},{"item":"epithalon","dose":"3mg","timing":"night","duration":"about 2 weeks"}],"goal":"Sleep and energy","by":"KyleLogiks","result":"Deep sleep up over 50%, by that user’s account","quote":"I still have to pinch myself"},
+    {"posts":["2015836810145120709"],"who":"advises","kind":"rule","items":[{"item":"epithalon","timing":"earlier or in the am"}],"goal":"Sleep and energy","purpose":"If it worsens sleep at first","result":"Judge it after 1-2 week","quote":"Can mitigate by taking earlier or in the am"},
+    {"posts":["2018409578497716719","2018409592196304916"],"who":"own","kind":"use","items":[{"item":"bpc-157"}],"purpose":"Grade 2 tricep tear","result":"Back in action in 3 weeks","quote":"Grade 2 tricep tear and back in action in 3 weeks?"},
+    {"posts":["2020984006498766993","2028128508011221292"],"who":"advises","kind":"rule","items":[{"item":"pinealon","dose":"1-2mg","route":"oral"}],"goal":"Sleep and energy","purpose":"The form he prefers","quote":"Pinealon oral at 1-2mg is the most palpable"},
+    {"posts":["2021036918931325121"],"who":"own","kind":"resume","items":[{"item":"pinealon","duration":"after a few weeks off"}],"result":"Same effect on restart","quote":"Took a few weeks off pinelaon and then restarted lol"},
+    {"posts":["2023452244012920905"],"who":"advises","kind":"rule","items":[{"item":"epithalon","timing":"before dinner"},{"item":"melatonin","timing":"before dinner"}],"goal":"Sleep and energy","purpose":"One user’s timing","quote":"Epithalon and melatonin before dinner"},
+    {"posts":["2032149650585895089","2032149655333785965","2035097649901445334"],"who":"own","kind":"test","items":[{"item":"uv","dose":"hefty doses","route":"sunlight and Trinity device","timing":"while fasting","duration":"~20 days, 3-4 days off, then again"},{"item":"fasting","timing":"Ramadan"}],"purpose":"Does UV cut appetite?","result":"Barely hungry at sunset; appetite returned in the pause and fell again after","quote":"By the time I get to eating at sunset, I can barely eat my usual amounts"},
+    {"posts":["2032283260013985860"],"who":"own","kind":"use","items":[{"item":"pinealon","dose":"1-3mg"}],"quote":"I’ve used 1-3mg"},
+    {"posts":["2033324283225903180"],"who":"own","kind":"use","items":[{"item":"pinealon"}],"purpose":"Being sharp, especially when short of sleep","result":"Used to make him very sleepy, now his go to","quote":"Now it’s my go to when I want to be sharp, especially with sleep deprivation"},
+    {"posts":["2035080019039678603"],"who":"own","kind":"use","items":[{"item":"thiamine","dose":"3-600+mg","route":"HCL","timing":"BID"},{"item":"carbs","dose":"High carb"}],"purpose":"Energy","result":"Rated above MOTS-c, SS-31 and NAD+","quote":"At some hefty doses. 3-600+mg BID"},
+    {"posts":["2035080752245952810","2035097718495052237"],"who":"own","kind":"stop","items":[{"item":"thiamine","route":"thiamax"}],"form":true,"purpose":"Thiamax form dropped; he stayed on HCL","result":"Headaches and dysphoria","quote":"for some reason my body didn’t agree with thiamax"},
+    {"posts":["2035085228981854402","2099495866537320835"],"who":"advises","kind":"rule","items":[{"item":"thiamine","route":"IV and oral"}],"goal":"Hospital","purpose":"Hospital patients; high dose IV B1 for Wernicke’s","quote":"I’ve been ordering so much thiamine by IV and oral for patients hospital"},
+    {"posts":["2036595768614854912"],"who":"advises","kind":"rule","items":[{"item":"thymogen"}],"goal":"Immunity","purpose":"Avoid thymogen","quote":"So far we haven’t had good responses to it and it’s enough for me to say DONT TAKE"},
+    {"posts":["2037318339266220463","2037531105302311223","2038434799460004272"],"who":"own","kind":"use","items":[{"item":"pinealon","dose":"1mg","timing":"in the am","route":"oral"}],"purpose":"Moved from night to morning after the first cycle","result":"The first cycle made him want to sleep 10 hours","quote":"Now I take it in the am","inferred":"Only the reply of 2026-03-30 names Pinealon and the oral route, in the question he answers.","context":true},
+    {"posts":["2037529836345086417","2037531027745513533"],"who":"own","kind":"resume","items":[{"item":"pinealon","duration":"restarted after 2 weeks"}],"purpose":"Ran out; thinks a break makes it stronger","result":"Vivid dreams, brain fog gone","quote":"Ran out of my pinealon then restarted after 2 weeks"},
+    {"posts":["2037549314566926574"],"who":"own","kind":"use","items":[{"item":"pinealon","timing":"Starting the am"},{"item":"thiamine","route":"hcl","timing":"Starting the am"},{"item":"caffeine","route":"coffee","timing":"Starting the am"},{"item":"morning-drink","timing":"Starting the am"},{"item":"sunlight","timing":"sunrise"}],"purpose":"His morning, in one post","result":"Keeps the brain sharp","quote":"Starting the am: Orange juice, some salt, a swig of MCT, good coffee, thiamine hcl and Pinealon"},
+    {"posts":["2039481189590007904"],"who":"advises","kind":"rule","items":[{"item":"epithalon","timing":"in the morning"},{"item":"pinealon","timing":"either"}],"goal":"Sleep and energy","purpose":"What most of his people do now","quote":"I have most people start epithalon in the morning now"},
+    {"posts":["2047053913271201850"],"who":"advises","kind":"rule","items":[{"item":"omega-3"}],"goal":"Heart and blood pressure","purpose":"Prescription omega-3","quote":"I prescribe loads of it","inferred":"Lovaza is named only in the post he answers."},
+    {"posts":["2048087645423894571","2048088364587548861","2048101096179269888"],"who":"own","kind":"test","items":[{"item":"vilon","timing":"preworkout"},{"item":"pinealon"}],"purpose":"Started for immunity, turned out to help training","result":"Better sessions, less soreness; no clear immune trend","quote":"it’s more of a preworkout and performance peptide","inferred":"Pinealon in that day’s stack is named by the user he answers."},
+    {"posts":["2049217660215513201"],"who":"advises","kind":"rule","items":[{"item":"bp-meds","route":"ARB like losartan"}],"goal":"Heart and blood pressure","purpose":"In place of a blood pressure supplement","quote":"Why not use an ARB like losartan"},
+    {"posts":["2049295143241691575"],"who":"endorses","kind":"rule","items":[{"item":"magnesium","route":"topical","timing":"2x daily"},{"item":"theanine","dose":"1g+"}],"goal":"Heart and blood pressure","by":"BowTiedUM","purpose":"Potassium to sodium above 2:1, citrulline with beet root, hibiscus tea, 3g taurine","quote":"Also this"},
+    {"posts":["2061456876454506659"],"who":"own","kind":"break","items":[{"item":"sunlight"}],"purpose":"4 days without sun","result":"Felt terrible without his usual sun","quote":"I had a 4 day stretch where I didn’t get my usual sun exposure"},
+    {"posts":["2061556526909919349"],"who":"own","kind":"use","items":[{"item":"sunlight","timing":"Sunrise and sunset"},{"item":"red-light"},{"item":"ghk-cu","route":"Topical"},{"item":"progesterone","dose":"Low dose","route":"topical","timing":"at night"}],"purpose":"His looksmaxxing protocol, as asked","quote":"Low dose topical progesterone at night"},
+    {"posts":["2063445945430532299"],"who":"own","kind":"use","items":[{"item":"vilon"}],"purpose":"Alone; the combination with another peptide had terrible results","result":"Seems promising","quote":"Vilon solo seems promising. In fact I just took some"},
+    {"posts":["2064729559325405309","2064729592552681868"],"who":"own","kind":"use","items":[{"item":"melatonin","dose":"120+mg","timing":"night before, 3-4 hours before bedtime"},{"item":"ta1"},{"item":"vitamin-c","dose":"2g"},{"item":"epithalon","dose":"6mg","route":"oral"},{"item":"pinealon","route":"oral"},{"item":"bpc-157","route":"oral","timing":"in case of upset stomach"},{"item":"red-light","route":"SkyPortal mini"}],"purpose":"Before travel, and what he packs","result":"Epithalon and melatonin work together","quote":"120+mg melatonin (night before)","situation":"travel"},
+    {"posts":["2066338935882785008","2066575790356185460","2066847040903184444"],"who":"own","kind":"test","items":[{"item":"melatonin","dose":"240mg","route":"oral","timing":"4 hours before bedtime","duration":"one evening"},{"item":"progesterone","dose":"100mg","route":"oral"},{"item":"pinealon","dose":"2mg","route":"oral"}],"purpose":"Move his wake time earlier","result":"Awake at 1:20am, hungry; next day woke before 4am instead of 5am, as wanted","quote":"Melatonin 240mg + 100mg prog + 2mg pinelaon. All oral"},
+    {"posts":["2066576912529625436"],"who":"advises","kind":"rule","items":[{"item":"melatonin","timing":"3-4 hours before sleep onset"}],"goal":"Sleep and energy","purpose":"Shift the clock earlier; right before bed likely pushes it later","quote":"Melatonin can shift your clock in a positive way when taken 3-4 hours before sleep onset"},
+    {"posts":["2066599180072886462"],"who":"advises","kind":"rule","items":[{"item":"progesterone","route":"Topical/buccal/sublingual"}],"goal":"Hormones","purpose":"A 100mg oral pill delivers under 10%","quote":"100mg oral pill is prob only <10% available"},
+    {"posts":["2072327625532727744"],"who":"own","kind":"test","items":[{"item":"vilon","timing":"pre-workout this am"},{"item":"vesugen","timing":"pre-workout this am"}],"purpose":"Pump; result not reported","quote":"Vilon + Vesugen pre-workout this am"},
+    {"posts":["2072368880299986948","2072373789724451056","2074296619395317805"],"who":"own","kind":"test","items":[{"item":"thyroid","duration":"within a week"}],"purpose":"Can thyroid hormone flip the body clock?","result":"Became a night owl; paler and colder","quote":"Don’t try this at home, it’s miserable"},
+    {"posts":["2073890022819066136"],"who":"own","kind":"use","items":[{"item":"red-light","route":"trinity"}],"purpose":"Light on the testicles","quote":"I have been using my @getchroma trinity there","inferred":"The body part is named in the post he answers."},
+    {"posts":["2075251997188722689"],"who":"own","kind":"test","items":[{"item":"tyrosine","timing":"with my daytime sun exposure"},{"item":"sunlight"}],"purpose":"Tanning","result":"Getting dark quickly","quote":"trying tyrosine with my daytime sun exposure"},
+    {"posts":["2076397214314934644"],"who":"own","kind":"use","items":[{"item":"aspirin"},{"item":"melatonin","timing":"the night before or during if it’s a night flight"}],"purpose":"Flight days","quote":"add a nice juicy dose of melatonin the night before or during if it’s a night flight","inferred":"Nattokinase and baby aspirin come from the post he quotes; he does \"something similar\".","situation":"travel"},
+    {"posts":["2078896080826302608"],"who":"own","kind":"use","items":[{"item":"epithalon","route":"oral","timing":"first thing in the am"}],"purpose":"Stronger day and night signal","quote":"I like to do it first thing in the am for the oral","inferred":"The compound is named in the question he answers."},
+    {"posts":["2079689873280397595"],"who":"own","kind":"test","items":[{"item":"pt-141","duration":"once"}],"result":"Took effect 18 hours later","quote":"I once took pt-141 only for it to kick in 18 hours later","then":"date not stated"},
+    {"posts":["2081029906230804600"],"who":"endorses","kind":"rule","items":[{"item":"vilon","dose":"2mg","timing":"every morning","duration":"24 days"}],"goal":"Immunity","by":"TheDrMAWZ","result":"Lymphocyte to monocyte ratio 4.8 to 6.0","quote":"Vilon performed better than I expected"},
+    {"posts":["2081590874895720927"],"who":"own","kind":"use","items":[{"item":"pinealon","dose":"1-2mg","route":"orally","timing":"empty stomach"}],"result":"Gets a response at this dose","quote":"I get a response at 1-2mg of Pinealon orally, empty stomach"},
+    {"posts":["2082522838570016992"],"who":"own","kind":"break","items":[{"item":"pinealon","duration":"a few weeks"}],"purpose":"See when the effects fade","result":"Still enjoying most of the benefits","quote":"Been off Pinealon for a few weeks now and still enjoying most of the benefits"},
+    {"posts":["2082530687606030618"],"who":"advises","kind":"rule","items":[{"item":"bp-meds","route":"SGLT2, actos, ARB"},{"item":"glp-1","dose":"low dose"},{"item":"epithalon"},{"item":"vesugen"},{"item":"testosterone","timing":"soon"}],"goal":"Heart and blood pressure","purpose":"One diabetic smoker: quit smoking, lipids way down, gym, protein, then peptides","quote":"will bioregulate him with Epithalon, Vesugen, and eventually some cardiac peptides"},
+    {"posts":["2082643150376698133"],"who":"advises","kind":"rule","items":[{"item":"epithalon","dose":"very individual"}],"goal":"Sleep and energy","purpose":"Patients test and check","quote":"the real goal is to have a trait change AFTER the course combined with circadian calibration"},
+    {"posts":["2088445433165049948"],"who":"advises","kind":"rule","items":[{"item":"sunlight","timing":"all day"}],"goal":"Sleep and energy","purpose":"Small doses through the day","quote":"You have to microdose sun all day"},
+    {"posts":["2090116039984222538"],"who":"endorses","kind":"rule","items":[{"item":"pregnenolone","dose":"100mg"}],"goal":"Hormones","by":"Patterdude","quote":"it can be a game changer once you backfill"},
+    {"posts":["2095603343074967938","2095861635332345940"],"who":"advises","kind":"rule","items":[{"item":"tadalafil"}],"goal":"Hormones","purpose":"Libido: 7 day challenge without sexual content before a prescription","result":"He no longer wanted the drugs; his wife \"did love the tadalafil he started\"","quote":"first a 7 day challenge"},
+    {"posts":["2095651176171889060"],"who":"advises","kind":"rule","items":[{"item":"magnesium"},{"item":"epithalon"},{"item":"blue-block"},{"item":"lactoferrin"},{"item":"zinc"},{"item":"thymalin"}],"goal":"Immunity","purpose":"One compound per weak point: stress, clock, eyes, gut, immunity, degradation","quote":"Build resiliences into your biological systems"},
+    {"posts":["2097119320950370623","2097138593198469135","2097323188925726976"],"who":"advises","kind":"rule","items":[{"item":"magnesium"},{"item":"glycine"},{"item":"pregnenolone"},{"item":"dhea"},{"item":"epithalon"},{"item":"progesterone"},{"item":"aspirin","route":"Nattokinase"},{"item":"zinc"},{"item":"thiamine"},{"item":"nac"},{"item":"pinealon"},{"item":"lactoferrin"},{"item":"bpc-157"},{"item":"thymus-oral"},{"item":"melatonin"}],"goal":"Sleep and energy","purpose":"Nineteen compounds he finds interesting, not a stack","quote":"You should not take all these","list":true},
+    {"posts":["2097521643270664258"],"who":"own","kind":"use","items":[{"item":"pinealon","dose":"2mg"},{"item":"melatonin","dose":"240mg"}],"purpose":"Travel day","quote":"2mg Pinealon 240mg melatonin","situation":"travel"},
+    {"posts":["2100580724000661931"],"who":"own","kind":"stop","items":[{"item":"myostatin"}],"purpose":"Lower myostatin further","result":"Old joint injuries got much worse","quote":"I recently took a myostatin inhibitor to further suppress levels","inferred":"He does not say in words that he stopped."},
+    {"posts":["2110378883417842106"],"who":"own","kind":"use","items":[{"item":"melatonin","dose":"high dose","timing":"for sleep"},{"item":"pinealon","timing":"for sleep"},{"item":"ta1"},{"item":"thymus-oral","route":"oral"}],"purpose":"Jet lag, and immune support on the road","result":"Switched over by day 3","quote":"I took high dose melatonin and Pinealon for sleep. Ta1 and oral thymus peptides for immune support","situation":"travel"},
+    {"posts":["2111075154453479799"],"who":"endorses","kind":"rule","items":[{"item":"pinealon","dose":"1mg","timing":"3.5 hours before my flight"},{"item":"melatonin","dose":"60mg","timing":"3.5 hours before my flight"},{"item":"nac"},{"item":"magnesium"},{"item":"bpc-157"}],"goal":"Travel","by":"BowTiedFawn","quote":"It works."},
+    {"posts":["2112927754039841065","2113603116138733759"],"who":"own","kind":"avoid","items":[{"item":"testosterone"}],"quote":"Not taking any form of testosterone"},
+    {"posts":["2113702318864568420"],"who":"own","kind":"use","items":[{"item":"cortexin"},{"item":"epithalon","route":"oral"},{"item":"pinealon","route":"oral"}],"quote":"Washed down with oral epi and pin"},
+    {"posts":["2115479929340969004"],"who":"own","kind":"use","items":[{"item":"epithalon","route":"oral + injectable"},{"item":"blue-block","timing":"at night"}],"purpose":"Gut clock and central clock together, with bright light by day","quote":"I love the oral + injectable Epithalon combo"},
+    {"posts":["2115522146583613558"],"who":"endorses","kind":"rule","items":[{"item":"epithalon","dose":"3mg","route":"oral"}],"goal":"Sleep and energy","by":"SeedOilDsrspctr","purpose":"Sleeping by day on night shifts","quote":"We are still early"},
+    {"posts":["2117724365920108790","2118257854494732362"],"who":"own","kind":"use","items":[{"item":"melatonin","dose":"600mgs","timing":"before flight"}],"purpose":"Jet lag","result":"Gets off the plane relaxed","quote":"About to board a flight. I’ll be 600mgs deep. GN","inferred":"Melatonin is read from his exchange two days later.","situation":"travel"},
+    {"posts":["2118693164462526487"],"who":"own","kind":"use","items":[{"item":"melatonin","dose":"high dose"},{"item":"progesterone"},{"item":"epithalon"},{"item":"pinealon"},{"item":"adrenal"},{"item":"thyroid","route":"thyroxine"},{"item":"blue-block","route":"light blocking"},{"item":"sunlight","route":"circadian sun viewing"}],"purpose":"Dubai to Miami, 12 time zones","result":"Switched over in 1 day","quote":"I’ve switched over to EST in 1 day","situation":"travel"},
+    {"posts":["2119429303087583728"],"who":"own","kind":"use","items":[{"item":"vilon","route":"oral","timing":"preworkout"},{"item":"carbs","timing":"intraworkout"}],"purpose":"Training energy","result":"More energy; without carbs the pump goes flat","quote":"Have to be taking intraworkout carbs when using it"},
+    {"posts":["2121249716696678855","2121255615897165838"],"who":"own","kind":"use","items":[{"item":"thymalin","timing":"quarterly"},{"item":"ta1","timing":"prophylactic"},{"item":"vilon"}],"purpose":"Building his \"final thymus protocol\" after a dozen thymus peptides","result":"Lymphocyte markers much better; energy and resilience","quote":"most chronically felt with quarterly thymalin and prophylactic ta1"},
+    {"posts":["2121288606174367764"],"who":"own","kind":"start","items":[{"item":"cartalax"}],"purpose":"Skin, joints, nails, hair","quote":"alright Cartalax ne1 begins"},
+    {"posts":["2123501883079922059","2123502769248358867"],"who":"own","kind":"use","items":[{"item":"nac"},{"item":"bpc-157"},{"item":"vitamin-c"},{"item":"zinc"},{"item":"pinealon"},{"item":"epithalon"},{"item":"melatonin"},{"item":"electrolytes"},{"item":"magnesium"},{"item":"pregnenolone"},{"item":"thymoquinone"}],"purpose":"Travel pack: immunity and jet lag; he missed glycine, B1 and lactoferrin","result":"Not all of it taken daily","quote":"I challenged myself to keep it minimal when traveling","situation":"travel"},
+    {"posts":["2123853180429893792"],"who":"own","kind":"use","items":[{"item":"vilon","dose":"2mg","route":"oral","timing":"preworkout","duration":"for a month, then stop and bring it back later"}],"quote":"I like to run it oral preworkout 2mg for a month, then stop and bring it back later","inferred":"The compound is not named; Vilon is likely."},
+    {"posts":["2124156951298994348"],"who":"own","kind":"resume","items":[{"item":"cortexin"}],"purpose":"Another round","quote":"Just got another round of Cortexin"},
+    {"posts":["2125276426660372799"],"who":"advises","kind":"rule","items":[{"item":"bpc-157","dose":"much higher than 250mcg"}],"goal":"Injury","purpose":"Why trials at common doses may fail","quote":"human doses required for adequate bpc response is much higher than what people are doing"},
+    {"posts":["2125696772643405985","2125696776158257223"],"who":"own","kind":"stop","items":[{"item":"modafinil","timing":"28 hour call shifts"}],"purpose":"Night call in residency","result":"Mixed by manufacturer; went back to caffeine","quote":"I just chose to power through on caffeine lol","then":"in residency"},
+    {"posts":["2129649279405048180","2129993648955908298","2130015495273537953"],"who":"own","kind":"use","items":[{"item":"prp","route":"PRP and exosomes, BMC"}],"purpose":"Protect the reconstructed knee from arthritis over 30 years","quote":"Getting some PRP and exosomes for post ACL recon knee"},
+    {"posts":["2130334311903879264","2130336536147394834"],"who":"own","kind":"use","items":[{"item":"thymalin"},{"item":"thymus-oral","route":"oral"},{"item":"zinc","route":"oysters"},{"item":"ta1"},{"item":"vilon"},{"item":"nac"},{"item":"melatonin"},{"item":"red-light","dose":"tons"},{"item":"uv","timing":"strategic"},{"item":"lactoferrin"},{"item":"vitamin-d","kind":"avoid"}],"purpose":"Not getting sick","result":"Not sick since; it used to be 1-2x a year","quote":"Good sleep is the game changer"},
+    {"posts":["2132161531991453728"],"who":"endorses","kind":"rule","items":[{"item":"pinealon","dose":"1 mg","route":"oral","timing":"daily","duration":"15 days"}],"goal":"Training","by":"SrdjanArsic75","result":"Lower resting heart rate, higher HRV","quote":"PGC1a in effect"},
+    {"posts":["2133790355527287258"],"who":"own","kind":"stop","items":[{"item":"pinealon","route":"injectable"}],"purpose":"The injectable form","result":"Not pleasant for him","quote":"I haven’t had a pleasant experience with injectable pinealon either","inferred":"He does not say in words that he stopped.","form":true}
+  ],
+  "routines": [
+    {"id": "everyday", "name": "Ordinary day", "lead": "Each card comes from its own post. He has never published this as one stack, so read the dates.", "slots": [
+      {"name": "On waking", "sky": "dawn", "steps": [
+        {"item":"sunlight","text":"Watch the sunrise","posts":["2037549314566926574"]},
+        {"item":"epithalon","text":"Oral, first thing in the am","posts":["2078896080826302608"]},
+        {"item":"pinealon","text":"1-2mg oral, empty stomach","posts":["2081590874895720927","2037318339266220463"]},
+        {"item":"morning-drink","text":"Orange juice, some salt, a swig of MCT","posts":["2037549314566926574"]},
+        {"item":"caffeine","text":"Good coffee","posts":["2037549314566926574"]},
+        {"item":"thiamine","text":"HCL 3-600+mg, twice a day","posts":["2035080019039678603","2037549314566926574"]}
+      ]},
+      {"name": "Before training", "sky": "day", "steps": [
+        {"item":"vilon","text":"2mg oral","posts":["2123853180429893792","2119429303087583728"]},
+        {"item":"carbs","text":"Carbs during the session","posts":["2119429303087583728"]},
+        {"item":"hiit","text":"8 rounds, 10 seconds on, 20 off","posts":["1882148236661854698","1932917429136724372"]}
+      ]},
+      {"name": "Through the day", "sky": "noon", "steps": [
+        {"item":"sunlight","text":"Short walks outside, intermittently","posts":["1944924145088930089"]},
+        {"item":"red-light","text":"SkyPortal and red portal on when inside","posts":["2009347787624992852"]}
+      ]},
+      {"name": "Evening", "sky": "dusk", "steps": [
+        {"item":"sunlight","text":"Sunset sun","posts":["2061556526909919349"]},
+        {"item":"blue-block","text":"Blocked at night","posts":["2115479929340969004"]}
+      ]},
+      {"name": "At night", "sky": "night", "steps": [
+        {"item":"progesterone","text":"Low dose, topical","posts":["2061556526909919349"]},
+        {"item":"ghk-cu","text":"Topical, on the face","posts":["2061556526909919349","1767914087332389127"]}
+      ]},
+      {"name": "On a cycle", "sky": "none", "steps": [
+        {"item":"vilon","text":"A month on, then stop, then back","posts":["2123853180429893792"]},
+        {"item":"pinealon","text":"A few weeks off, then restart","posts":["2021036918931325121","2082522838570016992"]},
+        {"item":"thymalin","text":"Quarterly","posts":["2121255615897165838"]},
+        {"item":"ta1","text":"Preventive, no dose given","posts":["2121255615897165838"]},
+        {"item":"red-light","text":"To the sternum, few times a week","posts":["1965832124076011870"]}
+      ]}
+    ]},
+    {"id": "travel", "name": "Travel and jet lag", "lead": "His most complete protocol, with doses. Dubai to Miami took 1 day to switch over, by his account.", "slots": [
+      {"name": "Night before", "sky": "dusk", "steps": [
+        {"item":"melatonin","text":"120+mg, 3-4 hours before bedtime","posts":["2064729559325405309","2064729592552681868"]},
+        {"item":"epithalon","text":"6mg oral","posts":["2064729559325405309"]},
+        {"item":"vitamin-c","text":"2g","posts":["2064729559325405309"]},
+        {"item":"ta1","text":"No dose given","posts":["2064729559325405309"]}
+      ]},
+      {"name": "In the air", "sky": "night", "steps": [
+        {"item":"melatonin","text":"During a night flight; once 600mg","posts":["2076397214314934644","2117724365920108790"]}
+      ]},
+      {"name": "On landing", "sky": "dawn", "steps": [
+        {"item":"sunlight","text":"Circadian sun viewing","posts":["2118693164462526487"]},
+        {"item":"blue-block","text":"Light blocking","posts":["2118693164462526487"]},
+        {"item":"red-light","text":"SkyPortal mini in the hotel room","posts":["2064729559325405309"]}
+      ]},
+      {"name": "Nights there", "sky": "night", "steps": [
+        {"item":"melatonin","text":"High dose, for sleep","posts":["2110378883417842106"]},
+        {"item":"pinealon","text":"For sleep, with melatonin","posts":["2110378883417842106"]}
+      ]},
+      {"name": "Packed, or no timing given", "sky": "none", "steps": [
+        {"item":"progesterone","text":"12 time zones, no dose given","posts":["2118693164462526487"]},
+        {"item":"thyroid","text":"Thyroxine, 12 time zones","posts":["2118693164462526487"]},
+        {"item":"bpc-157","text":"Oral, in case of upset stomach","posts":["2064729559325405309"]},
+        {"item":"ta1","text":"With oral thymus peptides, for immunity","posts":["2110378883417842106"]},
+        {"item":"nac","text":"With zinc and vitamin C","posts":["2123501883079922059"]},
+        {"item":"magnesium","text":"With electrolytes","posts":["2123501883079922059"]},
+        {"item":"pregnenolone","text":"No dose given","posts":["2123501883079922059"]}
+      ]}
+    ]},
+    {"id": "training", "name": "Training", "lead": "What he puts around a hard session.", "slots": [
+      {"name": "60 minutes before", "sky": "dawn", "steps": [
+        {"item":"pinealon","text":"2-3mg","posts":["2007527982034989209"]}
+      ]},
+      {"name": "Just before", "sky": "day", "steps": [
+        {"item":"vilon","text":"2mg oral, for a month","posts":["2123853180429893792"]},
+        {"item":"vesugen","text":"With Vilon, tried once","posts":["2072327625532727744"]},
+        {"item":"cold-heat","text":"5 minute cold plunge","posts":["1882887834736144855"]}
+      ]},
+      {"name": "The session", "sky": "noon", "steps": [
+        {"item":"hiit","text":"All out: 8 rounds, 10 seconds on, 20 off","posts":["1882148236661854698","1932917429136724372"]},
+        {"item":"hiit","text":"Or 1 minute ropes, 4 rest, 1 minute bike","posts":["1878140206219489613"]},
+        {"item":"carbs","text":"Carbs during, or the pump gets flat","posts":["2119429303087583728"]}
+      ]},
+      {"name": "The minimum", "sky": "none", "steps": [
+        {"item":"hiit","text":"4 minutes a week","posts":["1882545075944911268"],"advice":true}
+      ]}
+    ]},
+    {"id": "immunity", "name": "Not getting sick", "lead": "\"Have not been sick since\", he wrote in December 2026. Sleep first; he gives no doses.", "posts": ["2130334311903879264"], "slots": [
+      {"name": "The base", "sky": "noon", "steps": [
+        {"item":"red-light","text":"Tons of infrared light","posts":["2130334311903879264"]},
+        {"item":"uv","text":"Strategic UV light","posts":["2130334311903879264"]},
+        {"item":"vitamin-d","text":"Blood level above 70 with no pills","posts":["2130334311903879264"]}
+      ]},
+      {"name": "Every quarter", "sky": "day", "steps": [
+        {"item":"thymalin","text":"No dose given","posts":["2121255615897165838"]}
+      ]},
+      {"name": "As prevention", "sky": "dawn", "steps": [
+        {"item":"ta1","text":"Prophylactic","posts":["2121255615897165838"]},
+        {"item":"nac","text":"During hospital weeks","posts":["2000248629555335317"]}
+      ]},
+      {"name": "Also on his list", "sky": "none", "steps": [
+        {"item":"thymus-oral","text":"Oral thymus extracts","posts":["2130334311903879264"]},
+        {"item":"vilon","text":"Felt most acutely","posts":["2121255615897165838","2130334311903879264"]},
+        {"item":"zinc","text":"Oysters, or zinc","posts":["2130334311903879264"]},
+        {"item":"lactoferrin","text":"No dose given","posts":["2130334311903879264"]},
+        {"item":"melatonin","text":"No dose given","posts":["2130334311903879264"]}
+      ]}
+    ]},
+    {"id": "injury", "name": "Injury and surgery", "lead": "His own knee: ACL and meniscus surgery in 2024, still being looked after in December 2026.", "slots": [
+      {"name": "2 weeks before", "sky": "dawn", "steps": [
+        {"item":"bpc-157","text":"Oral and injectable, 2 weeks","posts":["1823853614215127442"]}
+      ]},
+      {"name": "In surgery", "sky": "day", "steps": [
+        {"item":"prp","text":"PRP during the operation","posts":["1823853919942168912"]}
+      ]},
+      {"name": "The weeks after", "sky": "dusk", "steps": [
+        {"item":"bpc-157","text":"Daily","posts":["1835371386510135782"]},
+        {"item":"collagen","text":"20-30g nightly, in chamomile tea","posts":["1823538092093178110"]},
+        {"item":"clock-shift","text":"Bedtime moved 30mins to 1 hour a day","posts":["1819742179323163021"]},
+        {"item":"strength","text":"Muscle stimulation, BFR, protein","posts":["1836044396741247048"],"advice":true}
+      ]},
+      {"name": "Months on", "sky": "noon", "steps": [
+        {"item":"red-light","text":"Light, cold and heat, physical therapy","posts":["1892996009300762653"]},
+        {"item":"prp","text":"PRP, exosomes and bone marrow","posts":["2129649279405048180","2130015495273537953"]}
+      ]}
+    ]},
+    {"id": "fasting", "name": "Fasting", "lead": "Mostly from early 2024, plus one UV experiment in Ramadan 2026.", "slots": [
+      {"name": "Once a week", "sky": "day", "steps": [
+        {"item":"fasting","text":"36 hours","posts":["1743691922127102151","1758513848120984059"]}
+      ]},
+      {"name": "The long one", "sky": "noon", "steps": [
+        {"item":"fasting","text":"5/6 day, water only","posts":["1742939005753475542"]},
+        {"item":"electrolytes","text":"With spring water and coffee","posts":["1743691860739273035"]}
+      ]},
+      {"name": "Breaking it", "sky": "dusk", "steps": [
+        {"item":"bpc-157","text":"Before and after the meal","posts":["1750970882380738860"]},
+        {"item":"carbs","text":"Milk, kefir, honey with salt, coconut water","posts":["1777696140726817014"]}
+      ]},
+      {"name": "In Ramadan", "sky": "none", "steps": [
+        {"item":"uv","text":"UV while fasting, ~20 days","posts":["2032149650585895089"]},
+        {"item":"caffeine","text":"Extended release at suhoor","posts":["1764301828622303381"],"advice":true}
+      ]}
+    ]}
+  ]
+}

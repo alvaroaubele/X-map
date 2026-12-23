@@ -22,11 +22,15 @@ reported as such and left alone.
    `bin/xmap coverage <handle>` output, including the capture window's new end; mark a position the account
    changed this week as a change, citing both posts; set the line 2 stamp to the current `stats.json`. Keep
    every rule of the map contract and of LESSONS section D.
+   If the account has `protocols.json`, file the new posts there too: read every kept post newer than `read_through`, add an
+   entry for each regimen statement (own use, test, break, restart, stop, advice) under the field contract in
+   `tools/xmap/lib/protocols.mjs`, correct a routine step the new posts changed, add an item for a new compound, and set
+   `read_through` to the newest post read.
 4. When the mapper reports `bin/xmap validate <handle> --require-map` at `pending=0`, a new `map-verifier` with
    `seed: <ISO year and week, e.g. 202649>`. Ask it to check, besides its usual sample, every triage decision
    on the posts new to the map. Send its findings to the same mapper. A new verifier for every round; stop after
    three rounds and record a decision for any finding left.
-5. Commit `map.md` (and any `triage_overrides.jsonl` change a finding caused, followed by `bin/xmap triage`) as
+5. Commit `map.md`, `protocols.json` where there is one (and any `triage_overrides.jsonl` change a finding caused, followed by `bin/xmap triage`) as
    `<handle>: weekly map refresh to <run_id> (+<n> posts)`. Run `bin/xmap dashboard` and commit
    `dashboard/index.html` with it (after the merge, refresh the private view as in `prompts/daily.md` step 4). Push, open a pull request into `main` titled
    `Weekly map refresh <YYYY-MM-DD>`, and merge it (merge commit) once `npm test` passes and

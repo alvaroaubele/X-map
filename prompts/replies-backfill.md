@@ -35,6 +35,9 @@ When `gaps` prints `none`: pause the scheduled task, then update `map.md` with o
 `<profile_focus>` in `prompts/abudbakri.md`, and `prompts/weekly-map.md` step 3; the posts new to the map are those
 first seen after its stamp) and a new map-verifier per round, three rounds at most. Coverage must say that these
 months came from search, so about 1 in 20 replies may be missing (J9), and that most answered posts have no text.
+Also file the new replies in `protocols.json`: they are older than `read_through`, so go by first-seen date, not by post
+id, and add an entry for each regimen statement (contract: `tools/xmap/lib/protocols.mjs`); `validate` fails on a
+regimen post the map cites that the ledger lacks. The hatched stretch on the dashboard goes away by itself.
 Merge when `npm test` passes and `validate --require-map` prints `pending=0`. Not on a Monday while the weekly map
 refresh is running.
 </finish>

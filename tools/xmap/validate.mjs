@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { accountDir, readJson, readJsonl, snowflakeDate, cmpIdDesc, parseArgs } from './lib/util.mjs';
 import { timelineOwnIds, loadNet } from './lib/net.mjs';
+import { checkProtocols } from './lib/protocols.mjs';
 import { coverage, runInterval, windowStart } from './lib/coverage.mjs';
 
 export const MAP_SECTIONS = ['Identity', 'Coverage', 'Themes', 'Theses and claims', 'Positions and predictions', 'Network', 'Sources and links', 'Signal posts', 'Open questions'];
@@ -161,6 +162,10 @@ export function validate(handle, opts = {}) {
     const inl = inlineMisquotes(md, byId);
     check('map.inline_quotes_verbatim', !inl.length, inl.length ? `${inl.length} not verbatim, e.g. ${inl.slice(0, 4).map(x => `"${x.fragment.slice(0, 50)}" [p:${x.ids[0]}]`).join(' | ')}` : '');
   }
+  // The regimen ledger (accounts whose focus is protocols): every entry rests on its posts, and every regimen post the
+  // map cites is in it, so an updated map cannot leave the protocol view behind.
+  const ledger = readJson(path.join(dir, 'protocols.json'), null);
+  if (ledger) for (const c of checkProtocols(ledger, byId, kept, fs.existsSync(mapFile) ? fs.readFileSync(mapFile, 'utf8') : '')) check(c.name, c.ok, c.detail);
   return res;
 }
 

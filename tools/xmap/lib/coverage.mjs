@@ -100,8 +100,9 @@ export function coverage(handle, surface = 'posts') {
 // The stretches of [from, latest run] that no stored run or finished search query read, oldest first, as whole UTC days
 // (`until` is not included): what a --search A..B backfill still has to read. Unlike coverage(), which stops at the
 // first hole, it looks behind every hole, and `from` may lie before the window start account.json records.
-export function gaps(handle, surface = 'posts', from) {
-  const dir = accountDir(handle), rawRoot = path.join(dir, 'raw');
+export function gaps(handle, surface = 'posts', from) { return gapsIn(accountDir(handle), handle, surface, from); }
+export function gapsIn(dir, handle, surface = 'posts', from) {
+  const rawRoot = path.join(dir, 'raw');
   const runIds = fs.existsSync(rawRoot) ? fs.readdirSync(rawRoot).sort() : [];
   const start = from || windowStart(readJson(path.join(dir, 'account.json'), {}), runIds[runIds.length - 1], surface);
   const intervals = runIds.map(r => path.join(rawRoot, r)).flatMap(d => [runInterval(d, handle, surface), ...searchIntervals(d, surface)]).filter(Boolean);
