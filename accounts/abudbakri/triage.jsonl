@@ -3142,151 +3142,151 @@
 {"id":"2032209881533698128","keep":true,"reason":"auto: substantive length"}
 {"id":"2032159715074199632","keep":false,"reason":"judged skip: reply read with its parent; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"2032155859661513033","keep":false,"reason":"judged skip: reply read with its parent; nothing of his on a protocol, result, mechanism or tie"}
-{"id":"2032154711231774832","keep":true,"reason":"auto: substantive length"}
+{"id":"2032154711231774832","keep":false,"reason":"judged skip: timeline remark, subject not visible"}
 {"id":"2032154227989168158","keep":true,"reason":"auto: substantive length"}
 {"id":"2032149657745551624","keep":true,"reason":"auto: substantive length"}
 {"id":"2032149655333785965","keep":true,"reason":"auto: substantive length"}
 {"id":"2032149650585895089","keep":true,"reason":"auto: substantive length"}
 {"id":"2032141255917126082","keep":false,"reason":"auto: bare reaction (<=2 words)"}
-{"id":"2032136676328485119","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2032136676328485119","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2032135160318378081","keep":true,"reason":"auto: substantive length"}
 {"id":"2032118538102849852","keep":true,"reason":"auto: substantive length"}
 {"id":"2032117669814845601","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"2032117045920481377","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2032098585022775779","keep":false,"reason":"judged skip: content is only an image"}
-{"id":"2031979772172255494","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2031932035049406795","keep":true,"reason":"auto: link with commentary"}
-{"id":"2031924064487612799","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2031979772172255494","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2031932035049406795","keep":false,"reason":"judged skip: points to a blog without commentary"}
+{"id":"2031924064487612799","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2031883978484133998","keep":true,"reason":"auto: substantive length"}
 {"id":"2031881904497315867","keep":true,"reason":"auto: substantive length"}
 {"id":"2031878726057935028","keep":false,"reason":"judged skip: joke; no protocol content"}
-{"id":"2031878579110514898","keep":true,"reason":"auto: substantive length"}
+{"id":"2031878579110514898","keep":false,"reason":"judged skip: regulation remark without an intervention"}
 {"id":"2031853586863558856","keep":false,"reason":"auto: bare reaction (<=2 words)"}
-{"id":"2031853481120972888","keep":true,"reason":"auto: substantive length"}
-{"id":"2031839053335970062","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2031853481120972888","keep":false,"reason":"judged skip: remark on a removed post"}
+{"id":"2031839053335970062","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2031838969932239164","keep":false,"reason":"auto: stock filler phrase"}
 {"id":"2031803027146043754","keep":true,"reason":"auto: substantive length"}
-{"id":"2031802649897812065","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2031801845472247967","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2031802649897812065","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2031801845472247967","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2031801283536175305","keep":true,"reason":"auto: substantive length"}
 {"id":"2031800058073792854","keep":true,"reason":"auto: substantive length"}
 {"id":"2031799456845492373","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2031798751875252679","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2031798749614547125","keep":false,"reason":"judged skip: joke; no protocol content"}
-{"id":"2031797552044200250","keep":true,"reason":"auto: substantive length"}
+{"id":"2031797552044200250","keep":false,"reason":"judged skip: remark on trial ideas without an intervention"}
 {"id":"2031796204829622526","keep":true,"reason":"auto: substantive length"}
 {"id":"2031785806822851057","keep":true,"reason":"auto: substantive length"}
 {"id":"2031785803685527723","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
-{"id":"2031782709400666434","keep":true,"reason":"auto: substantive length"}
+{"id":"2031782709400666434","keep":false,"reason":"judged skip: joke"}
 {"id":"2031782273599881566","keep":true,"reason":"auto: substantive length"}
-{"id":"2031781550157938689","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2031772734548811982","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2031781550157938689","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2031772734548811982","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2031725525769879934","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2031724709474345327","keep":false,"reason":"judged skip: content is only an image"}
-{"id":"2031555697691996288","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2031513834331189302","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2031555697691996288","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2031513834331189302","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2031507018541052291","keep":true,"reason":"auto: substantive length"}
-{"id":"2031458713274560812","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2031458713274560812","keep":false,"reason":"judged skip: compound not visible, answered text missing"}
 {"id":"2031457080151089473","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
-{"id":"2031456969303953558","keep":true,"reason":"auto: substantive length"}
+{"id":"2031456969303953558","keep":false,"reason":"judged skip: funding remark without an intervention"}
 {"id":"2031455159461753150","keep":true,"reason":"auto: substantive length"}
 {"id":"2031453588913008908","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
-{"id":"2031447601997103122","keep":true,"reason":"auto: substantive length"}
+{"id":"2031447601997103122","keep":false,"reason":"judged skip: joke"}
 {"id":"2031441123076669839","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2031441120312644063","keep":true,"reason":"auto: substantive length"}
-{"id":"2031247023920525724","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2031203597258780956","keep":true,"reason":"auto: substantive length"}
-{"id":"2031183129881567496","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2031178410219950318","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2031247023920525724","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2031203597258780956","keep":false,"reason":"judged skip: thanks"}
+{"id":"2031183129881567496","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2031178410219950318","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2031170788746015100","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
-{"id":"2031170512945295484","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2031170512945295484","keep":false,"reason":"judged skip: no words of its own, the quoted own post is judged on its own row"}
 {"id":"2031169232676012511","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
 {"id":"2031168639165255919","keep":false,"reason":"judged skip: career anecdote; no protocol content"}
-{"id":"2031168370545143954","keep":true,"reason":"auto: substantive length"}
-{"id":"2031162588487471197","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2031168370545143954","keep":false,"reason":"judged skip: request to a chatbot"}
+{"id":"2031162588487471197","keep":false,"reason":"judged skip: wonders about detection, no protocol"}
 {"id":"2031161774356181386","keep":true,"reason":"auto: substantive length"}
-{"id":"2031154617049035229","keep":true,"reason":"auto: substantive length"}
+{"id":"2031154617049035229","keep":false,"reason":"judged skip: market remark without an intervention"}
 {"id":"2031154313591140621","keep":true,"reason":"auto: substantive length"}
 {"id":"2031154310151811075","keep":true,"reason":"auto: substantive length"}
-{"id":"2031091368756654400","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2031091368756654400","keep":false,"reason":"judged skip: names a therapy without any claim"}
 {"id":"2031090625509257429","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
-{"id":"2030709317566181578","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2030709317566181578","keep":false,"reason":"judged skip: joke"}
 {"id":"2030048284501495921","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
 {"id":"2030022250989265389","keep":false,"reason":"judged skip: reaction with no protocol content"}
-{"id":"2030017399563702513","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2030017399563702513","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2030016909350162784","keep":true,"reason":"auto: substantive length"}
 {"id":"2030015151542521895","keep":false,"reason":"judged skip: no own words; self-quote of a post judged on its own"}
 {"id":"2030015128452878715","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2030015005190672551","keep":false,"reason":"judged skip: reaction with no protocol content"}
-{"id":"2030014571537388001","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2030007456332750884","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2029999630596067738","keep":true,"reason":"auto: substantive length"}
-{"id":"2029984774513906068","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2029977122392134007","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2030014571537388001","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2030007456332750884","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2029999630596067738","keep":false,"reason":"judged skip: joke"}
+{"id":"2029984774513906068","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2029977122392134007","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2029948388725449146","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
-{"id":"2029938428209680528","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2029614665848991794","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2029547596612874681","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2029418804519027104","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2029938428209680528","keep":false,"reason":"judged skip: remark on where he lived, no protocol"}
+{"id":"2029614665848991794","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2029547596612874681","keep":false,"reason":"judged skip: question without a claim of his own"}
+{"id":"2029418804519027104","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2029382966389162043","keep":true,"reason":"auto: substantive length"}
 {"id":"2029381270053310604","keep":true,"reason":"auto: substantive length"}
 {"id":"2029380797598450111","keep":true,"reason":"auto: substantive length"}
 {"id":"2029380418802500066","keep":true,"reason":"auto: substantive length"}
-{"id":"2029373067013832906","keep":true,"reason":"auto: substantive length"}
+{"id":"2029373067013832906","keep":false,"reason":"judged skip: general remark, subject not visible"}
 {"id":"2029372340887535826","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"2029372336626122924","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
-{"id":"2029270501852626949","keep":true,"reason":"auto: substantive length"}
+{"id":"2029270501852626949","keep":false,"reason":"judged skip: compound not visible, answered text missing"}
 {"id":"2028924369733599461","keep":true,"reason":"auto: substantive length"}
 {"id":"2028920114020860336","keep":true,"reason":"auto: substantive length"}
 {"id":"2028917232114516010","keep":false,"reason":"auto: stock filler phrase"}
 {"id":"2028910285147521538","keep":true,"reason":"judged keep: asks readers for their absolute lymphocyte count, the biomarker he tracks"}
 {"id":"2028909999817408725","keep":true,"reason":"auto: substantive length"}
-{"id":"2028907916129124691","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2028906442724679964","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2028907916129124691","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2028906442724679964","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2028905409189421341","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2028902343820095670","keep":true,"reason":"auto: substantive length"}
-{"id":"2028900327676915725","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2028900327676915725","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2028893031882211749","keep":false,"reason":"judged skip: joke; no protocol content"}
-{"id":"2028892605019468074","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2028892605019468074","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2028890734963851330","keep":true,"reason":"auto: substantive length"}
 {"id":"2028746861176332715","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2028746619748020733","keep":false,"reason":"auto: stock filler phrase"}
-{"id":"2028686421176000708","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2028686345775001685","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2028686421176000708","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2028686345775001685","keep":false,"reason":"judged skip: general remark without an intervention"}
 {"id":"2028675384708092358","keep":true,"reason":"auto: substantive length"}
 {"id":"2028675143179083879","keep":true,"reason":"auto: substantive length"}
-{"id":"2028674792526946458","keep":true,"reason":"auto: substantive length"}
+{"id":"2028674792526946458","keep":false,"reason":"judged skip: chatter"}
 {"id":"2028674672641081716","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2028674473923338325","keep":true,"reason":"auto: substantive length"}
 {"id":"2028673232996647191","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2028669279768571927","keep":true,"reason":"auto: substantive length"}
-{"id":"2028656202629120150","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2028640189502091595","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2028656202629120150","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2028640189502091595","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2028639249088795056","keep":true,"reason":"auto: substantive length"}
-{"id":"2028624224919904739","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2028624224919904739","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2028561745091183102","keep":false,"reason":"auto: bare reaction (<=2 words)"}
-{"id":"2028270352498086246","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2028129382817271864","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2028270352498086246","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2028129382817271864","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2028128508011221292","keep":true,"reason":"auto: substantive length"}
 {"id":"2028105648605708312","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2028105207134273930","keep":false,"reason":"auto: bare reaction (<=2 words)"}
-{"id":"2027845267643634111","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2027845267643634111","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2027844329885372877","keep":true,"reason":"auto: substantive length"}
-{"id":"2027843542299848996","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2027843542299848996","keep":false,"reason":"judged skip: bare liking of BPC"}
 {"id":"2027837966882873657","keep":true,"reason":"auto: substantive length"}
-{"id":"2027834358749684005","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2027834358749684005","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2027833434652148023","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
-{"id":"2027833319753453870","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2027833319753453870","keep":false,"reason":"judged skip: remark on manufacturing without an intervention"}
 {"id":"2027812241844891777","keep":true,"reason":"auto: substantive length"}
-{"id":"2027809591300657453","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2027809591300657453","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2027809504428233096","keep":true,"reason":"auto: substantive length"}
-{"id":"2027808910812573811","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2027799445711294812","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2027799089820406192","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2027798800564474292","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2027798047384830151","keep":true,"reason":"auto: substantive length"}
-{"id":"2027795300224831720","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2027795160307007848","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2027808910812573811","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2027799445711294812","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2027799089820406192","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2027798800564474292","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2027798047384830151","keep":false,"reason":"judged skip: remark on medical silos"}
+{"id":"2027795300224831720","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2027795160307007848","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2027794707200581715","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2027794704662991319","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2027793950300627213","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
@@ -3296,10 +3296,10 @@
 {"id":"2027791684722168225","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2027790153742487612","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2027789961672729034","keep":true,"reason":"auto: substantive length"}
-{"id":"2027789827392049652","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2027789827392049652","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2027789583971455294","keep":false,"reason":"judged skip: clinical anecdote or diagnosis talk; no intervention"}
-{"id":"2027788673086067039","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2027788669902590359","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2027788673086067039","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2027788669902590359","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2027788662835187824","keep":true,"reason":"auto: substantive length"}
 {"id":"2027787698564747699","keep":true,"reason":"auto: substantive length"}
 {"id":"2027787695507050855","keep":true,"reason":"auto: substantive length"}
@@ -3307,215 +3307,215 @@
 {"id":"2027786234593218930","keep":true,"reason":"auto: substantive length"}
 {"id":"2027786232722559491","keep":true,"reason":"auto: substantive length"}
 {"id":"2027785767821709489","keep":true,"reason":"auto: substantive length"}
-{"id":"2027784913513226602","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2027784913513226602","keep":true,"reason":"judged keep: says SS-31 eye drops are coming"}
 {"id":"2027762305380061353","keep":true,"reason":"auto: substantive length"}
-{"id":"2027741421659451592","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2027741421659451592","keep":false,"reason":"judged skip: dose joke, compound not visible"}
 {"id":"2027551039084511560","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
-{"id":"2027546935473885510","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2027527313165090819","keep":true,"reason":"auto: substantive length"}
-{"id":"2027526800449147191","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2027546935473885510","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2027527313165090819","keep":false,"reason":"judged skip: general aim without an intervention"}
+{"id":"2027526800449147191","keep":true,"reason":"judged keep: names compounded GH for thymus regrowth"}
 {"id":"2027524121547141369","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2027507817041875193","keep":true,"reason":"judged keep: reacts to the expected return of peptides to compounding: ready to prescribe"}
-{"id":"2027506880495690083","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2027437190339612911","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2027133076359496116","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2027101589367038063","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2026869542711115890","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2026538932951986440","keep":true,"reason":"auto: substantive length"}
+{"id":"2027506880495690083","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2027437190339612911","keep":true,"reason":"judged keep: calls for approval of Anktiva for lymphopenia"}
+{"id":"2027133076359496116","keep":true,"reason":"judged keep: advises against BPC on a vascularization reason"}
+{"id":"2027101589367038063","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2026869542711115890","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2026538932951986440","keep":false,"reason":"judged skip: joke on peptide culture"}
 {"id":"2026497898209526047","keep":true,"reason":"auto: substantive length"}
 {"id":"2026493956331286809","keep":true,"reason":"auto: substantive length"}
 {"id":"2026493285490114899","keep":true,"reason":"auto: substantive length"}
-{"id":"2026485790914842766","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2026483355739632072","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2026466806475751563","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2026414501512515619","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2026385224146567184","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2026485790914842766","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2026483355739632072","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2026466806475751563","keep":true,"reason":"judged keep: endorses a device maker he has a stated tie with"}
+{"id":"2026414501512515619","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2026385224146567184","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2026381740911296537","keep":true,"reason":"judged keep: endorses the quoted author's protocol or claim (UV exposure and IL-15)"}
-{"id":"2026381075367555261","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2026380832760533284","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2026381075367555261","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2026380832760533284","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2026378585616093312","keep":true,"reason":"auto: substantive length"}
-{"id":"2026375092306088302","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2026375092306088302","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2026374200068550913","keep":true,"reason":"judged keep: links Dr Patrick's and Khavinson's work as immunorestoration"}
-{"id":"2026094645512741100","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2026094645512741100","keep":true,"reason":"judged keep: Ramadan nutrition advice with vitamin E"}
 {"id":"2026089873774674317","keep":true,"reason":"auto: substantive length"}
 {"id":"2026086712934601111","keep":true,"reason":"auto: substantive length"}
-{"id":"2025948782324768771","keep":true,"reason":"auto: substantive length"}
+{"id":"2025948782324768771","keep":false,"reason":"judged skip: disclaimer joke"}
 {"id":"2025948778294075835","keep":true,"reason":"judged keep: qualifies his Anktiva view: promising, not proven"}
 {"id":"2025948773709738154","keep":false,"reason":"judged skip: culture, business, policy or social chatter; not protocol content"}
-{"id":"2025649332570181758","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2025364748704121151","keep":true,"reason":"auto: substantive length"}
+{"id":"2025649332570181758","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2025364748704121151","keep":false,"reason":"judged skip: joke"}
 {"id":"2025363608226693336","keep":true,"reason":"auto: substantive length"}
-{"id":"2025290421635821876","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2025284309033386156","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2025290421635821876","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2025284309033386156","keep":false,"reason":"judged skip: no words of its own, the quoted own post is judged on its own row"}
 {"id":"2025284213227094024","keep":true,"reason":"auto: substantive length"}
-{"id":"2024970950954168636","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2024950618859995330","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2024935449509454017","keep":true,"reason":"auto: substantive length"}
+{"id":"2024970950954168636","keep":true,"reason":"judged keep: says why the red night glasses are usable"}
+{"id":"2024950618859995330","keep":true,"reason":"judged keep: endorses Chroma glasses he has used"}
+{"id":"2024935449509454017","keep":false,"reason":"judged skip: cheering without protocol content"}
 {"id":"2024935322254278660","keep":true,"reason":"auto: substantive length"}
-{"id":"2024918159892103635","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2024917201728524704","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2024911236266360920","keep":true,"reason":"auto: substantive length"}
-{"id":"2024911072373998068","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2024610692557656187","keep":true,"reason":"auto: substantive length"}
+{"id":"2024918159892103635","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2024917201728524704","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2024911236266360920","keep":false,"reason":"judged skip: compound not visible, answered text missing"}
+{"id":"2024911072373998068","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2024610692557656187","keep":false,"reason":"judged skip: subject not visible, says it is not his area"}
 {"id":"2024579100133003550","keep":true,"reason":"auto: substantive length"}
 {"id":"2024577427624906772","keep":true,"reason":"auto: substantive length"}
-{"id":"2024566842531205234","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2024566842531205234","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2024366684778484152","keep":false,"reason":"judged skip: joke; no protocol content"}
-{"id":"2024178583586165110","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2024127338435502319","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2023950205033336988","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2023930698374279595","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2023926501180404056","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2023863864568541213","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2023770491157430720","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2023769790364742006","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2023623048931537279","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2023609242494926935","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2024178583586165110","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2024127338435502319","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2023950205033336988","keep":false,"reason":"judged skip: compound not visible, answered text missing"}
+{"id":"2023930698374279595","keep":true,"reason":"judged keep: calls Pinealon a mitochondrial peptide"}
+{"id":"2023926501180404056","keep":false,"reason":"judged skip: joke on a named peptide without a protocol"}
+{"id":"2023863864568541213","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2023770491157430720","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2023769790364742006","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2023623048931537279","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2023609242494926935","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2023606841805336996","keep":true,"reason":"auto: substantive length"}
-{"id":"2023584124595057100","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2023578274454978870","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2023584124595057100","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2023578274454978870","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2023574441352196586","keep":true,"reason":"auto: substantive length"}
 {"id":"2023571926103585280","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2023570449981202537","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2023568901414813751","keep":true,"reason":"auto: substantive length"}
-{"id":"2023509928066138295","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2023509928066138295","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2023507979816104402","keep":false,"reason":"auto: bare reaction (<=2 words)"}
-{"id":"2023482791258960327","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2023452244012920905","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2023482791258960327","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2023452244012920905","keep":true,"reason":"judged keep: names Epithalon and melatonin with a time of day"}
 {"id":"2022846533750984896","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2022694216330350869","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2022407456404734357","keep":false,"reason":"auto: bare reaction (<=2 words)"}
-{"id":"2022390509814350031","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2022390509814350031","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021959135768859027","keep":true,"reason":"auto: substantive length"}
-{"id":"2021831471791767595","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021816638144934325","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021831471791767595","keep":false,"reason":"judged skip: enzyme remark without an intervention"}
+{"id":"2021816638144934325","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021791359032799495","keep":true,"reason":"auto: substantive length"}
-{"id":"2021773467281224028","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021773467281224028","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021773317007716611","keep":false,"reason":"auto: stock filler phrase"}
-{"id":"2021773104671064212","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021696451940647221","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021773104671064212","keep":false,"reason":"judged skip: compound not visible, answered text missing"}
+{"id":"2021696451940647221","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021693025051951257","keep":true,"reason":"auto: substantive length"}
-{"id":"2021674675764633771","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021674395622842654","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021667634010526042","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021674675764633771","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021674395622842654","keep":true,"reason":"judged keep: claims about a named drug's risk and approval status"}
+{"id":"2021667634010526042","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021667391089127450","keep":true,"reason":"auto: substantive length"}
-{"id":"2021667147903353123","keep":true,"reason":"auto: substantive length"}
+{"id":"2021667147903353123","keep":false,"reason":"judged skip: compound not visible, answered text missing"}
 {"id":"2021664973118914736","keep":true,"reason":"auto: substantive length"}
 {"id":"2021655975749726470","keep":true,"reason":"auto: substantive length"}
 {"id":"2021651678345449977","keep":true,"reason":"auto: substantive length"}
 {"id":"2021645393415856269","keep":true,"reason":"auto: substantive length"}
 {"id":"2021644739427414311","keep":true,"reason":"auto: substantive length"}
-{"id":"2021640155501871580","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021640155501871580","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021632391111131598","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
-{"id":"2021631958674288872","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021631705224995203","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021629264026915241","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021631958674288872","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021631705224995203","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021629264026915241","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021626296376471789","keep":false,"reason":"auto: bare reaction (<=2 words)"}
-{"id":"2021625575153316049","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021625575153316049","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021625223104372782","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2021624980505825637","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
-{"id":"2021622379714342990","keep":true,"reason":"auto: substantive length"}
+{"id":"2021622379714342990","keep":false,"reason":"judged skip: compound not visible, answered text missing"}
 {"id":"2021620749459743142","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
-{"id":"2021602161747001350","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021602161747001350","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021598861408796719","keep":true,"reason":"auto: substantive length"}
-{"id":"2021325822569873752","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021310193091461616","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021325822569873752","keep":false,"reason":"judged skip: general statement on aging with no intervention"}
+{"id":"2021310193091461616","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021308970531459128","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
-{"id":"2021308591005978998","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021296279981330606","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021290341513732505","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021308591005978998","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021296279981330606","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021290341513732505","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021290207434408047","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
-{"id":"2021289735478706276","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021289735478706276","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021288879949742402","keep":false,"reason":"auto: bare reaction (<=2 words)"}
-{"id":"2021282724401553476","keep":true,"reason":"auto: substantive length"}
-{"id":"2021282504142094593","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021278411457691979","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021282724401553476","keep":false,"reason":"judged skip: joke"}
+{"id":"2021282504142094593","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021278411457691979","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021278247921844322","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
-{"id":"2021278108658303122","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021277871151726635","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021278108658303122","keep":false,"reason":"judged skip: slogan without a protocol"}
+{"id":"2021277871151726635","keep":false,"reason":"judged skip: compound not visible, answered text missing"}
 {"id":"2021277763966017737","keep":true,"reason":"auto: substantive length"}
 {"id":"2021085098167386123","keep":true,"reason":"auto: substantive length"}
-{"id":"2021084214670790845","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021083471154991600","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021076875272151516","keep":true,"reason":"auto: substantive length"}
-{"id":"2021070532553441322","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021084214670790845","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021083471154991600","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021076875272151516","keep":false,"reason":"judged skip: general remark without an intervention"}
+{"id":"2021070532553441322","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021069866749309177","keep":true,"reason":"auto: substantive length"}
-{"id":"2021068643958976582","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021068237186925054","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021068643958976582","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021068237186925054","keep":true,"reason":"judged keep: discloses that he advised a company on its formulation"}
 {"id":"2021067651553140809","keep":true,"reason":"auto: substantive length"}
-{"id":"2021067165529755727","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021066604071858555","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021050014932652070","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021067165529755727","keep":false,"reason":"judged skip: question, compound not visible"}
+{"id":"2021066604071858555","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021050014932652070","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021048586738466912","keep":true,"reason":"auto: substantive length"}
-{"id":"2021048067877916775","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021047086897299625","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021048067877916775","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021047086897299625","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021046897511891408","keep":true,"reason":"auto: substantive length"}
-{"id":"2021046056088428593","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021045904619471028","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021044443944734851","keep":true,"reason":"auto: substantive length"}
+{"id":"2021046056088428593","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021045904619471028","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021044443944734851","keep":false,"reason":"judged skip: compliment without protocol content"}
 {"id":"2021043800899277187","keep":true,"reason":"auto: substantive length"}
 {"id":"2021042380812812487","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2021036918931325121","keep":true,"reason":"auto: substantive length"}
-{"id":"2021036167295270967","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021036167295270967","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021029202213097510","keep":true,"reason":"auto: substantive length"}
-{"id":"2021027767274614990","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021016714981540270","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021027767274614990","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021016714981540270","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2021016461809226077","keep":true,"reason":"auto: substantive length"}
-{"id":"2021016134355648743","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021016134355648743","keep":false,"reason":"judged skip: no words of its own, the quoted own post is judged on its own row"}
 {"id":"2021016095520686332","keep":true,"reason":"auto: substantive length"}
 {"id":"2021007603183288720","keep":false,"reason":"auto: stock filler phrase"}
-{"id":"2021006902084370899","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2021006582780395719","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2021006902084370899","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2021006582780395719","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2020993128573055289","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2020985079737221201","keep":true,"reason":"auto: substantive length"}
-{"id":"2020984006498766993","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2020984006498766993","keep":true,"reason":"judged keep: states an oral preference for Pinealon"}
 {"id":"2020983530529153057","keep":true,"reason":"auto: substantive length"}
-{"id":"2020981712126345277","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2020981712126345277","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2020981387394940952","keep":true,"reason":"auto: substantive length"}
 {"id":"2020980958980341798","keep":true,"reason":"auto: substantive length"}
 {"id":"2020979367640510965","keep":true,"reason":"auto: substantive length"}
 {"id":"2020978519552217407","keep":true,"reason":"auto: substantive length"}
 {"id":"2020928356800495688","keep":true,"reason":"auto: substantive length"}
-{"id":"2020725964871983613","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2020725964871983613","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2020699952423522802","keep":true,"reason":"auto: substantive length"}
-{"id":"2020667802361684023","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2020667802361684023","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2020648672787419450","keep":true,"reason":"auto: substantive length"}
 {"id":"2020645137123254528","keep":true,"reason":"auto: substantive length"}
-{"id":"2020635338470011129","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2020635014078284202","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2020635338470011129","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2020635014078284202","keep":false,"reason":"judged skip: compound not visible, answered text missing"}
 {"id":"2020634930385232023","keep":true,"reason":"auto: substantive length"}
-{"id":"2020633632562610682","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2020633632562610682","keep":false,"reason":"judged skip: only points to his own quoted post, judged on its own row"}
 {"id":"2020633565990653965","keep":true,"reason":"auto: substantive length"}
-{"id":"2020633053090263166","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2020632888610607159","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2020633053090263166","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2020632888610607159","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2020618545676337574","keep":true,"reason":"auto: substantive length"}
-{"id":"2020614698929147975","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2020614698929147975","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2020614500463071312","keep":true,"reason":"auto: substantive length"}
-{"id":"2020610840999899569","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2020610840999899569","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2020610159694041381","keep":true,"reason":"auto: substantive length"}
-{"id":"2020609652602630584","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2020608808800977338","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2020609652602630584","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2020608808800977338","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2020608716853350568","keep":true,"reason":"auto: substantive length"}
-{"id":"2020607987216523361","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2020607987216523361","keep":false,"reason":"judged skip: no words of its own, the quoted own post is judged on its own row"}
 {"id":"2020607902483165596","keep":true,"reason":"auto: substantive length"}
 {"id":"2020604967841853654","keep":false,"reason":"auto: stock filler phrase"}
 {"id":"2020603947904602290","keep":true,"reason":"auto: substantive length"}
 {"id":"2020600305126347166","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2020598706916257900","keep":true,"reason":"auto: substantive length"}
-{"id":"2020598315726037436","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2020598315726037436","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2020597856516862331","keep":true,"reason":"auto: substantive length"}
 {"id":"2020597230143668534","keep":true,"reason":"auto: substantive length"}
 {"id":"2020596795093783001","keep":true,"reason":"auto: substantive length"}
 {"id":"2020596790987550735","keep":true,"reason":"auto: substantive length"}
-{"id":"2020590048736104603","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2020590048736104603","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2020583008634560948","keep":true,"reason":"auto: substantive length"}
-{"id":"2020582678853275949","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2020222663990653020","keep":false,"reason":"review: not judged (skipped by default)"}
-{"id":"2020222409597714749","keep":true,"reason":"auto: substantive length"}
+{"id":"2020582678853275949","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2020222663990653020","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2020222409597714749","keep":false,"reason":"judged skip: general remark on telehealth without an intervention"}
 {"id":"2020222096396406787","keep":true,"reason":"auto: substantive length"}
 {"id":"2020222093321961959","keep":true,"reason":"auto: substantive length"}
 {"id":"2020220971106591122","keep":true,"reason":"auto: substantive length"}
-{"id":"2020220481761341941","keep":false,"reason":"review: not judged (skipped by default)"}
+{"id":"2020220481761341941","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
 {"id":"2019966260805779670","keep":true,"reason":"auto: substantive length"}
 {"id":"2019958673091772770","keep":true,"reason":"judged keep: answers \"what's your secret\" for rarely getting sick with \"Thymus peptides\""}
 {"id":"2019575114459935164","keep":true,"reason":"auto: substantive length"}
