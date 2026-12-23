@@ -343,6 +343,11 @@ test('timelineOwnIds: own timeline entries only, never quoted posts; decides win
   const all = [...body.toString().matchAll(/"rest_id":"(\d{18,20})"/g)].map(m => m[1]);
   assert.ok(new Set(all).size > new Set(own).size);
   assert.deepEqual(timelineOwnIds(rd, 'someoneelse'), []);
+  // Search serves a repost as an "RT @author" row under the account's name: not an own post.
+  const row = (id, extra) => ({ tweet_results: { result: { __typename: 'Tweet', rest_id: id, core: { user_results: { result: { core: { screen_name: 'someoneelse' }, legacy: { screen_name: 'someoneelse' } } } }, legacy: extra } } });
+  fs.writeFileSync(path.join(rd, 'net', '0002-SearchTimeline.json.gz'), zlib.gzipSync(JSON.stringify([row('1796239871524409507', { full_text: 'RT @other: words' }), row('1796239871524409508', { full_text: 'my own words' })])));
+  assert.deepEqual(timelineOwnIds(rd, 'someoneelse', 'search'), ['1796239871524409508']);
+  fs.rmSync(path.join(rd, 'net', '0002-SearchTimeline.json.gz'));
   const dates = own.map(snowflakeDate);
   const oldest = new Date(Math.min(...dates));
   // A window starting after the oldest served post is covered; one starting before it is not.

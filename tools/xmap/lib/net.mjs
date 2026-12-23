@@ -143,7 +143,10 @@ export function timelineOwnIds(runDir, handle, surface) {
     for (const [k, v] of Object.entries(o)) {
       if (k === 'tweet_results' && v && v.result) {
         const t = tweetOf(v.result);
-        if (isTweet(t) && (screenName(t) || '').toLowerCase() === h) ids.push(t.rest_id);
+        // The search page serves the account's reposts as "RT @author" rows under the account's name; the page shows
+        // them as the original author's post, so they are not own posts the capture could have missed.
+        const repost = t && t.legacy && (t.legacy.retweeted_status_result || t.legacy.retweeted_status_id_str || /^RT @\w+: /.test(t.legacy.full_text || ''));
+        if (isTweet(t) && !repost && (screenName(t) || '').toLowerCase() === h) ids.push(t.rest_id);
       }
       if (k !== 'quoted_status_result' && k !== 'retweeted_status_result') walk(v);
     }
