@@ -2,7 +2,7 @@
 // xmap capture: drive one stock, headed Chromium through one account's profile surfaces at reading pace
 // and append what the page renders to an immutable raw run directory.
 //
-//   node tools/xmap/capture.mjs <handle> [--surfaces posts,replies,reposts,media] [--since YYYY-MM-DD | --incremental] [--max N] [--max-minutes M] [--until-blocked] [--allow-logged-out]
+//   node tools/xmap/capture.mjs <handle> [--surfaces posts,replies,reposts,media] [--since YYYY-MM-DD | --incremental] [--max N] [--max-minutes M] [--until-blocked] [--search A..B [--replies-only]] [--allow-logged-out]
 //
 // --until-blocked is the operator's explicit choice to read past the daily budget, max_posts and max_minutes: the run
 // ends at the end of its surfaces or when X stops it. Surfaces after `posts` are read only if posts reached its end.
@@ -24,7 +24,7 @@ import { budgetState } from './lib/budget.mjs';
 import { coverage, incrementalSince } from './lib/coverage.mjs';
 
 const require = createRequire(import.meta.url);
-const args = parseArgs(process.argv.slice(2), { 'allow-logged-out': 'bool', incremental: 'bool', 'until-blocked': 'bool' });
+const args = parseArgs(process.argv.slice(2), { 'allow-logged-out': 'bool', incremental: 'bool', 'until-blocked': 'bool', 'replies-only': 'bool' });
 const handle = (args._[0] || '').replace(/^@/, '');
 if (!HANDLE_RE.test(handle)) { console.error('usage: capture.mjs <handle> [--surfaces posts,replies] [--since YYYY-MM-DD] [--max N]'); process.exit(2); }
 
@@ -45,7 +45,8 @@ if (args.incremental) {
 const sinceStr = (incremental && incremental.since) || args.since || cap.since || new Date(Date.now() - (cap.since_days ?? 90) * 864e5).toISOString().slice(0, 10);
 // --search A..B reads the account's own posts and replies of that stretch from X's search page, a few days per query,
 // instead of the profile tabs: the way into history the tabs do not reach (LESSONS J7). The operator allows it per
-// account (capture.search_confirmed); the query is always from:<handle> with a since and an until.
+// account (capture.search_confirmed); the query is always from:<handle> with a since and an until. --replies-only adds
+// filter:replies, for a stretch whose posts the posts tab already gave.
 const searches = [], SEARCH_DAYS = 5;
 if (args.search) {
   if (!cap.search_confirmed) { console.error(`gate_missing: accounts/${handle.toLowerCase()}/account.json has no capture.search_confirmed. The operator allows the search page per account.`); process.exit(2); }
@@ -56,7 +57,7 @@ if (args.search) {
   for (let a = m[1]; a < m[2];) {
     const next = new Date(Date.parse(a + 'T00:00:00Z') + SEARCH_DAYS * 864e5).toISOString().slice(0, 10);
     const b = next < m[2] ? next : m[2];
-    searches.push({ surface: 'search', since: a, until: b, url: `https://x.com/search?q=${encodeURIComponent(`from:${handle} since:${a} until:${b}`)}&src=typed_query&f=live` });
+    searches.push({ surface: 'search', since: a, until: b, only: args['replies-only'] ? 'replies' : null, url: `https://x.com/search?q=${encodeURIComponent(`from:${handle} since:${a} until:${b}${args['replies-only'] ? ' filter:replies' : ''}`)}&src=typed_query&f=live` });
     a = b;
   }
   searches.reverse(); // newest first, like the tabs
@@ -186,7 +187,7 @@ try {
     if (untilBlocked && first && !['reached_since', 'end_of_timeline'].includes(first.stop_reason)) { log(`${surface} not read: posts stopped at ${first.stop_reason}`); break; }
     const url = job.url || SURFACE_URL[surface](handle);
     const from = job.since || surfaceSince(surface);
-    const rec = { surface, url, since: from, ...(job.until ? { until: job.until } : {}), steps: 0, new_posts: 0, stop_reason: '' };
+    const rec = { surface, url, since: from, ...(job.until ? { until: job.until } : {}), ...(job.only ? { only: job.only } : {}), steps: 0, new_posts: 0, stop_reason: '' };
     manifest.surfaces.push(rec);
     log(`surface=${surface} ${url} since=${from}`);
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -246,6 +247,19 @@ try {
           pass.clear(); recentOwn.length = 0; timelineError = null;
           rec.restarts = (rec.restarts || 0) + 1;
         }
+        await sleep(jitter(4000, 7000));
+        stale = 0;
+        continue;
+      }
+      // X sometimes answers a search with an empty page and no error (abudbakri 20261223T033143Z: 30 January to
+      // 4 February 2024). Open it again, twice at most; a query that stays empty is stored as empty_search.
+      if (surface === 'search' && !timelineError && stale >= 5 && here.size === 0 && !s.signals.signin_wall) {
+        if ((rec.restarts || 0) >= 2) { rec.stop_reason = 'empty_search'; break; }
+        rec.restarts = (rec.restarts || 0) + 1;
+        log(`  search: empty answer; waiting, then opening it again ${rec.restarts}/2`);
+        await sleep(jitter(20000, 40000) * rec.restarts);
+        await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+        await page.waitForSelector('article', { timeout: 30000 }).catch(() => {});
         await sleep(jitter(4000, 7000));
         stale = 0;
         continue;

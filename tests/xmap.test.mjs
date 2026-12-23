@@ -517,8 +517,10 @@ test('coverage chains runs newest-first, ignores the pinned post, finds a gap, a
 
   // A month read to its end on the search page closes a hole; one that stopped early does not.
   const sd = path.join(dir, 'raw', '20261205T100000Z'); fs.mkdirSync(sd);
-  const search = stop_reason => fs.writeFileSync(path.join(sd, 'run.json'), JSON.stringify({ run_id: '20261205T100000Z', auth: 'session', surfaces: [{ surface: 'search', since: '2026-12-01', until: '2026-12-06', stop_reason }] }));
+  const search = (stop_reason, new_posts = 40, only) => fs.writeFileSync(path.join(sd, 'run.json'), JSON.stringify({ run_id: '20261205T100000Z', auth: 'session', surfaces: [{ surface: 'search', since: '2026-12-01', until: '2026-12-06', new_posts, stop_reason, only }] }));
   search('server_error'); assert.ok(!coverage(h).contiguous);
+  search('end_of_timeline', 0); assert.ok(!coverage(h).contiguous); // an empty answer is not a read
+  search('end_of_timeline', 40, 'replies'); assert.ok(!coverage(h).contiguous); // replies only: says nothing about posts
   search('end_of_timeline'); assert.ok(coverage(h).contiguous);
   fs.rmSync(sd, { recursive: true });
   assert.equal(run(['--search', '2026-12-01..2026-12-06']).status, 2); // not allowed for this account

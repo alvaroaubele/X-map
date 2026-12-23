@@ -62,12 +62,13 @@ export function runInterval(runDir, handle, surface = 'posts') {
 }
 
 // Each stretch a search query read to its end counts as read on both tabs: from:<handle> returns posts and replies.
-// Search ends silently after about 750 rows, so a query that long did not reach its end; a filtered query does
-// not count. Search is not exhaustive: it returned 95% of the posts already stored for June 2024 (LESSONS J9).
-export function searchIntervals(runDir) {
+// Search ends silently after about 750 rows, so a query that long did not reach its end, and it can answer with an
+// empty page, so a query without rows was not read; a
+// replies-only query (`only`) counts for the replies tab alone, and any other filtered query does not count. Search is not exhaustive: it returned 95% of the posts already stored for June 2024 (LESSONS J9).
+export function searchIntervals(runDir, surface = 'posts') {
   const man = readJson(path.join(runDir, 'run.json'), null);
   if (!man || man.auth !== 'session') return [];
-  return (man.surfaces || []).filter(s => s.surface === 'search' && s.stop_reason === 'end_of_timeline' && !/filter:|filter%3A/.test(s.url) && s.new_posts < 600)
+  return (man.surfaces || []).filter(s => s.surface === 'search' && s.stop_reason === 'end_of_timeline' && (s.only ? s.only === surface : !/filter:|filter%3A/.test(s.url || '')) && s.new_posts > 0 && s.new_posts < 600)
     .map(s => ({ run_id: `${man.run_id}:${s.since}`, stop: s.stop_reason, lo: Date.parse(s.since + 'T00:00:00Z'), hi: Date.parse(s.until + 'T00:00:00Z') }));
 }
 
@@ -77,7 +78,7 @@ export function coverage(handle, surface = 'posts') {
   const rawRoot = path.join(dir, 'raw');
   const runIds = fs.existsSync(rawRoot) ? fs.readdirSync(rawRoot).sort() : [];
   const intervals = runIds.map(r => runInterval(path.join(rawRoot, r), handle, surface)).filter(Boolean);
-  if (intervals.length) intervals.push(...runIds.flatMap(r => searchIntervals(path.join(rawRoot, r))));
+  if (intervals.length) intervals.push(...runIds.flatMap(r => searchIntervals(path.join(rawRoot, r), surface)));
   const startStr = windowStart(acct, runIds[runIds.length - 1], surface);
   if (!intervals.length) return { window_start: startStr, runs: 0, through: null, latest_run_start: null, contiguous: false, gap: null };
   let reach = startStr ? Date.parse(startStr + 'T00:00:00Z') : Math.min(...intervals.map(i => i.lo));
