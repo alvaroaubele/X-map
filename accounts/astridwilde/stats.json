@@ -1,10 +1,10 @@
 {
   "handle": "astridwilde",
-  "posts_total": 3330,
-  "own_total": 3330,
+  "posts_total": 3340,
+  "own_total": 3340,
   "window": {
     "oldest": "2023-07-14T02:12:47.101Z",
-    "newest": "2026-12-22T05:29:41.458Z"
+    "newest": "2026-12-23T05:45:40.156Z"
   },
   "runs": [
     {
@@ -44,7 +44,7 @@
       "posts_captured": 582,
       "since": "2022-01-01",
       "stops": [
-        "posts:end_of_timeline"
+        "posts:server_error"
       ]
     },
     {
@@ -256,14 +256,34 @@
       "stops": [
         "posts:reached_since"
       ]
+    },
+    {
+      "run_id": "20261223T160450Z",
+      "status": "ok",
+      "auth": "session",
+      "posts_captured": 20,
+      "since": "2023-07-14",
+      "stops": [
+        "posts:max_posts"
+      ]
+    },
+    {
+      "run_id": "20261223T162808Z",
+      "status": "ok",
+      "auth": "session",
+      "posts_captured": 19,
+      "since": "2026-12-22",
+      "stops": [
+        "posts:reached_since"
+      ]
     }
   ],
-  "latest_run": "20261222T070802Z",
+  "latest_run": "20261223T162808Z",
   "latest_auth": "session",
   "by_kind": {
-    "post": 850,
-    "quote": 2108,
-    "reply": 372
+    "post": 854,
+    "quote": 2113,
+    "reply": 373
   },
   "by_month": {
     "2023-07": 87,
@@ -304,7 +324,7 @@
     "2026-09": 166,
     "2026-10": 138,
     "2026-11": 213,
-    "2026-12": 123
+    "2026-12": 133
   },
   "by_hour_utc": {
     "10": 25,
@@ -316,17 +336,17 @@
     "16": 169,
     "17": 199,
     "18": 201,
-    "19": 181,
+    "19": 182,
     "20": 185,
     "21": 155,
     "22": 143,
-    "23": 157,
-    "00": 151,
-    "01": 155,
-    "02": 211,
-    "03": 226,
+    "23": 159,
+    "00": 152,
+    "01": 156,
+    "02": 212,
+    "03": 227,
     "04": 207,
-    "05": 179,
+    "05": 182,
     "06": 137,
     "07": 76,
     "08": 42,
@@ -335,7 +355,7 @@
   "truncated": 0,
   "engagement_median_own": {
     "likes": 25,
-    "views": 2891,
+    "views": 2890,
     "reposts": 2
   },
   "top_mentions": [
@@ -443,7 +463,7 @@
   "top_reply_targets": [
     {
       "key": "astridwilde",
-      "n": 370
+      "n": 371
     },
     {
       "key": "anthropicai",
@@ -529,6 +549,10 @@
       "n": 5
     },
     {
+      "key": "clemissima",
+      "n": 5
+    },
+    {
       "key": "maebichka",
       "n": 5
     },
@@ -551,39 +575,27 @@
     {
       "key": "andrewcurran_",
       "n": 4
-    },
-    {
-      "key": "catehall",
-      "n": 4
     }
   ],
   "top_domains": [
     {
-      "key": "arxiv.org",
-      "n": 36
-    },
-    {
-      "key": "github.com",
-      "n": 36
-    },
-    {
       "key": "youtu.be",
-      "n": 26
+      "n": 20
     },
     {
       "key": "youtube.com",
-      "n": 21
+      "n": 20
+    },
+    {
+      "key": "github.com",
+      "n": 12
+    },
+    {
+      "key": "arxiv.org",
+      "n": 7
     },
     {
       "key": "huggingface.co",
-      "n": 19
-    },
-    {
-      "key": "bit.ly",
-      "n": 5
-    },
-    {
-      "key": "anthropic.com",
       "n": 4
     },
     {
@@ -603,27 +615,15 @@
       "n": 3
     },
     {
-      "key": "3d-models.hunyuan.tencent.com",
-      "n": 2
-    },
-    {
       "key": "a16z.news",
       "n": 2
     },
     {
-      "key": "ai.meta.com",
-      "n": 2
-    },
-    {
-      "key": "alignment.anthropic.com",
+      "key": "anthropic.com",
       "n": 2
     },
     {
       "key": "businesswire.com",
-      "n": 2
-    },
-    {
-      "key": "dl.acm.org",
       "n": 2
     },
     {
@@ -655,8 +655,28 @@
       "n": 2
     },
     {
-      "key": "modelscope.cn",
+      "key": "nature.com",
       "n": 2
+    },
+    {
+      "key": "newswire.ca",
+      "n": 2
+    },
+    {
+      "key": "0nandon.github.io",
+      "n": 1
+    },
+    {
+      "key": "aboutamazon.com",
+      "n": 1
+    },
+    {
+      "key": "aercap.com",
+      "n": 1
+    },
+    {
+      "key": "astridwilde.com",
+      "n": 1
     }
   ],
   "cashtags": [
