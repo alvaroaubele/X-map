@@ -43,6 +43,21 @@ if (args.incremental) {
   console.log(`incremental: stored runs read ${cov.window_start}..${cov.through}${cov.contiguous ? '' : ' (then a gap)'}; reading back to ${incremental.since}`);
 }
 const sinceStr = (incremental && incremental.since) || args.since || cap.since || new Date(Date.now() - (cap.since_days ?? 90) * 864e5).toISOString().slice(0, 10);
+// --search A..B reads the account's own posts and replies of that stretch from X's search page, one month per query,
+// instead of the profile tabs: the way into history the tabs do not reach (LESSONS J7). The operator allows it per
+// account (capture.search_confirmed); the query is always from:<handle> with a since and an until.
+const searches = [];
+if (args.search) {
+  if (!cap.search_confirmed) { console.error(`gate_missing: accounts/${handle.toLowerCase()}/account.json has no capture.search_confirmed. The operator allows the search page per account.`); process.exit(2); }
+  const m = String(args.search).match(/^(\d{4}-\d\d-\d\d)\.\.(\d{4}-\d\d-\d\d)$/);
+  if (!m || m[1] >= m[2] || incremental) { console.error('--search takes YYYY-MM-DD..YYYY-MM-DD (the end day is not included), without --incremental'); process.exit(2); }
+  for (let a = m[1]; a < m[2];) {
+    const [y, mo] = a.split('-').map(Number), next = new Date(Date.UTC(y, mo, 1)).toISOString().slice(0, 10);
+    const b = next < m[2] ? next : m[2];
+    searches.push({ surface: 'search', since: a, until: b, url: `https://x.com/search?q=${encodeURIComponent(`from:${handle} since:${a} until:${b}`)}&src=typed_query&f=live` });
+    a = b;
+  }
+}
 const untilBlocked = !!args['until-blocked'];
 const maxPosts = Number(args.max || (untilBlocked ? Infinity : cap.max_posts || 1500));
 const maxMinutes = Number(args['max-minutes'] || (untilBlocked ? 1440 : cap.max_minutes || 45));
@@ -107,7 +122,7 @@ const NET_MAX = Math.max(400, Math.ceil(maxPosts / 10));
 // such a page did not end: X failed to serve the next page (seen 2026-11-27: DependencyError on UserOriginalsTimeline).
 let timelineError = null;
 let http429 = false; // X's own rate-limit answer to a profile timeline request
-const TIMELINE_OP = /^User[A-Za-z]*(Tweets|Timeline|Replies|Media)$/;
+const TIMELINE_OP = /^(User[A-Za-z]*(Tweets|Timeline|Replies|Media)|SearchTimeline)$/;
 page.on('response', async r => {
   try {
     const u = new URL(r.url());
@@ -161,13 +176,14 @@ try {
   const deadline = Date.now() + maxMinutes * 60000;
   let seq = 0;
   let budgetSpent = false;
-  for (const surface of surfaces) {
+  for (const job of searches.length ? searches : surfaces.map(surface => ({ surface }))) {
+    const { surface } = job;
     if (budgetSpent) break;
     const first = manifest.surfaces.find(s => s.surface === 'posts');
     if (untilBlocked && first && !['reached_since', 'end_of_timeline'].includes(first.stop_reason)) { log(`${surface} not read: posts stopped at ${first.stop_reason}`); break; }
-    const url = SURFACE_URL[surface](handle);
-    const from = surfaceSince(surface);
-    const rec = { surface, url, since: from, steps: 0, new_posts: 0, stop_reason: '' };
+    const url = job.url || SURFACE_URL[surface](handle);
+    const from = job.since || surfaceSince(surface);
+    const rec = { surface, url, since: from, ...(job.until ? { until: job.until } : {}), steps: 0, new_posts: 0, stop_reason: '' };
     manifest.surfaces.push(rec);
     log(`surface=${surface} ${url} since=${from}`);
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -240,7 +256,7 @@ try {
       if (rec.steps % 10 === 0) log(`  ${surface}: steps=${rec.steps} posts=${seen.size} oldest_own=${recentOwn.length ? recentOwn[recentOwn.length - 1].toISOString().slice(0, 10) : '-'}`);
       // Reading pace: one partial-viewport scroll, then a pause; a longer rest every 25 steps.
       await page.mouse.wheel(0, Math.round(jitter(900, 1300)));
-      await sleep(jitter(1800, 4200));
+      await sleep(jitter(1800, 4200) * (surface === 'search' ? 1.4 : 1));
       if (rec.steps % 25 === 0) await sleep(jitter(8000, 15000));
     }
     log(`  ${surface}: stop=${rec.stop_reason} steps=${rec.steps} new_posts=${rec.new_posts}`);

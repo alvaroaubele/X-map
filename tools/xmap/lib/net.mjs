@@ -132,8 +132,8 @@ export function enrich(raw, net) {
 // Ids of the account's own posts that X served as timeline entries (tweet_results, never quoted or reposted
 // posts) in one run's stored profile-timeline responses. Shows how far back the timeline was actually served,
 // independently of how far the page rendered before the run stopped.
-// `surface` narrows it to one profile tab; by default both the posts and the replies tab count.
-const TAB_FILES = { posts: /-User(Originals\w*|Tweets(?!AndReplies)\w*)\.json\.gz$/, replies: /-User(Replies\w*|TweetsAndReplies\w*)\.json\.gz$/ };
+// `surface` narrows it to one profile tab; by default the posts tab, the replies tab and searches count.
+const TAB_FILES = { posts: /-User(Originals\w*|Tweets(?!AndReplies)\w*)\.json\.gz$/, replies: /-User(Replies\w*|TweetsAndReplies\w*)\.json\.gz$/, search: /-SearchTimeline\.json\.gz$/ };
 export function timelineOwnIds(runDir, handle, surface) {
   const tabs = surface ? [TAB_FILES[surface]] : Object.values(TAB_FILES);
   const ids = []; const h = handle.toLowerCase();

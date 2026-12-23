@@ -61,12 +61,21 @@ export function runInterval(runDir, handle, surface = 'posts') {
   return { run_id: man.run_id, stop, lo, hi };
 }
 
+// Each month a search run read to its end covers that month on both tabs: from:<handle> returns posts and replies.
+export function searchIntervals(runDir) {
+  const man = readJson(path.join(runDir, 'run.json'), null);
+  if (!man || man.auth !== 'session') return [];
+  return (man.surfaces || []).filter(s => s.surface === 'search' && s.stop_reason === 'end_of_timeline')
+    .map(s => ({ run_id: `${man.run_id}:${s.since}`, stop: s.stop_reason, lo: Date.parse(s.since + 'T00:00:00Z'), hi: Date.parse(s.until + 'T00:00:00Z') }));
+}
+
 export function coverage(handle, surface = 'posts') {
   const dir = accountDir(handle);
   const acct = readJson(path.join(dir, 'account.json'), {}) || {};
   const rawRoot = path.join(dir, 'raw');
   const runIds = fs.existsSync(rawRoot) ? fs.readdirSync(rawRoot).sort() : [];
   const intervals = runIds.map(r => runInterval(path.join(rawRoot, r), handle, surface)).filter(Boolean);
+  if (intervals.length) intervals.push(...runIds.flatMap(r => searchIntervals(path.join(rawRoot, r))));
   const startStr = windowStart(acct, runIds[runIds.length - 1], surface);
   if (!intervals.length) return { window_start: startStr, runs: 0, through: null, latest_run_start: null, contiguous: false, gap: null };
   let reach = startStr ? Date.parse(startStr + 'T00:00:00Z') : Math.min(...intervals.map(i => i.lo));

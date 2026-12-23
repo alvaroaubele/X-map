@@ -95,7 +95,7 @@ export async function normalize(handle) {
     if (api || man.profile) profile = { ...(api || { ...man.profile, source: 'dom' }), captured_at: (man.profile && man.profile.captured_at) || man.ended_at || null, run_id: r };
     for (const row of rowsByRun[i]) {
       const raw = enrich(fresh.get(`${row.run_id}|${row.seq}`) || row, net);
-      if (raw.surface === 'replies' && raw.handle.toLowerCase() !== handle.toLowerCase()) { shown.set(raw.id, raw); continue; }
+      if (/^(replies|search)$/.test(raw.surface) && raw.handle.toLowerCase() !== handle.toLowerCase()) { shown.set(raw.id, raw); continue; }
       const p = toPost(raw, handle); const prev = byId.get(p.id);
       if (!prev) { byId.set(p.id, p); continue; }
       // Later observations win for mutable fields; a full text never gets replaced by a truncated one.

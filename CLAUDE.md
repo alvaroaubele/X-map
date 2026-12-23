@@ -92,7 +92,8 @@ The map is the deliverable the operator reads instead of scrolling the account.
 ## Capture conduct
 
 - The session belongs to the operator and the work is read-only. All browsing goes through
-  `bin/xmap capture`, which opens only profile surfaces and post pages. Nothing posts, likes, follows,
+  `bin/xmap capture`, which opens only profile surfaces and post pages, and, for an account whose `account.json` has
+  `capture.search_confirmed` (the operator's yes), searches for that account's own posts (`--search`). Nothing posts, likes, follows,
   messages, or opens notifications, messages or settings.
 - One capture runs at a time, accounts in sequence, because they share one session and one reading pace.
 - Reads are budgeted. X rate-limits the operator's session by posts served, across all accounts (run 1 was

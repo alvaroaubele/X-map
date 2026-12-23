@@ -3,7 +3,7 @@
   "added": "2026-12-22",
   "gate": {
     "confirmed": "2026-12-22",
-    "note": "Operator, 2026-12-22: \"Let's go up to Jan-2024, no replies (yet).\" The other drafted settings (relevance rule, endorsement clause, amplification) were offered as staying unless changed, and no change was asked for. Operator, later on 2026-12-22: \"complete de profile in one run. If you finish the post and there is still no block from X, then continue with the replies\"."
+    "note": "Operator, 2026-12-22: \"Let's go up to Jan-2024, no replies (yet).\" The other drafted settings (relevance rule, endorsement clause, amplification) were offered as staying unless changed, and no change was asked for. Operator, later on 2026-12-22: \"complete de profile in one run. If you finish the post and there is still no block from X, then continue with the replies\". Operator, 2026-12-23: chose \"Allow search, this account\" for the months the profile page fails to reach."
   },
   "capture": {
     "since": "2024-01-01",
@@ -11,6 +11,7 @@
       "posts",
       "replies"
     ],
+    "search_confirmed": "2026-12-23",
     "max_posts": 5900,
     "max_minutes": 300,
     "max_permalinks": 0,
