@@ -97,6 +97,24 @@ export function coverage(handle, surface = 'posts') {
   };
 }
 
+// The stretches of [from, latest run] that no stored run or finished search query read, oldest first, as whole UTC days
+// (`until` is not included): what a --search A..B backfill still has to read. Unlike coverage(), which stops at the
+// first hole, it looks behind every hole, and `from` may lie before the window start account.json records.
+export function gaps(handle, surface = 'posts', from) {
+  const dir = accountDir(handle), rawRoot = path.join(dir, 'raw');
+  const runIds = fs.existsSync(rawRoot) ? fs.readdirSync(rawRoot).sort() : [];
+  const start = from || windowStart(readJson(path.join(dir, 'account.json'), {}), runIds[runIds.length - 1], surface);
+  const intervals = runIds.map(r => path.join(rawRoot, r)).flatMap(d => [runInterval(d, handle, surface), ...searchIntervals(d, surface)]).filter(Boolean);
+  const out = [];
+  if (!start) return out;
+  let reach = Date.parse(start + 'T00:00:00Z');
+  for (const iv of intervals.sort((a, b) => a.lo - b.lo || a.hi - b.hi)) {
+    if (iv.lo > reach) out.push({ since: day(reach), until: day(Math.ceil(iv.lo / DAY) * DAY) });
+    if (iv.hi > reach) reach = iv.hi;
+  }
+  return out;
+}
+
 // The --since an incremental capture uses: one day before the end of the contiguous stretch, so the run overlaps what
 // is stored and its reached_since stop joins the chain. With no contiguous stretch it is the window start: a full read.
 export function incrementalSince(cov) {

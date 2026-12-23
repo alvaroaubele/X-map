@@ -136,6 +136,13 @@ Once an account's map is merged, two scheduled jobs keep it current (operator's 
 - Between weekly refreshes the map lags the data; `validate --data` reports it as `map.lag`, and the map's
   Coverage section states the window it was written against.
 
+### Filling an older hole in batches
+
+For history the tabs do not reach (J7), on an account with `capture.search_confirmed`:
+[prompts/replies-backfill.md](../prompts/replies-backfill.md). One batch a day, after the daily refresh:
+`bin/xmap gaps <handle> replies <window start>` gives the range, `capture --search A..B --replies-only --max 2000`
+reads it newest first, and `capture.replies_since` moves back as the hole closes.
+
 ## 10. Optional: derived analyses
 
 Run 1 added a trade ledger and an IBKR price backtest after the map (PR #6,

@@ -8,6 +8,7 @@
 #   bin/xmap run       <handle> [capture flags]   capture + normalize + stats + validate --data
 #                      (--incremental: read only what the stored runs have not; the daily refresh)
 #   bin/xmap coverage  <handle>                   the stretch the stored runs read, any gap, the next incremental since
+#   bin/xmap gaps      <handle> [surface] [from]  the day ranges no stored run read (for capture --search), oldest first
 #   bin/xmap start     <handle> [capture flags]   capture, detached from this shell (survives the 2-hour command limit)
 #   bin/xmap status                               is a detached capture running; its last log lines and exit code
 #   bin/xmap budget                               posts read by the session in the last 24 hours vs the daily budget
@@ -55,6 +56,7 @@ case "$cmd" in
   triage)    node "$root/tools/xmap/triage.mjs" "$@" ;;
   validate)  node "$root/tools/xmap/validate.mjs" "$@" ;;
   coverage)  node --input-type=module -e 'const { coverage, incrementalSince } = await import(process.argv[1]); const c = coverage(process.argv[2].replace(/^@/, "")); console.log(JSON.stringify({ ...c, incremental_since: incrementalSince(c) }, null, 2));' "$root/tools/xmap/lib/coverage.mjs" "${1:?usage: bin/xmap coverage <handle>}" ;;
+  gaps)      node --input-type=module -e 'const { gaps } = await import(process.argv[1]); const g = gaps(process.argv[2].replace(/^@/, ""), process.argv[3] || "posts", process.argv[4]); console.log(g.map(x => `${x.since}..${x.until}`).join("\n") || "none");' "$root/tools/xmap/lib/coverage.mjs" "${1:?usage: bin/xmap gaps <handle> [surface] [from]}" "${@:2}" ;;
   run)
     handle="${1:?usage: bin/xmap run <handle>}"
     extra=(); for a in "$@"; do [ "$a" = "--allow-logged-out" ] && extra+=("$a"); done
