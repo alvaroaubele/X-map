@@ -61,11 +61,13 @@ export function runInterval(runDir, handle, surface = 'posts') {
   return { run_id: man.run_id, stop, lo, hi };
 }
 
-// Each month a search run read to its end covers that month on both tabs: from:<handle> returns posts and replies.
+// Each stretch a search query read to its end counts as read on both tabs: from:<handle> returns posts and replies.
+// Search ends silently after about 750 rows, so a query that long did not reach its end; a filtered query does
+// not count. Search is not exhaustive: it returned 95% of the posts already stored for June 2024 (LESSONS J9).
 export function searchIntervals(runDir) {
   const man = readJson(path.join(runDir, 'run.json'), null);
   if (!man || man.auth !== 'session') return [];
-  return (man.surfaces || []).filter(s => s.surface === 'search' && s.stop_reason === 'end_of_timeline')
+  return (man.surfaces || []).filter(s => s.surface === 'search' && s.stop_reason === 'end_of_timeline' && !/filter:|filter%3A/.test(s.url) && s.new_posts < 600)
     .map(s => ({ run_id: `${man.run_id}:${s.since}`, stop: s.stop_reason, lo: Date.parse(s.since + 'T00:00:00Z'), hi: Date.parse(s.until + 'T00:00:00Z') }));
 }
 

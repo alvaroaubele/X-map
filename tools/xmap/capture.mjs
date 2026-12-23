@@ -43,20 +43,23 @@ if (args.incremental) {
   console.log(`incremental: stored runs read ${cov.window_start}..${cov.through}${cov.contiguous ? '' : ' (then a gap)'}; reading back to ${incremental.since}`);
 }
 const sinceStr = (incremental && incremental.since) || args.since || cap.since || new Date(Date.now() - (cap.since_days ?? 90) * 864e5).toISOString().slice(0, 10);
-// --search A..B reads the account's own posts and replies of that stretch from X's search page, one month per query,
+// --search A..B reads the account's own posts and replies of that stretch from X's search page, a few days per query,
 // instead of the profile tabs: the way into history the tabs do not reach (LESSONS J7). The operator allows it per
 // account (capture.search_confirmed); the query is always from:<handle> with a since and an until.
-const searches = [];
+const searches = [], SEARCH_DAYS = 5;
 if (args.search) {
   if (!cap.search_confirmed) { console.error(`gate_missing: accounts/${handle.toLowerCase()}/account.json has no capture.search_confirmed. The operator allows the search page per account.`); process.exit(2); }
   const m = String(args.search).match(/^(\d{4}-\d\d-\d\d)\.\.(\d{4}-\d\d-\d\d)$/);
   if (!m || m[1] >= m[2] || incremental) { console.error('--search takes YYYY-MM-DD..YYYY-MM-DD (the end day is not included), without --incremental'); process.exit(2); }
+  // Search ends without an error after about 750 rows (abudbakri 20261223T020008Z: June 2024 stopped at the 7th), so a
+  // query covers SEARCH_DAYS only.
   for (let a = m[1]; a < m[2];) {
-    const [y, mo] = a.split('-').map(Number), next = new Date(Date.UTC(y, mo, 1)).toISOString().slice(0, 10);
+    const next = new Date(Date.parse(a + 'T00:00:00Z') + SEARCH_DAYS * 864e5).toISOString().slice(0, 10);
     const b = next < m[2] ? next : m[2];
     searches.push({ surface: 'search', since: a, until: b, url: `https://x.com/search?q=${encodeURIComponent(`from:${handle} since:${a} until:${b}`)}&src=typed_query&f=live` });
     a = b;
   }
+  searches.reverse(); // newest first, like the tabs
 }
 const untilBlocked = !!args['until-blocked'];
 const maxPosts = Number(args.max || (untilBlocked ? Infinity : cap.max_posts || 1500));
@@ -247,6 +250,7 @@ try {
         stale = 0;
         continue;
       }
+      if (surface === 'search' && !timelineError && stale >= 6 && here.size >= 600) { rec.stop_reason = 'search_cap'; break; }
       if (stale >= 6) {
         rec.stop_reason = s.signals.signin_wall ? 'signin_wall' : openError || timelineError ? 'server_error' : s.signals.error ? 'page_error' : 'end_of_timeline';
         const e = openError || timelineError;
