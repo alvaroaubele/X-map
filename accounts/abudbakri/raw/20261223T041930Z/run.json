@@ -1,0 +1,31 @@
+{
+  "run_id": "20261223T041930Z",
+  "handle": "abudbakri",
+  "tool_version": "1.5.0",
+  "started_at": "2026-12-23T04:19:30.484Z",
+  "ended_at": "2026-12-23T04:23:49.431Z",
+  "auth": "session",
+  "browser": "chromium 159.0.8154.112 headed",
+  "since": "2024-01-01",
+  "max_posts": null,
+  "incremental": null,
+  "until_blocked": true,
+  "read_budget_left_at_start": null,
+  "surfaces": [
+    {
+      "surface": "search",
+      "url": "https://x.com/search?q=from%3Aabudbakri%20since%3A2024-01-30%20until%3A2024-02-04&src=typed_query&f=live",
+      "since": "2024-01-30",
+      "until": "2024-02-04",
+      "steps": 54,
+      "new_posts": 145,
+      "stop_reason": "end_of_timeline"
+    }
+  ],
+  "posts_captured": 145,
+  "reads": 145,
+  "profile": null,
+  "status": "ok",
+  "stop_detail": "",
+  "net_responses": 9
+}
