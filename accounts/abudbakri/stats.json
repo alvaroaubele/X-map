@@ -1,10 +1,10 @@
 {
   "handle": "abudbakri",
-  "posts_total": 2914,
-  "own_total": 2914,
+  "posts_total": 3855,
+  "own_total": 3855,
   "window": {
-    "oldest": "2024-12-28T14:48:15.302Z",
-    "newest": "2026-12-22T18:02:44.172Z"
+    "oldest": "2024-06-01T15:57:40.423Z",
+    "newest": "2026-12-22T18:03:21.744Z"
   },
   "runs": [
     {
@@ -26,18 +26,44 @@
       "stops": [
         "posts:server_error"
       ]
+    },
+    {
+      "run_id": "20261222T223739Z",
+      "status": "ok",
+      "auth": "session",
+      "posts_captured": 3758,
+      "since": "2024-01-01",
+      "stops": [
+        "posts:server_error"
+      ]
+    },
+    {
+      "run_id": "20261223T000951Z",
+      "status": "ok",
+      "auth": "session",
+      "posts_captured": 201,
+      "since": "2024-01-01",
+      "stops": [
+        "replies:server_error"
+      ]
     }
   ],
-  "latest_run": "20261222T202558Z",
+  "latest_run": "20261223T000951Z",
   "latest_auth": "session",
   "by_kind": {
-    "post": 885,
-    "quote": 1527,
-    "reply": 502
+    "post": 1166,
+    "quote": 1981,
+    "reply": 708
   },
   "by_month": {
     "2022-10": 1,
-    "2024-12": 10,
+    "2024-06": 207,
+    "2024-07": 160,
+    "2024-08": 110,
+    "2024-09": 92,
+    "2024-10": 126,
+    "2024-11": 67,
+    "2024-12": 92,
     "2025-01": 181,
     "2025-02": 139,
     "2025-03": 154,
@@ -61,55 +87,67 @@
     "2026-09": 123,
     "2026-10": 110,
     "2026-11": 183,
-    "2026-12": 79
+    "2026-12": 176
   },
   "by_hour_utc": {
     "10": 1,
-    "11": 9,
-    "12": 32,
-    "13": 138,
-    "14": 221,
-    "15": 251,
-    "16": 252,
-    "17": 247,
-    "18": 247,
-    "19": 215,
-    "20": 179,
-    "21": 177,
-    "22": 176,
-    "23": 165,
-    "00": 156,
-    "01": 150,
-    "02": 122,
-    "03": 87,
-    "04": 38,
-    "05": 24,
-    "06": 11,
-    "07": 5,
+    "11": 11,
+    "12": 46,
+    "13": 186,
+    "14": 293,
+    "15": 335,
+    "16": 350,
+    "17": 345,
+    "18": 338,
+    "19": 279,
+    "20": 232,
+    "21": 227,
+    "22": 225,
+    "23": 210,
+    "00": 190,
+    "01": 212,
+    "02": 159,
+    "03": 110,
+    "04": 45,
+    "05": 29,
+    "06": 14,
+    "07": 7,
     "08": 8,
     "09": 3
   },
   "truncated": 0,
   "engagement_median_own": {
-    "likes": 104,
-    "views": 15630,
+    "likes": 91,
+    "views": 14369,
     "reposts": 6
   },
   "top_mentions": [
     {
       "key": "hubermanlab",
+      "n": 17
+    },
+    {
+      "key": "drjackkruse",
+      "n": 12
+    },
+    {
+      "key": "gxzahealth",
       "n": 10
+    },
+    {
+      "key": "bryan_johnson",
+      "n": 8
     },
     {
       "key": "dralextatem",
       "n": 8
     },
     {
-      "key": "bryan_johnson",
-      "n": 7
+      "key": "grimhood",
+      "n": 8
     },
     {
-      "key": "drjackkruse",
+      "key": "grok",
       "n": 7
     },
     {
@@ -117,31 +155,47 @@
       "n": 6
     },
     {
+      "key": "farbood",
+      "n": 6
+    },
+    {
       "key": "getchroma",
       "n": 6
     },
     {
-      "key": "gxzahealth",
-      "n": 6
+      "key": "anabology",
+      "n": 5
+    },
+    {
+      "key": "bowtiedum",
+      "n": 5
     },
     {
       "key": "enhanced_games",
       "n": 5
     },
     {
-      "key": "farbood",
+      "key": "pgc1a_rb",
       "n": 5
     },
     {
-      "key": "grok",
+      "key": "robertkennedyjr",
       "n": 5
-    },
-    {
-      "key": "anabology",
-      "n": 4
     },
     {
       "key": "berbarianwizard",
+      "n": 4
+    },
+    {
+      "key": "denis_protocol",
+      "n": 4
+    },
+    {
+      "key": "drmikehart",
+      "n": 4
+    },
+    {
+      "key": "paulsaladinomd",
       "n": 4
     },
     {
@@ -157,10 +211,6 @@
       "n": 4
     },
     {
-      "key": "drmikehart",
-      "n": 3
-    },
-    {
       "key": "femalelongevity",
       "n": 3
     },
@@ -169,45 +219,109 @@
       "n": 3
     },
     {
-      "key": "patterdude",
+      "key": "noahryanco",
       "n": 3
-    },
-    {
-      "key": "paulsaladinomd",
-      "n": 3
-    },
-    {
-      "key": "pgc1a_rb",
-      "n": 3
-    },
-    {
-      "key": "uhc",
-      "n": 3
-    },
-    {
-      "key": "alexfeinberg",
-      "n": 2
-    },
-    {
-      "key": "bio_available_",
-      "n": 2
-    },
-    {
-      "key": "cuffsthelegend",
-      "n": 2
     }
   ],
   "top_reply_targets": [
     {
       "key": "abudbakri",
-      "n": 500
+      "n": 608
     },
     {
       "key": "dralextatem",
-      "n": 1
+      "n": 4
+    },
+    {
+      "key": "aja_cortes",
+      "n": 3
+    },
+    {
+      "key": "berbarianwizard",
+      "n": 3
+    },
+    {
+      "key": "bhavanchand",
+      "n": 3
     },
     {
       "key": "hubermanlab",
+      "n": 3
+    },
+    {
+      "key": "johnagriffth",
+      "n": 3
+    },
+    {
+      "key": "thesilverfoxleo",
+      "n": 3
+    },
+    {
+      "key": "coffeeblackmd",
+      "n": 2
+    },
+    {
+      "key": "drhalmdmba",
+      "n": 2
+    },
+    {
+      "key": "drmikehart",
+      "n": 2
+    },
+    {
+      "key": "elijahkrings",
+      "n": 2
+    },
+    {
+      "key": "jefftangx",
+      "n": 2
+    },
+    {
+      "key": "lawrenceelliots",
+      "n": 2
+    },
+    {
+      "key": "lowmegatron",
+      "n": 2
+    },
+    {
+      "key": "mazzeo",
+      "n": 2
+    },
+    {
+      "key": "pepmariner",
+      "n": 2
+    },
+    {
+      "key": "pgc1a_rb",
+      "n": 2
+    },
+    {
+      "key": "369god963",
+      "n": 1
+    },
+    {
+      "key": "_tomhoward",
+      "n": 1
+    },
+    {
+      "key": "aakashgupta",
+      "n": 1
+    },
+    {
+      "key": "advancedforged",
+      "n": 1
+    },
+    {
+      "key": "antidoc",
+      "n": 1
+    },
+    {
+      "key": "arjunkhemani",
+      "n": 1
+    },
+    {
+      "key": "bioinvestor24",
       "n": 1
     }
   ],
@@ -215,50 +329,70 @@
   "top_quoted_authors": [
     {
       "key": "abudbakri",
-      "n": 447
+      "n": 535
     },
     {
       "key": "aja_cortes",
-      "n": 26
+      "n": 45
     },
     {
       "key": "hubermanlab",
-      "n": 24
+      "n": 36
     },
     {
       "key": "rogerseheult",
-      "n": 24
+      "n": 29
+    },
+    {
+      "key": "cernovich",
+      "n": 22
     },
     {
       "key": "caloriesproper2",
       "n": 18
     },
     {
+      "key": "zaidkdahhaj",
+      "n": 18
+    },
+    {
+      "key": "bowtiedphys",
+      "n": 14
+    },
+    {
       "key": "erictopol",
       "n": 14
+    },
+    {
+      "key": "pgc1a_rb",
+      "n": 14
+    },
+    {
+      "key": "bowtiedum",
+      "n": 13
+    },
+    {
+      "key": "coffeeblackmd",
+      "n": 13
+    },
+    {
+      "key": "thenobsdentist",
+      "n": 13
+    },
+    {
+      "key": "bluelightdiet",
+      "n": 12
     },
     {
       "key": "dralextatem",
       "n": 12
     },
     {
+      "key": "photobiogenesis",
+      "n": 11
+    },
+    {
       "key": "bioreg_",
-      "n": 10
-    },
-    {
-      "key": "bowtiedum",
-      "n": 10
-    },
-    {
-      "key": "pgc1a_rb",
-      "n": 10
-    },
-    {
-      "key": "thenobsdentist",
-      "n": 10
-    },
-    {
-      "key": "zaidkdahhaj",
       "n": 10
     },
     {
@@ -266,7 +400,15 @@
       "n": 9
     },
     {
-      "key": "bluelightdiet",
+      "key": "bioavailablend",
+      "n": 9
+    },
+    {
+      "key": "bryan_johnson",
+      "n": 9
+    },
+    {
+      "key": "drmikehart",
       "n": 9
     },
     {
@@ -278,40 +420,12 @@
       "n": 9
     },
     {
-      "key": "ntfabiano",
+      "key": "coachdango",
       "n": 8
-    },
-    {
-      "key": "zedzies",
-      "n": 8
-    },
-    {
-      "key": "berbarianwizard",
-      "n": 7
-    },
-    {
-      "key": "bryan_johnson",
-      "n": 7
-    },
-    {
-      "key": "coffeeblackmd",
-      "n": 7
     },
     {
       "key": "cremieuxrecueil",
-      "n": 7
-    },
-    {
-      "key": "agingdoc1",
-      "n": 6
-    },
-    {
-      "key": "bioavailablend",
-      "n": 6
-    },
-    {
-      "key": "bowtiedphys",
-      "n": 6
+      "n": 8
     }
   ],
   "top_domains": [
@@ -329,26 +443,34 @@
     },
     {
       "key": "pmc.ncbi.nlm.nih.gov",
-      "n": 8
+      "n": 10
     },
     {
       "key": "sciencedirect.com",
-      "n": 8
+      "n": 9
     },
     {
       "key": "youtu.be",
-      "n": 6
+      "n": 7
     },
     {
       "key": "pubmed.ncbi.nlm.nih.gov",
+      "n": 6
+    },
+    {
+      "key": "ncbi.nlm.nih.gov",
       "n": 5
     },
     {
-      "key": "frontiersin.org",
-      "n": 2
+      "key": "hubermanlab.com",
+      "n": 4
     },
     {
-      "key": "hubermanlab.com",
+      "key": "mdpi.com",
+      "n": 3
+    },
+    {
+      "key": "frontiersin.org",
       "n": 2
     },
     {
@@ -366,6 +488,14 @@
     {
       "key": "scientificamerican.com",
       "n": 2
+    },
+    {
+      "key": "youtube.com",
+      "n": 2
+    },
+    {
+      "key": "abud.substack.com",
+      "n": 1
     },
     {
       "key": "abudbakri.gumroad.com",
@@ -392,27 +522,11 @@
       "n": 1
     },
     {
+      "key": "bodyguardz.com",
+      "n": 1
+    },
+    {
       "key": "calibrate.app",
-      "n": 1
-    },
-    {
-      "key": "cambridge.org",
-      "n": 1
-    },
-    {
-      "key": "cbp.gov",
-      "n": 1
-    },
-    {
-      "key": "cbsnews.com",
-      "n": 1
-    },
-    {
-      "key": "clinicaltrials.gov",
-      "n": 1
-    },
-    {
-      "key": "economist.com",
       "n": 1
     }
   ],
@@ -421,13 +535,19 @@
   "top_by_likes": [
     {
       "id": "1933338061569732721",
-      "likes": 11904,
+      "likes": 11903,
       "kind": "post",
       "created_at": "2025-06-13T01:38:08.219Z"
     },
     {
+      "id": "1872677163054620739",
+      "likes": 8515,
+      "kind": "quote",
+      "created_at": "2024-12-27T16:13:22.988Z"
+    },
+    {
       "id": "1889031895784325523",
-      "likes": 7012,
+      "likes": 7011,
       "kind": "post",
       "created_at": "2025-02-10T19:21:15.127Z"
     },
@@ -442,6 +562,12 @@
       "likes": 3593,
       "kind": "post",
       "created_at": "2025-10-09T16:58:12.040Z"
+    },
+    {
+      "id": "1825927539107496332",
+      "likes": 3592,
+      "kind": "post",
+      "created_at": "2024-08-20T16:07:04.073Z"
     },
     {
       "id": "1982140015628214297",
@@ -493,7 +619,7 @@
     },
     {
       "id": "2079719554356515323",
-      "likes": 2174,
+      "likes": 2171,
       "kind": "post",
       "created_at": "2026-07-22T00:05:55.736Z"
     },
@@ -526,54 +652,54 @@
       "likes": 1856,
       "kind": "post",
       "created_at": "2022-10-24T19:47:56.796Z"
-    },
-    {
-      "id": "2008339048327234036",
-      "likes": 1745,
-      "kind": "post",
-      "created_at": "2026-01-06T00:45:16.913Z"
-    },
-    {
-      "id": "2095603343074967938",
-      "likes": 1728,
-      "kind": "post",
-      "created_at": "2026-09-03T20:02:26.073Z"
     }
   ],
   "top_by_views": [
     {
       "id": "1889031895784325523",
-      "views": 939060,
+      "views": 939064,
       "kind": "post",
       "created_at": "2025-02-10T19:21:15.127Z"
     },
     {
       "id": "1877129252786651517",
-      "views": 752630,
+      "views": 752633,
       "kind": "quote",
       "created_at": "2025-01-08T23:04:23.896Z"
     },
     {
+      "id": "1821984036828672014",
+      "views": 741758,
+      "kind": "post",
+      "created_at": "2024-08-09T18:56:59.863Z"
+    },
+    {
       "id": "1898108505107972375",
-      "views": 691720,
+      "views": 691721,
       "kind": "post",
       "created_at": "2025-03-07T20:28:27.425Z"
     },
     {
+      "id": "1863239108585492780",
+      "views": 665255,
+      "kind": "post",
+      "created_at": "2024-12-01T15:09:55.452Z"
+    },
+    {
       "id": "1891980786217193541",
-      "views": 623821,
+      "views": 623823,
       "kind": "post",
       "created_at": "2025-02-18T22:39:05.394Z"
     },
     {
       "id": "1982140015628214297",
-      "views": 605746,
+      "views": 605747,
       "kind": "quote",
       "created_at": "2025-10-25T17:39:40.763Z"
     },
     {
       "id": "1933338061569732721",
-      "views": 546618,
+      "views": 546620,
       "kind": "post",
       "created_at": "2025-06-13T01:38:08.219Z"
     },
@@ -585,13 +711,13 @@
     },
     {
       "id": "2073848467060076690",
-      "views": 507818,
+      "views": 507821,
       "kind": "quote",
       "created_at": "2026-07-05T19:16:19.445Z"
     },
     {
       "id": "2038341662578282503",
-      "views": 507153,
+      "views": 507155,
       "kind": "quote",
       "created_at": "2026-03-29T19:44:57.572Z"
     },
@@ -603,63 +729,51 @@
     },
     {
       "id": "2014499266954490128",
-      "views": 458516,
+      "views": 458517,
       "kind": "quote",
       "created_at": "2026-01-23T00:43:47.485Z"
     },
     {
+      "id": "1871214888506495402",
+      "views": 456613,
+      "kind": "post",
+      "created_at": "2024-12-23T15:22:49.568Z"
+    },
+    {
       "id": "2010357884052242690",
-      "views": 448069,
+      "views": 448071,
       "kind": "quote",
       "created_at": "2026-01-11T14:27:24.858Z"
     },
     {
+      "id": "1825927539107496332",
+      "views": 444019,
+      "kind": "post",
+      "created_at": "2024-08-20T16:07:04.073Z"
+    },
+    {
       "id": "1902122016301576392",
-      "views": 429388,
+      "views": 429390,
       "kind": "quote",
       "created_at": "2025-03-18T22:16:43.061Z"
     },
     {
       "id": "1898391290351640720",
-      "views": 391124,
+      "views": 391127,
       "kind": "post",
       "created_at": "2025-03-08T15:12:08.681Z"
     },
     {
       "id": "1977396408865947747",
-      "views": 384477,
+      "views": 384481,
       "kind": "post",
       "created_at": "2025-10-12T15:30:16.779Z"
     },
     {
-      "id": "2079719554356515323",
-      "views": 383808,
+      "id": "1807955956795576399",
+      "views": 384021,
       "kind": "post",
-      "created_at": "2026-07-22T00:05:55.736Z"
-    },
-    {
-      "id": "1875688546675409251",
-      "views": 380804,
-      "kind": "post",
-      "created_at": "2025-01-04T23:39:32.792Z"
-    },
-    {
-      "id": "2035080019039678603",
-      "views": 374306,
-      "kind": "post",
-      "created_at": "2026-03-20T19:44:21.154Z"
-    },
-    {
-      "id": "1901627349096857976",
-      "views": 336775,
-      "kind": "post",
-      "created_at": "2025-03-17T13:31:05.209Z"
-    },
-    {
-      "id": "2079717547402997902",
-      "views": 324252,
-      "kind": "post",
-      "created_at": "2026-07-21T23:57:57.241Z"
+      "created_at": "2024-07-02T01:54:24.954Z"
     }
   ]
 }

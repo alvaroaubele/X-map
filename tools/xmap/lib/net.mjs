@@ -132,7 +132,10 @@ export function enrich(raw, net) {
 // Ids of the account's own posts that X served as timeline entries (tweet_results, never quoted or reposted
 // posts) in one run's stored profile-timeline responses. Shows how far back the timeline was actually served,
 // independently of how far the page rendered before the run stopped.
-export function timelineOwnIds(runDir, handle) {
+// `surface` narrows it to one profile tab; by default both the posts and the replies tab count.
+const TAB_FILES = { posts: /-User(Originals\w*|Tweets(?!AndReplies)\w*)\.json\.gz$/, replies: /-User(Replies\w*|TweetsAndReplies\w*)\.json\.gz$/ };
+export function timelineOwnIds(runDir, handle, surface) {
+  const tabs = surface ? [TAB_FILES[surface]] : Object.values(TAB_FILES);
   const ids = []; const h = handle.toLowerCase();
   const walk = o => {
     if (Array.isArray(o)) { o.forEach(walk); return; }
@@ -147,7 +150,7 @@ export function timelineOwnIds(runDir, handle) {
   };
   const net = path.join(runDir, 'net');
   if (!fs.existsSync(net)) return ids;
-  for (const f of fs.readdirSync(net).filter(f => /User(Originals|Tweets\w*)Timeline|UserTweets\w*\.json\.gz$/.test(f)).sort()) {
+  for (const f of fs.readdirSync(net).filter(f => tabs.some(re => re.test(f))).sort()) {
     try { walk(JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(net, f))).toString('utf8'))); } catch { /* not JSON: skip */ }
   }
   return ids;
@@ -155,12 +158,14 @@ export function timelineOwnIds(runDir, handle) {
 
 // How a run's surface really stopped. capture up to 1.2.0 cleared the timeline error when it tried to recover, so a
 // run whose last timeline response was an error could be stored as end_of_timeline. run.json is immutable evidence;
-// the stored responses decide: the posts surface did not end when the last page X answered carried errors.
+// the stored responses decide: a tab did not end when the last page X answered carried errors.
 export function stopReason(runDir, surf) {
   const stop = surf.stop_reason || '';
   const net = path.join(runDir, 'net');
-  if (stop !== 'end_of_timeline' || surf.surface !== 'posts' || !fs.existsSync(net)) return stop;
-  const last = fs.readdirSync(net).filter(f => /-(UserOriginalsTimeline|UserTweets)\.json\.gz$/.test(f)).sort().pop();
+  if (stop !== 'end_of_timeline' || !TAB_FILES[surf.surface] || !fs.existsSync(net)) return stop;
+  // 1.3.1 changed tab to recover, which reopened the timeline at the top, and then stored a standstill there as the end.
+  if (surf.retries && !('restarts' in surf)) return 'server_error';
+  const last = fs.readdirSync(net).filter(f => TAB_FILES[surf.surface].test(f)).sort().pop();
   if (!last) return stop;
   try {
     const j = JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(net, last))).toString('utf8'));

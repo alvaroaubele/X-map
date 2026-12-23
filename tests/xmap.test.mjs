@@ -535,6 +535,36 @@ test('coverage chains runs newest-first, ignores the pinned post, finds a gap, a
   fs.rmSync(dir, { recursive: true });
 });
 
+test('replies tab: the answered post is context, not a post; its window is judged on its own', async () => {
+  const { normalize } = await import('../tools/xmap/normalize.mjs');
+  const { coverage } = await import('../tools/xmap/lib/coverage.mjs');
+  const { EXTRACTOR_VERSION } = await import('../tools/xmap/lib/reparse.mjs').then(async m => ({ EXTRACTOR_VERSION: m.EXTRACTOR_VERSION || fs.readFileSync(path.join(here, '../tools/xmap/extract.js'), 'utf8').match(/EXTRACTOR_VERSION = '([^']+)'/)[1] }));
+  const h = 'reptest'; const dir = path.join(tmp, 'accounts', h);
+  const idAt = iso => ((BigInt(Date.parse(iso)) - 1288834974657n) << 22n).toString();
+  const [old, ask, ans, ask2, ans2] = ['2024-02-01T00:00:00Z', '2026-12-10T08:00:00Z', '2026-12-10T09:00:00Z', '2026-11-01T08:00:00Z', '2026-11-01T09:00:00Z'].map(idAt);
+  const run = '20261220T080000Z', rd = path.join(dir, 'raw', run);
+  fs.mkdirSync(path.join(rd, 'net'), { recursive: true });
+  const row = (seq, id, handle, text) => JSON.stringify({ run_id: run, surface: 'replies', seq, id, handle, name: handle, text, extractor_version: EXTRACTOR_VERSION, captured_at: '2026-12-20T08:00:00Z', context: '', links: [], media: [], replying_to: [], metrics_label: '', quoted: null });
+  // One conversation opens with the account's own post of 2024: depth is not measured from it.
+  fs.writeFileSync(path.join(rd, 'articles.jsonl.gz'), zlib.gzipSync([row(0, old, h, 'old own post'), row(1, ask, 'asker', 'Morning or night for magnesium?'), row(2, ans, h, 'Night'), row(3, ask2, 'other', 'With food?'), row(4, ans2, h, 'Yes')].join('\n')));
+  const tw = (id, sn, to, toSn) => ({ tweet_results: { result: { __typename: 'Tweet', rest_id: id, core: { user_results: { result: { core: { screen_name: sn } } } }, legacy: { in_reply_to_status_id_str: to, in_reply_to_screen_name: toSn } } } });
+  fs.writeFileSync(path.join(rd, 'net', '0001-UserRepliesTimeline.json.gz'), zlib.gzipSync(JSON.stringify({ data: [tw(old, h), tw(ask, 'asker'), tw(ans, h, ask, 'asker'), tw(ask2, 'other'), tw(ans2, h, ask2, 'other')] })));
+  fs.writeFileSync(path.join(rd, 'run.json'), JSON.stringify({ run_id: run, auth: 'session', status: 'ok', since: '2024-01-01', started_at: '2026-12-20T08:00:00Z', surfaces: [{ surface: 'replies', stop_reason: 'server_error' }] }));
+  const acct = replies_since => fs.writeFileSync(path.join(dir, 'account.json'), JSON.stringify({ handle: h, capture: { since: '2024-01-01', replies_since } }));
+  acct();
+  await normalize(h);
+  const posts = fs.readFileSync(path.join(dir, 'posts.jsonl'), 'utf8').trim().split('\n').map(l => JSON.parse(l));
+  assert.deepEqual(posts.map(p => [p.id, p.kind]), [[ans, 'reply'], [ans2, 'reply'], [old, 'post']]);
+  assert.deepEqual(posts[0].parent, { id: ask, handle: 'asker', text: 'Morning or night for magnesium?', url: `https://x.com/asker/status/${ask}` });
+  assert.equal(firstPass(posts[0]).decision, 'review'); // a one-word answer is judged with its question
+  assert.ok(!('parent' in posts[2]));
+  assert.equal(coverage(h).runs, 0); // no posts surface was read
+  assert.ok(!coverage(h, 'replies').contiguous);
+  acct('2026-12-15');
+  assert.ok(coverage(h, 'replies').contiguous);
+  fs.rmSync(dir, { recursive: true });
+});
+
 test('validate --data reports a map behind the data as map.lag, only for a map of an earlier state of this dataset', async () => {
   const dir = path.join(tmp, 'accounts', 'astridwilde');
   const md = fs.readFileSync(path.join(dir, 'map.md'), 'utf8');

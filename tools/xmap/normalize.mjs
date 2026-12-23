@@ -68,6 +68,17 @@ export function toPost(raw, handle) {
   };
 }
 
+// The post a reply answers, when it is another author's: without it "Yes, 5mg" says nothing. The replies tab shows
+// those posts as rows of their own; they are context, never posts of this dataset (and never reposts).
+const parentOf = (p, shown, net) => {
+  const id = p.in_reply_to_id;
+  if (p.kind !== 'reply' || !id) return null;
+  const row = shown.get(id), n = net.get(id);
+  const h = (row && row.handle) || (n && n.handle) || p.replying_to[0] || null;
+  if (!h || h.toLowerCase() === p.author.toLowerCase()) return null;
+  return { id, handle: h, text: row ? row.text : (n && n.full_text) || null, url: `https://x.com/${h}/status/${id}` };
+};
+
 export async function normalize(handle) {
   const dir = accountDir(handle);
   const rawRoot = path.join(dir, 'raw');
@@ -76,7 +87,7 @@ export async function normalize(handle) {
   const stale = rowsByRun.flat().filter(isStale);
   const fresh = new Map((await reparse(stale)).map(r => [`${r.run_id}|${r.seq}`, r]));
   const net = loadNet(runs.map(r => path.join(rawRoot, r)));
-  const byId = new Map(); let profile = null;
+  const byId = new Map(), shown = new Map(); let profile = null;
   for (const [i, r] of runs.entries()) {
     const man = readJson(path.join(rawRoot, r, 'run.json'));
     // The page's own user record is exact; the DOM header read is the fallback (and was wrong signed-in in 1.0.0).
@@ -84,6 +95,7 @@ export async function normalize(handle) {
     if (api || man.profile) profile = { ...(api || { ...man.profile, source: 'dom' }), captured_at: (man.profile && man.profile.captured_at) || man.ended_at || null, run_id: r };
     for (const row of rowsByRun[i]) {
       const raw = enrich(fresh.get(`${row.run_id}|${row.seq}`) || row, net);
+      if (raw.surface === 'replies' && raw.handle.toLowerCase() !== handle.toLowerCase()) { shown.set(raw.id, raw); continue; }
       const p = toPost(raw, handle); const prev = byId.get(p.id);
       if (!prev) { byId.set(p.id, p); continue; }
       // Later observations win for mutable fields; a full text never gets replaced by a truncated one.
@@ -96,7 +108,8 @@ export async function normalize(handle) {
       });
     }
   }
-  const posts = [...byId.values()].sort((a, b) => cmpIdDesc(a.id, b.id));
+  const posts = [...byId.values()].sort((a, b) => cmpIdDesc(a.id, b.id))
+    .map(p => { const parent = parentOf(p, shown, net); return parent ? { ...p, parent } : p; });
   writeJsonl(path.join(dir, 'posts.jsonl'), posts);
   if (profile) writeJson(path.join(dir, 'profile.json'), profile);
   return { handle, runs: runs.length, posts: posts.length, profile: !!profile, reparsed: stale.length, net_records: net.size, tool_version: TOOL_VERSION };

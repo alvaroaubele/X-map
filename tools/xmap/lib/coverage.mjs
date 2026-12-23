@@ -4,6 +4,7 @@
 // newer post can have been served) and lo is how deep it got. Runs chain when each one reaches back past the start of
 // the previous one. The dataset is contiguous when the chain starting at the window start reaches the latest run, and
 // an incremental capture only has to read back to where the chain ends.
+// The replies tab is a second timeline with its own depth, so it is chained on its own, against its own window start.
 import fs from 'node:fs';
 import path from 'node:path';
 import { accountDir, readJson, readJsonl, snowflakeDate } from './util.mjs';
@@ -15,40 +16,43 @@ const iso = ms => (Number.isFinite(ms) ? new Date(ms).toISOString() : null);
 const day = ms => new Date(ms).toISOString().slice(0, 10);
 
 // The window start the operator chose: capture.since, or capture.since_days counted back from the given run's date.
-export function windowStart(acct, runId) {
+// capture.replies_since replaces it for the replies tab, when that window starts later than the posts window.
+export function windowStart(acct, runId, surface = 'posts') {
   const cap = (acct && acct.capture) || {};
+  if (surface === 'replies' && cap.replies_since) return cap.replies_since;
   if (cap.since) return cap.since;
   if (runId && cap.since_days != null) return day(Date.parse(runId.replace(/^(\d{4})(\d\d)(\d\d)T.*/, '$1-$2-$3')) - cap.since_days * DAY);
   return null;
 }
 
-// One run's interval on the posts surface, or null for runs that read nothing as the operator's session.
+// One run's interval on one surface (posts by default), or null for runs that read nothing as the operator's session.
 //   reached_since    lo = the run's since
 //   end_of_timeline  lo = -Infinity (the account's first post)
 //   any other stop   lo = the deepest point read: the newest of the page's last 5 rows, or the oldest own post the
 //                    timeline API served (its pages are cursor-contiguous), whichever is older.
 // The pinned post is served first whatever the depth, so it is left out: it is the first row when that row is older
-// than the second.
-export function runInterval(runDir, handle) {
+// than the second. On the replies tab the depth comes from the page rows alone: that tab shows a conversation from
+// its older posts down, so the oldest own post served can be a year-old parent of yesterday's reply.
+export function runInterval(runDir, handle, surface = 'posts') {
   const man = readJson(path.join(runDir, 'run.json'), null);
   if (!man || man.auth !== 'session') return null;
-  const surf = (man.surfaces || []).find(s => s.surface === 'posts');
+  const surf = (man.surfaces || []).find(s => s.surface === surface);
   if (!surf) return null;
   const h = handle.toLowerCase();
   const file = ['articles.jsonl.gz', 'articles.jsonl'].map(f => path.join(runDir, f)).find(f => fs.existsSync(f));
   const seen = new Set();
   const rows = (file ? readJsonl(file) : [])
-    .filter(r => r.surface === 'posts' && (r.handle || '').toLowerCase() === h && t(r.id) != null)
+    .filter(r => r.surface === surface && (r.handle || '').toLowerCase() === h && t(r.id) != null)
     .sort((a, b) => a.seq - b.seq)
     .filter(r => !seen.has(r.id) && seen.add(r.id));
-  const pinned = rows.length >= 2 && t(rows[0].id) < t(rows[1].id) ? rows[0].id : null;
+  const pinned = surface === 'posts' && rows.length >= 2 && t(rows[0].id) < t(rows[1].id) ? rows[0].id : null;
   const stop = stopReason(runDir, surf);
   let lo;
-  if (stop === 'reached_since') lo = Date.parse(man.since + 'T00:00:00Z');
+  if (stop === 'reached_since') lo = Date.parse((surf.since || man.since) + 'T00:00:00Z');
   else if (stop === 'end_of_timeline') lo = -Infinity;
   else {
     const page = rows.filter(r => r.id !== pinned).slice(-5).map(r => t(r.id));
-    const api = timelineOwnIds(runDir, handle).filter(id => id !== pinned).map(t).filter(v => v != null);
+    const api = surface !== 'posts' ? [] : timelineOwnIds(runDir, handle, surface).filter(id => id !== pinned).map(t).filter(v => v != null);
     lo = Math.min(page.length ? Math.max(...page) : Infinity, api.length ? Math.min(...api) : Infinity);
     if (!Number.isFinite(lo)) return null;
   }
@@ -57,13 +61,13 @@ export function runInterval(runDir, handle) {
   return { run_id: man.run_id, stop, lo, hi };
 }
 
-export function coverage(handle) {
+export function coverage(handle, surface = 'posts') {
   const dir = accountDir(handle);
   const acct = readJson(path.join(dir, 'account.json'), {}) || {};
   const rawRoot = path.join(dir, 'raw');
   const runIds = fs.existsSync(rawRoot) ? fs.readdirSync(rawRoot).sort() : [];
-  const intervals = runIds.map(r => runInterval(path.join(rawRoot, r), handle)).filter(Boolean);
-  const startStr = windowStart(acct, runIds[runIds.length - 1]);
+  const intervals = runIds.map(r => runInterval(path.join(rawRoot, r), handle, surface)).filter(Boolean);
+  const startStr = windowStart(acct, runIds[runIds.length - 1], surface);
   if (!intervals.length) return { window_start: startStr, runs: 0, through: null, latest_run_start: null, contiguous: false, gap: null };
   let reach = startStr ? Date.parse(startStr + 'T00:00:00Z') : Math.min(...intervals.map(i => i.lo));
   const connected = [];

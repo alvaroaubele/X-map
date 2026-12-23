@@ -64,6 +64,7 @@ export function accountData(dir) {
     id: p.id, a: p.author, t: p.created_at.slice(0, 16), k: p.kind, x: cut(p.text, TEXT_CAP),
     l: p.metrics?.likes ?? null, v: p.metrics?.views ?? null, c: p.cashtags?.length ? p.cashtags : undefined,
     q: p.quoted ? { h: p.quoted.handle, x: cut(p.quoted.text, QUOTE_CAP) } : undefined,
+    r: p.parent ? { h: p.parent.handle, x: cut(p.parent.text || '', QUOTE_CAP) } : undefined,
     s: triage ? (kept(p) ? 1 : 0) : 1,
   });
   const explorer = posts.filter(kept).map(slim);
@@ -108,6 +109,7 @@ export function accountData(dir) {
     monthly, quarters, tickerGrid, explorer, topReach,
     network: {
       quoted: (stats.top_quoted_authors || []).filter(x => x.key !== handle).slice(0, 12),
+      answered: Object.values(posts.reduce((m, p) => { if (p.parent) { const k = p.parent.handle.toLowerCase(); (m[k] ||= { key: k, n: 0 }).n++; } return m; }, {})).sort((a, b) => b.n - a.n || (a.key < b.key ? -1 : 1)).slice(0, 12),
       mentions: (stats.top_mentions || []).filter(x => x.key !== handle).slice(0, 12),
       domains: (stats.top_domains || []).slice(0, 12),
       self_quotes: (stats.top_quoted_authors || []).find(x => x.key === handle)?.n || 0,
