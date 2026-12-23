@@ -45,6 +45,10 @@ npm test                      extractor and pipeline tests against real X markup
   the one before, they cover the window start up to the latest run with no hole (`tools/xmap/lib/coverage.mjs`).
   An incremental run that stops before reaching the stored posts fails it, and the next incremental run starts
   where the hole starts.
+- The replies tab is a second timeline with its own window (`capture.replies_since`, else `since`) and its own
+  check, `data.contiguous_replies`. It shows other authors' posts beside the account's answers: `normalize`
+  attaches each answered post to its reply as `parent` (id, handle, text) and never stores it as a post. Parent
+  text is the other person's words: triage and the map read a reply with it and never attribute it to the account.
 - `xcheck.*` compares the page reading with the API responses the same pages requested: every own post X
   served inside the window is in `posts.jsonl`, and the page and the API agree on which posts are quotes. A
   failure there is an extractor or capture defect to fix in `tools/xmap/`, never a row to edit by hand.
@@ -72,7 +76,7 @@ The map is the deliverable the operator reads instead of scrolling the account.
   `posts.jsonl` only.
 - A quotation is a blockquote line of the form `> "verbatim text" [p:<id>]`; mark elisions with `[...]`.
 - On any other line that carries a citation, quotation marks enclose only verbatim text from a post cited on
-  that line (its own text, or the text of the post it quotes). Paraphrase goes without quotation marks, and
+  that line (its own text, or the text of the post it quotes or answers). Paraphrase goes without quotation marks, and
   a reference to another part of the map is written in italics.
 - Counts, rankings, dates and medians come from `stats.json` or are computed from `posts.jsonl` with a
   command, never estimated by reading.
