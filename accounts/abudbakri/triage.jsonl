@@ -1790,7 +1790,7 @@
 {"id":"2079726234540683608","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
 {"id":"2079723403104375052","keep":false,"reason":"judged skip: reply read with its parent; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"2079720169564491989","keep":true,"reason":"auto: substantive length"}
-{"id":"2079719554356515323","keep":true,"reason":"auto: substantive length"}
+{"id":"2079719554356515323","keep":false,"reason":"judged skip: caption to an image, no protocol or advice in the text"}
 {"id":"2079717703443681631","keep":true,"reason":"auto: substantive length"}
 {"id":"2079717547402997902","keep":true,"reason":"auto: substantive length"}
 {"id":"2079715431171137806","keep":true,"reason":"auto: substantive length"}
@@ -4282,7 +4282,7 @@
 {"id":"1946579978570825795","keep":true,"reason":"auto: substantive length"}
 {"id":"1946330245063426159","keep":true,"reason":"auto: substantive length"}
 {"id":"1946329159040688362","keep":true,"reason":"judged keep: position that people need education on wavelengths, quoting his light post"}
-{"id":"1946329008024830181","keep":true,"reason":"judged keep: re-ups his own 2024-12-23 infrared-light advice ($20 red bulb), whose original is not in the dataset"}
+{"id":"1946329008024830181","keep":true,"reason":"judged keep: re-ups his own 2024-12-23 infrared-light advice ($20 red bulb, original kept as 1871206781277667467) and asks for a diagnosis code for light deficiency"}
 {"id":"1946255171916615775","keep":true,"reason":"auto: substantive length"}
 {"id":"1945541062996758943","keep":true,"reason":"auto: substantive length"}
 {"id":"1945511790374437225","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}

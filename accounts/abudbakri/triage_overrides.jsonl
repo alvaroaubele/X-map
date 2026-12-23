@@ -934,7 +934,7 @@
 {"id": "1946587460290658515", "keep": false, "reason": "personal or general chatter; no intervention"}
 {"id": "1946579980806484290", "keep": false, "reason": "personal or general chatter; no intervention"}
 {"id": "1946329159040688362", "keep": true, "reason": "position that people need education on wavelengths, quoting his light post"}
-{"id": "1946329008024830181", "keep": true, "reason": "re-ups his own 2024-12-23 infrared-light advice ($20 red bulb), whose original is not in the dataset"}
+{"id": "1946329008024830181", "keep": true, "reason": "re-ups his own 2024-12-23 infrared-light advice ($20 red bulb, original kept as 1871206781277667467) and asks for a diagnosis code for light deficiency"}
 {"id": "1945511790374437225", "keep": false, "reason": "general reflection on health or life; no intervention, dose or biomarker"}
 {"id": "1945343078061236447", "keep": true, "reason": "rejects the quoted author's claim about an intervention (rectal supplements)"}
 {"id": "1945268751252750650", "keep": false, "reason": "general reflection on health or life; no intervention, dose or biomarker"}
@@ -6240,3 +6240,4 @@
 {"id": "2031878579110514898", "keep": false, "reason": "regulation remark without an intervention"}
 {"id": "2031932035049406795", "keep": false, "reason": "points to a blog without commentary"}
 {"id": "2032154711231774832", "keep": false, "reason": "timeline remark, subject not visible"}
+{"id": "2079719554356515323", "keep": false, "reason": "caption to an image, no protocol or advice in the text"}
