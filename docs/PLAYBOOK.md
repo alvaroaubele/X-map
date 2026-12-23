@@ -157,4 +157,4 @@ Run 1 added a trade ledger and an IBKR price backtest after the map (PR #6,
 | `reposts` surface signed-in | never run; capture opens `x.com/<handle>/reposts` | confirm X serves a reposts timeline at that URL before relying on it [verify]; if not, reposts may only appear on the `with_replies` surface |
 | `DependencyError` recovery (Retry / scroll-back, max 3) | met one live error (`20261222T202558Z`): the short scroll-back did not make the page ask again. Now up to three tries, each longer (J1) | in the `bin/xmap start` log, `timeline error (DependencyError)` followed by growing `posts=`; if it still fails the stop is `server_error` |
 | Resume a window without re-reading from the top | not built for older history; newer posts are read with `--incremental` | none; a wider window (earlier start) is still a full re-read |
-| Budget of 6,000 | set from a false alarm at ~6,800 (J6); no timeline limit observed yet | lower it in `xmap.json` if a run is blocked below it |
+| Budget of 6,000 | set from a false alarm at ~6,800 (J6); X ended the session after about 21,000 in 24 hours (J11) | lower it in `xmap.json` if a run is blocked below it |

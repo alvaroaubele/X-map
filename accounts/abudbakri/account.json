@@ -3,10 +3,11 @@
   "added": "2026-12-22",
   "gate": {
     "confirmed": "2026-12-22",
-    "note": "Operator, 2026-12-22: \"Let's go up to Jan-2024, no replies (yet).\" The other drafted settings (relevance rule, endorsement clause, amplification) were offered as staying unless changed, and no change was asked for. Operator, later on 2026-12-22: \"complete de profile in one run. If you finish the post and there is still no block from X, then continue with the replies\". Operator, 2026-12-23: chose \"Allow search, this account\" for the months the profile page fails to reach."
+    "note": "Operator, 2026-12-22: \"Let's go up to Jan-2024, no replies (yet).\" The other drafted settings (relevance rule, endorsement clause, amplification) were offered as staying unless changed, and no change was asked for. Operator, later on 2026-12-22: \"complete de profile in one run. If you finish the post and there is still no block from X, then continue with the replies\". Operator, 2026-12-23: chose \"Allow search, this account\" for the months the profile page fails to reach. replies_since is not the operator's choice: X ended the session on 2026-12-23 04:30 UTC (run 20261223T042635Z, login_flow), so replies are complete from 2026-02-11 on, and for January to May 2024 through search."
   },
   "capture": {
     "since": "2024-01-01",
+    "replies_since": "2026-02-11",
     "surfaces": [
       "posts",
       "replies"

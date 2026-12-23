@@ -74,6 +74,10 @@ export function validate(handle, opts = {}) {
     });
     if (parts.every(Boolean)) covered = ` window_covered: ${parts.join('; ')}`;
   }
+  // A search run reads chosen stretches, never the window from its newest post down. The window is then judged on all
+  // runs together, by the same chains as data.contiguous and data.contiguous_replies below.
+  if (lastRun && !complete && !covered && lastRun.stops.length && lastRun.stops.every(x => x.startsWith('search:'))
+    && coverage(handle).contiguous && (c => !c.runs || c.contiguous)(coverage(handle, 'replies'))) covered = ' window_covered: by the runs together (search run)';
   check('run.latest_ok', lastRun && (complete || covered), lastRun ? `run=${lastRun.run_id} status=${lastRun.status} ${lastRun.stops.join(' ')}${covered}${complete || covered ? '' : ' (window not fully read)'}` : 'no run');
   // The runs together must read the window without a hole: an incremental run that stopped before reaching what was
   // already stored leaves posts nobody read, and no single-run check can see that.
