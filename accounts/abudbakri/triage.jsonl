@@ -3519,175 +3519,671 @@
 {"id":"2020222093321961959","keep":true,"reason":"auto: substantive length"}
 {"id":"2020220971106591122","keep":true,"reason":"auto: substantive length"}
 {"id":"2020220481761341941","keep":false,"reason":"judged skip: reaction, greeting or chatter without protocol content"}
+{"id":"2020218524476862869","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019968234083266937","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2019967662412165636","keep":true,"reason":"judged keep: claims further benefits for ARBs"}
+{"id":"2019967525879169287","keep":true,"reason":"auto: substantive length"}
+{"id":"2019967342793687406","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019966978417651941","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019966517845323885","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2019966260805779670","keep":true,"reason":"auto: substantive length"}
+{"id":"2019965840557473888","keep":true,"reason":"judged keep: plans to stack it with Epithalon (compound in unseen parent)"}
+{"id":"2019965100870992279","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2019958673091772770","keep":true,"reason":"judged keep: answers \"what's your secret\" for rarely getting sick with \"Thymus peptides\""}
+{"id":"2019958249139892402","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019958079870366028","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019957655603933548","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2019957603598741515","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2019957056934162879","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019955692241870880","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019955323231170660","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019624306477875578","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2019623298813075640","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019615337868898418","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019606917321195686","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2019575114459935164","keep":true,"reason":"auto: substantive length"}
+{"id":"2019559057691197920","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2019543934616400163","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2019543798012080353","keep":false,"reason":"judged skip: joke; no protocol content"}
+{"id":"2019540274616365468","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019534097593561151","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2019533171856159211","keep":false,"reason":"judged skip: joke; no protocol content"}
+{"id":"2019492098865787038","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019484242938348018","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2019481405814648916","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019479655028584696","keep":true,"reason":"auto: substantive length"}
+{"id":"2019477963046285646","keep":true,"reason":"judged keep: claims more sun means fewer infections"}
 {"id":"2019467287372394735","keep":true,"reason":"judged keep: endorses the quoted author's protocol or claim (sun exposure and a-MSH hypothesis)"}
+{"id":"2019458668555595902","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019456080783266166","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2019455234108445066","keep":true,"reason":"judged keep: position that circadian therapeutics are the future; quoted Mic-628"}
 {"id":"2019454015390839011","keep":true,"reason":"auto: substantive length"}
+{"id":"2019449810168775004","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019449267643990276","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2019446243638845545","keep":false,"reason":"judged skip: joke; no protocol content"}
+{"id":"2019445954030510127","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2019440959163969856","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019439304142123114","keep":false,"reason":"judged skip: compound not visible, answered text missing"}
+{"id":"2019439122411343957","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2019423221360259438","keep":true,"reason":"judged keep: names Khavinson and the PEP and LAT transporters as the oral-availability source"}
 {"id":"2019423219070169458","keep":true,"reason":"auto: substantive length"}
+{"id":"2019422468252000712","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2019421583232946576","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"2019419216143872077","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2019419214122226040","keep":true,"reason":"auto: substantive length"}
+{"id":"2019416927576424592","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2019415470517219711","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2019414814544757149","keep":false,"reason":"judged skip: joke; no protocol content"}
+{"id":"2019413258638356843","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019409609824563285","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2019409547702726823","keep":true,"reason":"judged keep: prediction on medical tourism for Anktiva"}
+{"id":"2019254393129037882","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2019242305870615031","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2019242034813628599","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
+{"id":"2019241150880846033","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019183498779849116","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019174238314459384","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019120950508417381","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019111117709296026","keep":false,"reason":"judged skip: link without commentary of his own"}
+{"id":"2019105322145837133","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019090351412412714","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2019079183251468783","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018884210464047114","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018872971130294572","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018871235053318508","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018825908011028820","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018825579995525381","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2018823728180961758","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"2018823721461637310","keep":false,"reason":"judged skip: reaction with no protocol content"}
+{"id":"2018821764407861718","keep":true,"reason":"auto: link with commentary"}
+{"id":"2018821614364975348","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018821409016058095","keep":true,"reason":"auto: link with commentary"}
+{"id":"2018820685343457645","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018820461619220650","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2018791425924907020","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
+{"id":"2018790377239818627","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018785132304568577","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2018777680091795957","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2018771337448493140","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018762314384850982","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2018743974035661207","keep":true,"reason":"judged keep: megadosed melatonin as his flight trick"}
+{"id":"2018743714827645310","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018742406603325572","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018742099920007620","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2018739735133655216","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2018739552605896840","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2018737977590264291","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2018736261213958191","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
+{"id":"2018724490189086997","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2018721742139912686","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2018721442632970704","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018721131944132699","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018515036621386128","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2018501213688586748","keep":true,"reason":"auto: substantive length"}
+{"id":"2018479110184648834","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2018478096861806769","keep":true,"reason":"auto: substantive length"}
+{"id":"2018473770009440582","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018442728095535308","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2018441797987652038","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018437126787088410","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2018433994178855216","keep":true,"reason":"auto: substantive length"}
+{"id":"2018433008991371698","keep":true,"reason":"auto: substantive length"}
+{"id":"2018427586196681084","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2018412240467329383","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2018409592196304916","keep":true,"reason":"auto: substantive length"}
 {"id":"2018409578497716719","keep":true,"reason":"auto: substantive length"}
+{"id":"2018387031823659351","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018386870472982738","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2018386282905551161","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2018339300065316961","keep":true,"reason":"auto: substantive length"}
+{"id":"2018335418127958258","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2018333913371009105","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
+{"id":"2018333256987640263","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018332755483042275","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2018332479128834311","keep":true,"reason":"auto: substantive length"}
 {"id":"2018332090392257021","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2018332087632503249","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
+{"id":"2018331172699607103","keep":true,"reason":"auto: substantive length"}
+{"id":"2018330843215986727","keep":true,"reason":"auto: substantive length"}
+{"id":"2018330344450408799","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018330220110160038","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018330157057245264","keep":true,"reason":"judged keep: recommends adding magnesium chloride"}
+{"id":"2018330012211155102","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2018329789757788662","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018194717977239787","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2018190650085425454","keep":true,"reason":"auto: substantive length"}
+{"id":"2018183086740328499","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2018182946105291084","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2018181857146532031","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2018181694688518612","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
+{"id":"2018180261842919703","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2018179548899328195","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2018179106391937137","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2018178349265535020","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
+{"id":"2018177176223490389","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2018176903945879758","keep":true,"reason":"auto: substantive length"}
+{"id":"2018172830832329068","keep":false,"reason":"judged skip: remark on sellers or the market; no protocol content"}
+{"id":"2018169193032786281","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2018169102825828592","keep":true,"reason":"auto: substantive length"}
+{"id":"2018164858966175792","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018164779647643854","keep":false,"reason":"judged skip: remark on sellers or the market; no protocol content"}
+{"id":"2018142375034732970","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2018140601137705388","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"2018140598881091951","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
+{"id":"2018137353295102143","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2018135962795331719","keep":false,"reason":"judged skip: praise of Khavinson over an uncaptured post; names no intervention"}
+{"id":"2018134772414033990","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2018128128443654386","keep":true,"reason":"auto: substantive length"}
+{"id":"2018126612840239316","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018126487392747915","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018122321962393682","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018121997851746681","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2018119461237391675","keep":true,"reason":"auto: substantive length"}
+{"id":"2018119044659081454","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2018116981048987964","keep":true,"reason":"auto: substantive length"}
+{"id":"2017753627419677084","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017734976645824582","keep":true,"reason":"auto: substantive length"}
+{"id":"2017724953517560305","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017705327668715933","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2017693783815761946","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2017687872590201065","keep":true,"reason":"auto: substantive length"}
+{"id":"2017681418009383354","keep":true,"reason":"auto: substantive length"}
+{"id":"2017681011266752724","keep":true,"reason":"auto: substantive length"}
+{"id":"2017677755194998909","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017677192357154974","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017675748212109648","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2017675589763858455","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"2017672514097582254","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2017670501792198760","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2017670123423953381","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2017664604969832510","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017661523414654997","keep":true,"reason":"auto: substantive length"}
+{"id":"2017656880743780714","keep":true,"reason":"auto: substantive length"}
+{"id":"2017471422336262408","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017459982569246977","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2017458201562923036","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2017455861082558667","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017454703156858961","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017425411643469877","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2017424408739278889","keep":true,"reason":"judged keep: Khavinson paired bone marrow bioregulators"}
+{"id":"2017388227829895283","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2017362943915266096","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"2017362941591621719","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
+{"id":"2017344078128771392","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017333693971660868","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017330936137093413","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2017324443933286481","keep":true,"reason":"judged keep: melanopsin repair takes time, may worsen first"}
+{"id":"2017310999729344967","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2017307659704336684","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2017303796221981090","keep":true,"reason":"auto: substantive length"}
+{"id":"2017300304744870130","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2017289369158357149","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2017283052544877053","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017281972855566543","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2017278266995052651","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
+{"id":"2017278012107198958","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017273523656687784","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"2017273187084750927","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2017273184182231502","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2017271953003077786","keep":true,"reason":"auto: substantive length"}
+{"id":"2017271951119769974","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2017271949102399494","keep":true,"reason":"auto: substantive length"}
 {"id":"2017271947118399646","keep":true,"reason":"auto: substantive length"}
 {"id":"2017271944207610062","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
+{"id":"2017269142165024977","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017269077434372577","keep":true,"reason":"judged keep: pinealon stacks with stimulants"}
+{"id":"2017268537228943784","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017267954958938330","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017265278644891897","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2017253615929581913","keep":false,"reason":"judged skip: joke; no protocol content"}
+{"id":"2017250813199233207","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2017247661196525810","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017085188510273828","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2017070689438879910","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2017068100932522168","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2017065506994606379","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2017058724075192703","keep":false,"reason":"judged skip: bare link without commentary"}
 {"id":"2017058721592136120","keep":true,"reason":"auto: substantive length"}
+{"id":"2017027366749688097","keep":true,"reason":"auto: substantive length"}
+{"id":"2017020859022766241","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2017014387752808646","keep":true,"reason":"auto: substantive length"}
 {"id":"2017014379838132575","keep":true,"reason":"auto: substantive length"}
 {"id":"2016994319895548191","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2016994228807901646","keep":true,"reason":"auto: substantive length"}
+{"id":"2016988875173064754","keep":true,"reason":"auto: substantive length"}
+{"id":"2016712477422330172","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2016711700549161176","keep":false,"reason":"judged skip: joke or wish"}
+{"id":"2016710622944301318","keep":false,"reason":"judged skip: joke or wish"}
+{"id":"2016667122571890905","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2016600747836919902","keep":true,"reason":"judged keep: adds tons of magnesium to his own list"}
+{"id":"2016598364662689819","keep":true,"reason":"auto: substantive length"}
+{"id":"2016596032575132075","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2016595818514686392","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2016568807792463889","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2016568296779469184","keep":true,"reason":"auto: substantive length"}
 {"id":"2016567746855915911","keep":true,"reason":"auto: substantive length"}
+{"id":"2016566867746574429","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2016541640165556633","keep":true,"reason":"auto: substantive length"}
+{"id":"2016539945700377012","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2016538844846579873","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"2016536147653238839","keep":true,"reason":"judged keep: endorses the quoted author's protocol or claim (a user's pinealon sleep metrics)"}
+{"id":"2016529928397955556","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2016190305209614838","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2016027277323337986","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2015842829713772593","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2015840911251669432","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2015839448135827471","keep":true,"reason":"auto: substantive length"}
+{"id":"2015839329801920685","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2015839243550261479","keep":true,"reason":"auto: substantive length"}
+{"id":"2015838204596044071","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2015837395053379843","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2015837011857572195","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2015836810145120709","keep":true,"reason":"auto: substantive length"}
+{"id":"2015836592636932517","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2015835694686740922","keep":true,"reason":"judged keep: GABA effects of androgens"}
 {"id":"2015834054252495353","keep":true,"reason":"auto: substantive length"}
 {"id":"2015829674837127217","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2015829347798786097","keep":true,"reason":"auto: substantive length"}
+{"id":"2015824363317313992","keep":true,"reason":"judged keep: says thymogen a1 does not work"}
+{"id":"2015799817595998344","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2015799815427551395","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2015799812919378416","keep":true,"reason":"auto: substantive length"}
+{"id":"2015612969380610107","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2015611420239704437","keep":false,"reason":"judged skip: compound not visible, answered text missing"}
+{"id":"2015536696239271955","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2015533047354147191","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2015531765180555517","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
+{"id":"2015511160964133308","keep":true,"reason":"auto: substantive length"}
+{"id":"2015510408493441285","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"2015509013430169857","keep":true,"reason":"auto: substantive length"}
 {"id":"2015507295611089341","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2015507070276292923","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2015501838070804653","keep":true,"reason":"auto: substantive length"}
+{"id":"2015498068742070658","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2015497590394204437","keep":true,"reason":"auto: substantive length"}
+{"id":"2015496839571906608","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2015495785895588104","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2015495347754430779","keep":true,"reason":"auto: substantive length"}
+{"id":"2015494913115455492","keep":false,"reason":"judged skip: remark on sellers or the market; no protocol content"}
 {"id":"2015468312835264851","keep":true,"reason":"auto: substantive length"}
+{"id":"2015440683604337140","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2015439401988559346","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2015438869307781545","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2015438553954849177","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2015272692627431426","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2015205212538191920","keep":true,"reason":"auto: substantive length"}
+{"id":"2015197859050889673","keep":true,"reason":"judged keep: recommends a DUTCH test"}
+{"id":"2015165303169364108","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2015159909730693144","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2015149419776426188","keep":true,"reason":"judged keep: some do better with morning pinealon"}
 {"id":"2015145392057565252","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"2015145111747993913","keep":true,"reason":"auto: substantive length"}
+{"id":"2015122538549178709","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2015115869014360298","keep":true,"reason":"auto: substantive length"}
+{"id":"2015109638375813269","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014919449971982661","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014898516649501043","keep":true,"reason":"judged keep: advocates TA1 in primary care"}
+{"id":"2014881705572917622","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2014880492143907221","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014880398808121642","keep":true,"reason":"auto: substantive length"}
+{"id":"2014880168289132643","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014871956953432431","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014825415978975642","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2014795247419871362","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2014783255229432177","keep":true,"reason":"auto: substantive length"}
+{"id":"2014781826947309923","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014781579223302527","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2014774902801485830","keep":false,"reason":"judged skip: engagement question with no protocol content"}
+{"id":"2014768304964206598","keep":false,"reason":"judged skip: compound not visible, answered text missing"}
+{"id":"2014763091255558257","keep":false,"reason":"auto: stock filler phrase"}
 {"id":"2014759526013276484","keep":true,"reason":"auto: substantive length"}
 {"id":"2014759522141913264","keep":true,"reason":"auto: substantive length"}
+{"id":"2014750663344091450","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2014745029504594035","keep":true,"reason":"auto: substantive length"}
 {"id":"2014713491572289540","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2014713074448793854","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014710975048695822","keep":false,"reason":"auto: stock filler phrase"}
+{"id":"2014550295729373344","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2014531021619003740","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2014531019354079714","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
+{"id":"2014527367105155331","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2014525894308905352","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"2014525891871965263","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2014524989207347235","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014524620897226971","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2014524301182210358","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2014523317202649485","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2014523092362821677","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
+{"id":"2014520691933233298","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2014519049989054827","keep":false,"reason":"judged skip: joke; no protocol content"}
+{"id":"2014514306168328402","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2014514253869547979","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014507158474522974","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2014499839200133484","keep":true,"reason":"auto: substantive length"}
 {"id":"2014499266954490128","keep":true,"reason":"judged keep: names Anktiva as \"the real anti aging med\""}
+{"id":"2014499168304390474","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014451834384220308","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2014419759677481266","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014414656253919577","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2014392532877377665","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"2014389926343934277","keep":false,"reason":"judged skip: bare link without commentary"}
+{"id":"2014388949142405420","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014388721949536321","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2014388348908142970","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2014387839912575243","keep":true,"reason":"auto: substantive length"}
+{"id":"2014386051247395301","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2014384909721448654","keep":true,"reason":"auto: substantive length"}
+{"id":"2014379370908176774","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014377481818800509","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014377208232739103","keep":true,"reason":"auto: substantive length"}
+{"id":"2014376908906270855","keep":true,"reason":"auto: substantive length"}
+{"id":"2014376625375498530","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2014376500380958843","keep":true,"reason":"auto: substantive length"}
+{"id":"2014376166002745502","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2014376006539526509","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2014375694869152204","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2014375692155461765","keep":true,"reason":"auto: substantive length"}
+{"id":"2014374798902886610","keep":true,"reason":"auto: substantive length"}
+{"id":"2014374678870343908","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014374289773101538","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014373933265646041","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014370278747627611","keep":true,"reason":"auto: substantive length"}
+{"id":"2014369886018089132","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014368065262334269","keep":false,"reason":"auto: stock filler phrase"}
+{"id":"2014368039660347569","keep":true,"reason":"auto: substantive length"}
+{"id":"2014367511199023306","keep":true,"reason":"auto: substantive length"}
+{"id":"2014365755069104330","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2014365658017141152","keep":true,"reason":"auto: substantive length"}
 {"id":"2014364974475620661","keep":true,"reason":"auto: substantive length"}
 {"id":"2014363526446690687","keep":true,"reason":"auto: substantive length"}
 {"id":"2014363105665671642","keep":true,"reason":"auto: substantive length"}
 {"id":"2014195276857168265","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2014170355632361556","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2014158813591474458","keep":true,"reason":"auto: substantive length"}
+{"id":"2014075286326051113","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2014075093174136992","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2014069048234090851","keep":true,"reason":"auto: substantive length"}
+{"id":"2014065785032024218","keep":true,"reason":"auto: substantive length"}
+{"id":"2013760630654669187","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2013728851126292601","keep":false,"reason":"judged skip: regulation remark without an intervention"}
 {"id":"2013710407295283453","keep":true,"reason":"auto: substantive length"}
 {"id":"2013693084836499494","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2013683288980762963","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2013678028837068859","keep":false,"reason":"judged skip: reaction with no protocol content"}
+{"id":"2013677688985186338","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2013675322462323151","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2013675045055275458","keep":true,"reason":"auto: substantive length"}
 {"id":"2013674158513680852","keep":true,"reason":"auto: substantive length"}
 {"id":"2013673527992557611","keep":true,"reason":"auto: substantive length"}
+{"id":"2013673356126757066","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2013665252454604949","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2013494812482359533","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2013433408131866762","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2013427939958755418","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2013427031988421023","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2013426649933467848","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2013426407255257174","keep":false,"reason":"judged skip: joke; no protocol content"}
+{"id":"2013425787639058522","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2013425105364242553","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2013425102709268509","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2013425089606463613","keep":false,"reason":"judged skip: joke; no protocol content"}
+{"id":"2013311487599591867","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2013276622317621362","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2013275708953698405","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2013275611255787931","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2013264558144491931","keep":true,"reason":"auto: substantive length"}
+{"id":"2013076327763714059","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2013076184226259303","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2013072835132960943","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2013072738626240687","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2013072431389483347","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2013072258697498785","keep":true,"reason":"auto: substantive length"}
 {"id":"2013072256633651397","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"2013071452568727644","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
+{"id":"2013069997589852609","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2013069874076238006","keep":false,"reason":"judged skip: content is only an image"}
+{"id":"2013013532430798992","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2012957127824769480","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2012917993622143163","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2012917714457710598","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2012917599189762557","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2012891767629328686","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
+{"id":"2012760300001382597","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2012760046153646500","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2012758821320462547","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2012758603908919715","keep":true,"reason":"auto: substantive length"}
+{"id":"2012641982347190443","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2012611179709915376","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2012597621085319343","keep":true,"reason":"auto: substantive length"}
+{"id":"2012596325343191273","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2012594658916827248","keep":true,"reason":"auto: substantive length"}
+{"id":"2012594522279088628","keep":true,"reason":"auto: substantive length"}
+{"id":"2012593699776070010","keep":true,"reason":"judged keep: cites the TRIIM trial on GH and lifespan"}
+{"id":"2012590555465744468","keep":true,"reason":"auto: substantive length"}
 {"id":"2012583830369046972","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
+{"id":"2012574576753135721","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2012573747006386545","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2012560948783907046","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2012559631449493740","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2012554072444850660","keep":true,"reason":"judged keep: endorses the quoted 40,000-patient lymphocyte study"}
+{"id":"2012544094422323278","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2012544004412543401","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2012362240226189442","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2012339730440966564","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2012287560081674567","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2012270200314286398","keep":true,"reason":"auto: substantive length"}
+{"id":"2012234388793126914","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2011920143333421207","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2011920140540264612","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2011919057277038626","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2011895941935349982","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2011883262503965136","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2011846720053989712","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2011845396230750420","keep":false,"reason":"judged skip: joke; no protocol content"}
+{"id":"2011841557255881170","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2011838827955200166","keep":true,"reason":"auto: substantive length"}
+{"id":"2011834053154975796","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2011797556641022269","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2011669426459025905","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2011462829183017389","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2011253634139648480","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2011253120534565366","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2011218216732016822","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2011200673548034302","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2011109956251164834","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
+{"id":"2011101615085011106","keep":false,"reason":"judged skip: compound not visible, answered text missing"}
+{"id":"2011079936887701601","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2010900477928751225","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2010892475960029618","keep":true,"reason":"auto: substantive length"}
+{"id":"2010853660763508918","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2010846647811809403","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2010794725050319227","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2010779256578867630","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2010739761640829195","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2010738453118652517","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
+{"id":"2010734127654519290","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2010566164536062106","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2010544962253844939","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2010525624759382445","keep":true,"reason":"auto: substantive length"}
 {"id":"2010522692903112998","keep":true,"reason":"auto: substantive length"}
+{"id":"2010519212557840798","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"2010518966859706579","keep":true,"reason":"auto: substantive length"}
+{"id":"2010518655050916332","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2010518585987453185","keep":true,"reason":"auto: substantive length"}
+{"id":"2010444128958714108","keep":true,"reason":"auto: substantive length"}
+{"id":"2010408970322927665","keep":true,"reason":"auto: substantive length"}
+{"id":"2010406356067701147","keep":true,"reason":"judged keep: own use paused, irritability (compound in unseen parent)"}
+{"id":"2010406220566319280","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2010406103901749272","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2010406065360298015","keep":true,"reason":"auto: substantive length"}
 {"id":"2010357884052242690","keep":true,"reason":"auto: substantive length"}
+{"id":"2010159562502873454","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2010062231179026910","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2010025792747761905","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009865246484402585","keep":true,"reason":"judged keep: own use: copper peptides on hair"}
+{"id":"2009854475566002227","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2009854056022364294","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2009853378978033910","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2009849756055679348","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009849289942675516","keep":true,"reason":"judged keep: states a 3 to 6 month interval (compounds in unseen parent)"}
+{"id":"2009848879592935562","keep":true,"reason":"auto: substantive length"}
+{"id":"2009847701643366735","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009838948651262171","keep":true,"reason":"auto: substantive length"}
+{"id":"2009837538463338647","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009836542219694274","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2009817748160073798","keep":true,"reason":"judged keep: rejects \"glp-1 mimic\" supplements"}
 {"id":"2009817745450541179","keep":true,"reason":"auto: substantive length"}
+{"id":"2009729688885715007","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2009721834820805083","keep":true,"reason":"judged keep: names epithalon as the 1970s circadian therapeutic of the post above"}
 {"id":"2009662583486525524","keep":true,"reason":"auto: substantive length"}
+{"id":"2009660746972758476","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2009660636201095299","keep":true,"reason":"judged keep: light and peptides together for synergy"}
+{"id":"2009659802767749161","keep":true,"reason":"auto: substantive length"}
+{"id":"2009659215833657837","keep":true,"reason":"judged keep: recommends incandescents and LEDs with IR"}
 {"id":"2009657287661744235","keep":true,"reason":"auto: substantive length"}
 {"id":"2009656604824899988","keep":true,"reason":"judged keep: defends using a peptide on the circadian rhythm: \"restoration not hacking\""}
+{"id":"2009656532280201389","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009655600930759087","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2009653574817685767","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009653520878776368","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009653346395885868","keep":true,"reason":"judged keep: warns DNP is dangerous"}
+{"id":"2009652574790824346","keep":true,"reason":"auto: substantive length"}
+{"id":"2009652570474893707","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2009652549784351213","keep":true,"reason":"judged keep: example for his point on drugs from animal cells (GLP-1 in Gila monster venom)"}
 {"id":"2009652543975203251","keep":false,"reason":"judged skip: science or disease commentary; no intervention stated"}
+{"id":"2009650146427236794","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009650079351951835","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009649856772702275","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2009649361014468962","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009648690173190508","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2009641486623879439","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2009491457074450923","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009491315567022438","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009490111256514893","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009483621468639493","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009439370412216407","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009436777220854267","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2009436416678211929","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009434218406006826","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009434113686819077","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009414304832041035","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2009406796386222125","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2009404831510003906","keep":true,"reason":"auto: substantive length"}
+{"id":"2009404347298578679","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009393574270640600","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2009390181892379101","keep":false,"reason":"judged skip: content is only an image"}
+{"id":"2009388387267170367","keep":true,"reason":"auto: substantive length"}
+{"id":"2009388066864287920","keep":true,"reason":"auto: substantive length"}
+{"id":"2009387865617432590","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009386949254246620","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009386872024518820","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2009386410340471065","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2009386131448848482","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2009386127862714666","keep":true,"reason":"auto: substantive length"}
+{"id":"2009377583595704648","keep":true,"reason":"auto: substantive length"}
+{"id":"2009376735255540116","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2009376101018010067","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2009375918830272734","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2009375216397410787","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2009375155550613609","keep":true,"reason":"auto: substantive length"}
+{"id":"2009372752575164730","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009369848758096195","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009369712581595477","keep":true,"reason":"auto: substantive length"}
+{"id":"2009369213316874529","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009367988936569224","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009366741273727394","keep":true,"reason":"judged keep: own rowing result"}
+{"id":"2009366431260123581","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009366022680400293","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2009365877163246066","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2009364498034090328","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2009363453652439322","keep":false,"reason":"judged skip: remark on euphemisms, sellers or gym culture; no protocol content"}
 {"id":"2009362422344372621","keep":true,"reason":"auto: substantive length"}
 {"id":"2009362086921703722","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
+{"id":"2009360984750834110","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009360851883708499","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009357873139355696","keep":true,"reason":"judged keep: vitamin E as critical today"}
+{"id":"2009357805363605564","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2009357658609078608","keep":true,"reason":"auto: substantive length"}
+{"id":"2009356633391157421","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009356236081516645","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009356074944745525","keep":true,"reason":"auto: link with commentary"}
+{"id":"2009354725867835462","keep":true,"reason":"judged keep: recommends changing latitude with the seasons"}
+{"id":"2009352193544212789","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2009352113605013664","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2009351657327612210","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2009351519821504995","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2009349606417813878","keep":true,"reason":"auto: substantive length"}
+{"id":"2009349258923872713","keep":true,"reason":"judged keep: natural light advice: sit by the window"}
 {"id":"2009349149913997515","keep":true,"reason":"auto: substantive length"}
+{"id":"2009348236520342015","keep":true,"reason":"auto: substantive length"}
 {"id":"2009347787624992852","keep":true,"reason":"auto: substantive length"}
 {"id":"2009347784890306947","keep":true,"reason":"auto: substantive length"}
+{"id":"2009323807589454048","keep":true,"reason":"auto: substantive length"}
+{"id":"2009322217277128925","keep":true,"reason":"auto: substantive length"}
+{"id":"2009289878048018918","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2009007046994362532","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2008976010377834909","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2008944626946965980","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2008943165387231636","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2008940750008996338","keep":true,"reason":"auto: substantive length"}
 {"id":"2008940747865649387","keep":true,"reason":"auto: substantive length"}
+{"id":"2008717932336148780","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2008702258985529745","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2008690541622698344","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2008644998875803981","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2008610755839709366","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2008609281130877225","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2008580832542552308","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2008580647334670796","keep":true,"reason":"auto: substantive length"}
+{"id":"2008547566036938911","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2008545339977199967","keep":false,"reason":"judged skip: joke; no protocol content"}
+{"id":"2008378267871355174","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2008373994748043407","keep":true,"reason":"auto: substantive length"}
+{"id":"2008371347299123632","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2008370993983623471","keep":true,"reason":"auto: substantive length"}
+{"id":"2008370370110509501","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"2008370139486691471","keep":true,"reason":"auto: substantive length"}
+{"id":"2008369163086012802","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2008361048324129245","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2008351720405975377","keep":true,"reason":"auto: substantive length"}
 {"id":"2008351717608312890","keep":true,"reason":"auto: substantive length"}
+{"id":"2008350785487196573","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2008349904318456164","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2008349110055629028","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2008347801516912680","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2008347705505182080","keep":false,"reason":"judged skip: remark on euphemisms, sellers or gym culture; no protocol content"}
 {"id":"2008347701583171671","keep":false,"reason":"judged skip: remark on euphemisms, sellers or gym culture; no protocol content"}
+{"id":"2008346627832992135","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2008345912632918247","keep":false,"reason":"judged skip: remark on euphemisms, sellers or gym culture; no protocol content"}
 {"id":"2008345910061785272","keep":false,"reason":"judged skip: remark on euphemisms, sellers or gym culture; no protocol content"}
 {"id":"2008343585301602709","keep":false,"reason":"judged skip: remark on euphemisms, sellers or gym culture; no protocol content"}
+{"id":"2008341478112624948","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2008341434370298290","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2008340737033670787","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2008340513670258816","keep":true,"reason":"auto: substantive length"}
+{"id":"2008340286712221700","keep":true,"reason":"auto: substantive length"}
 {"id":"2008339929730797843","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
 {"id":"2008339051007332358","keep":true,"reason":"auto: substantive length"}
 {"id":"2008339048327234036","keep":true,"reason":"auto: substantive length"}
+{"id":"2008337808151232875","keep":true,"reason":"auto: substantive length"}
+{"id":"2008336310520422440","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2008289771504738566","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2008268400834080987","keep":true,"reason":"judged keep: rejects acetyl BPC"}
+{"id":"2008198084912955612","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2008197535866008007","keep":true,"reason":"auto: substantive length"}
+{"id":"2008017598248784036","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2008001282930544645","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2007985794817171551","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2007881558842327454","keep":false,"reason":"auto: bare reaction (<=2 words)"}
+{"id":"2007850101667172741","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2007850004829089965","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2007847800604922083","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2007844501759696926","keep":true,"reason":"auto: substantive length"}
+{"id":"2007837390891778499","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2007633415533994493","keep":false,"reason":"judged skip: remark on sellers or the market; no protocol content"}
+{"id":"2007614932620325011","keep":true,"reason":"auto: substantive length"}
+{"id":"2007612082351681981","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2007603145904664642","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2007575792390418884","keep":false,"reason":"judged skip: reaction with no protocol content"}
 {"id":"2007556570910163290","keep":true,"reason":"auto: substantive length"}
 {"id":"2007536636159242534","keep":true,"reason":"auto: substantive length"}

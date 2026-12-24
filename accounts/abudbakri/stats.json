@@ -1,7 +1,7 @@
 {
   "handle": "abudbakri",
-  "posts_total": 9294,
-  "own_total": 9294,
+  "posts_total": 9790,
+  "own_total": 9790,
   "window": {
     "oldest": "2022-04-01T01:42:16.317Z",
     "newest": "2026-12-23T20:41:06.567Z"
@@ -205,14 +205,32 @@
         "posts:reached_since",
         "replies:reached_since"
       ]
+    },
+    {
+      "run_id": "20261224T092337Z",
+      "status": "blocked",
+      "auth": "session",
+      "posts_captured": 642,
+      "since": "2024-01-01",
+      "stops": [
+        "search:end_of_timeline",
+        "search:end_of_timeline",
+        "search:end_of_timeline",
+        "search:end_of_timeline",
+        "search:end_of_timeline",
+        "search:end_of_timeline",
+        "search:end_of_timeline",
+        "search:end_of_timeline",
+        "search:blocked:rate_limited"
+      ]
     }
   ],
-  "latest_run": "20261224T070810Z",
+  "latest_run": "20261224T092337Z",
   "latest_auth": "session",
   "by_kind": {
-    "post": 1685,
+    "post": 1688,
     "quote": 2517,
-    "reply": 5092
+    "reply": 5585
   },
   "by_month": {
     "2022-04": 2,
@@ -253,8 +271,8 @@
     "2025-10": 106,
     "2025-11": 86,
     "2025-12": 156,
-    "2026-01": 156,
-    "2026-02": 288,
+    "2026-01": 531,
+    "2026-02": 409,
     "2026-03": 504,
     "2026-04": 345,
     "2026-05": 64,
@@ -270,32 +288,32 @@
     "10": 4,
     "11": 22,
     "12": 123,
-    "13": 482,
-    "14": 716,
-    "15": 813,
-    "16": 793,
-    "17": 810,
-    "18": 747,
-    "19": 702,
-    "20": 543,
-    "21": 507,
-    "22": 546,
-    "23": 484,
-    "00": 439,
-    "01": 457,
-    "02": 441,
-    "03": 293,
-    "04": 193,
-    "05": 95,
-    "06": 39,
+    "13": 484,
+    "14": 742,
+    "15": 849,
+    "16": 848,
+    "17": 849,
+    "18": 789,
+    "19": 736,
+    "20": 577,
+    "21": 530,
+    "22": 569,
+    "23": 498,
+    "00": 463,
+    "01": 491,
+    "02": 492,
+    "03": 313,
+    "04": 217,
+    "05": 109,
+    "06": 40,
     "07": 15,
     "08": 25,
     "09": 5
   },
   "truncated": 0,
   "engagement_median_own": {
-    "likes": 22,
-    "views": 4330,
+    "likes": 20,
+    "views": 3730,
     "reposts": 5
   },
   "top_mentions": [
@@ -328,12 +346,16 @@
       "n": 12
     },
     {
+      "key": "grok",
+      "n": 12
+    },
+    {
       "key": "getchroma",
       "n": 11
     },
     {
-      "key": "grok",
-      "n": 11
+      "key": "aja_cortes",
+      "n": 10
     },
     {
       "key": "dralextatem",
@@ -342,10 +364,6 @@
     {
       "key": "elonmusk",
       "n": 10
-    },
-    {
-      "key": "aja_cortes",
-      "n": 9
     },
     {
       "key": "drpatrick",
@@ -357,6 +375,10 @@
     },
     {
       "key": "farbood",
+      "n": 6
+    },
+    {
+      "key": "geneticlifehack",
       "n": 6
     },
     {
@@ -384,10 +406,6 @@
       "n": 5
     },
     {
-      "key": "geneticlifehack",
-      "n": 5
-    },
-    {
       "key": "patterdude",
       "n": 5
     },
@@ -403,42 +421,54 @@
   "top_reply_targets": [
     {
       "key": "abudbakri",
-      "n": 876
+      "n": 908
     },
     {
       "key": "aja_cortes",
-      "n": 127
+      "n": 134
     },
     {
       "key": "drcamrx",
-      "n": 99
-    },
-    {
-      "key": "bowtiedum",
-      "n": 78
+      "n": 110
     },
     {
       "key": "berbarianwizard",
-      "n": 75
+      "n": 103
     },
     {
       "key": "pgc1a_rb",
-      "n": 70
+      "n": 98
+    },
+    {
+      "key": "bowtiedum",
+      "n": 86
+    },
+    {
+      "key": "zedzies",
+      "n": 85
     },
     {
       "key": "hubermanlab",
-      "n": 66
-    },
-    {
-      "key": "zaidkdahhaj",
-      "n": 61
-    },
-    {
-      "key": "biohacker",
-      "n": 59
+      "n": 72
     },
     {
       "key": "coffeeblackmd",
+      "n": 67
+    },
+    {
+      "key": "zaidkdahhaj",
+      "n": 66
+    },
+    {
+      "key": "biohacker",
+      "n": 65
+    },
+    {
+      "key": "thenobsdentist",
+      "n": 63
+    },
+    {
+      "key": "simpleorganix",
       "n": 57
     },
     {
@@ -446,67 +476,55 @@
       "n": 54
     },
     {
-      "key": "simpleorganix",
-      "n": 54
-    },
-    {
       "key": "grimhood",
       "n": 53
+    },
+    {
+      "key": "realpeteyb123",
+      "n": 49
     },
     {
       "key": "vancee",
       "n": 49
     },
     {
-      "key": "realpeteyb123",
-      "n": 45
+      "key": "caloriesproper2",
+      "n": 44
     },
     {
       "key": "shane_hunter",
       "n": 44
     },
     {
-      "key": "thenobsdentist",
-      "n": 43
-    },
-    {
-      "key": "zedzies",
-      "n": 43
-    },
-    {
       "key": "thedrmawz",
+      "n": 43
+    },
+    {
+      "key": "bowtiedphys",
       "n": 41
     },
     {
       "key": "celestialbe1ng",
+      "n": 41
+    },
+    {
+      "key": "0xexpt",
       "n": 37
     },
     {
-      "key": "bowtiedphys",
-      "n": 34
-    },
-    {
       "key": "cernovich",
-      "n": 34
-    },
-    {
-      "key": "joebradford",
-      "n": 34
-    },
-    {
-      "key": "dzambhalahodl",
-      "n": 31
+      "n": 36
     },
     {
       "key": "bioavailablend",
-      "n": 30
+      "n": 34
     }
   ],
   "top_reposted_authors": [],
   "top_quoted_authors": [
     {
       "key": "abudbakri",
-      "n": 715
+      "n": 721
     },
     {
       "key": "aja_cortes",
@@ -558,7 +576,7 @@
     },
     {
       "key": "bluelightdiet",
-      "n": 13
+      "n": 14
     },
     {
       "key": "coffeeblackmd",
@@ -607,11 +625,11 @@
   ],
   "top_domains": [
     {
-      "key": "nature.com",
-      "n": 21
+      "key": "pmc.ncbi.nlm.nih.gov",
+      "n": 24
     },
     {
-      "key": "pmc.ncbi.nlm.nih.gov",
+      "key": "nature.com",
       "n": 21
     },
     {
@@ -648,6 +666,10 @@
     },
     {
       "key": "frontiersin.org",
+      "n": 4
+    },
+    {
+      "key": "npr.org",
       "n": 4
     },
     {
@@ -688,10 +710,6 @@
     },
     {
       "key": "novonordisk.com",
-      "n": 2
-    },
-    {
-      "key": "npr.org",
       "n": 2
     },
     {
