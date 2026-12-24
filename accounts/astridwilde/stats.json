@@ -1,10 +1,10 @@
 {
   "handle": "astridwilde",
-  "posts_total": 3340,
-  "own_total": 3340,
+  "posts_total": 3351,
+  "own_total": 3351,
   "window": {
     "oldest": "2023-07-14T02:12:47.101Z",
-    "newest": "2026-12-23T05:45:40.156Z"
+    "newest": "2026-12-24T07:00:37.333Z"
   },
   "runs": [
     {
@@ -276,14 +276,24 @@
       "stops": [
         "posts:reached_since"
       ]
+    },
+    {
+      "run_id": "20261224T070900Z",
+      "status": "ok",
+      "auth": "session",
+      "posts_captured": 29,
+      "since": "2026-12-22",
+      "stops": [
+        "posts:reached_since"
+      ]
     }
   ],
-  "latest_run": "20261223T162808Z",
+  "latest_run": "20261224T070900Z",
   "latest_auth": "session",
   "by_kind": {
-    "post": 854,
-    "quote": 2113,
-    "reply": 373
+    "post": 855,
+    "quote": 2122,
+    "reply": 374
   },
   "by_month": {
     "2023-07": 87,
@@ -324,7 +334,7 @@
     "2026-09": 166,
     "2026-10": 138,
     "2026-11": 213,
-    "2026-12": 133
+    "2026-12": 144
   },
   "by_hour_utc": {
     "10": 25,
@@ -335,27 +345,27 @@
     "15": 208,
     "16": 169,
     "17": 199,
-    "18": 201,
+    "18": 203,
     "19": 182,
-    "20": 185,
-    "21": 155,
-    "22": 143,
+    "20": 186,
+    "21": 158,
+    "22": 144,
     "23": 159,
     "00": 152,
     "01": 156,
     "02": 212,
-    "03": 227,
-    "04": 207,
+    "03": 228,
+    "04": 208,
     "05": 182,
-    "06": 137,
-    "07": 76,
+    "06": 138,
+    "07": 77,
     "08": 42,
     "09": 25
   },
   "truncated": 0,
   "engagement_median_own": {
     "likes": 25,
-    "views": 2890,
+    "views": 2888,
     "reposts": 2
   },
   "top_mentions": [
@@ -374,6 +384,10 @@
     {
       "key": "hktsre",
       "n": 4
+    },
+    {
+      "key": "hrishbhdalal",
+      "n": 3
     },
     {
       "key": "jnconkle",
@@ -428,10 +442,6 @@
       "n": 2
     },
     {
-      "key": "hrishbhdalal",
-      "n": 2
-    },
-    {
       "key": "joejlam",
       "n": 2
     },
@@ -463,7 +473,7 @@
   "top_reply_targets": [
     {
       "key": "astridwilde",
-      "n": 371
+      "n": 372
     },
     {
       "key": "anthropicai",
@@ -513,6 +523,10 @@
       "n": 6
     },
     {
+      "key": "clemissima",
+      "n": 6
+    },
+    {
       "key": "cremieuxrecueil",
       "n": 6
     },
@@ -546,10 +560,6 @@
     },
     {
       "key": "chrislakin",
-      "n": 5
-    },
-    {
-      "key": "clemissima",
       "n": 5
     },
     {
