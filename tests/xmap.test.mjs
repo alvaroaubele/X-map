@@ -412,6 +412,18 @@ test('read budget: signed-in reads of the last 24 hours, across accounts, includ
   for (const h of ['budgeta', 'budgetb']) fs.rmSync(path.join(root, h), { recursive: true });
 });
 
+test('search pacing: waits only when the last 15 minutes hold the allowed number of requests', async () => {
+  const { searchWait } = await import('../tools/xmap/lib/pace.mjs');
+  const min = 60000, now = 100 * min;
+  assert.equal(searchWait([], now, 3), 0);
+  assert.equal(searchWait([80, 90, 99].map(x => x * min), now, 3), 0); // the one from 20 minutes ago no longer counts
+  assert.equal(searchWait([88, 90, 99].map(x => x * min), now, 3), 3 * min); // until the oldest of the three is 15 minutes old
+  // Never more than the limit in any window, whatever the reading speed.
+  const times = []; let t = 0;
+  for (let i = 0; i < 200; i++) { t += 5000; t += searchWait(times, t); times.push(t); }
+  for (const x of times) assert.ok(times.filter(y => y > x - 15 * min && y <= x).length <= 30);
+});
+
 test('capture refuses a signed-in run before the review gate is answered or once the read budget is spent', async () => {
   const { spawnSync } = await import('node:child_process');
   const run = h => spawnSync(process.execPath, [path.join(here, '../tools/xmap/capture.mjs'), h], { env: { ...process.env, XMAP_ROOT: tmp, X_AUTH_TOKEN: 'not-a-real-token' }, encoding: 'utf8' });

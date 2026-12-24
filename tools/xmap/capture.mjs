@@ -22,6 +22,7 @@ import { createRequire } from 'node:module';
 import { ROOT, TOOL_VERSION, accountDir, readJson, writeJson, snowflakeDate, parseArgs, HANDLE_RE, netOperationKept } from './lib/util.mjs';
 import { budgetState } from './lib/budget.mjs';
 import { coverage, incrementalSince } from './lib/coverage.mjs';
+import { searchWait } from './lib/pace.mjs';
 
 const require = createRequire(import.meta.url);
 const args = parseArgs(process.argv.slice(2), { 'allow-logged-out': 'bool', incremental: 'bool', 'until-blocked': 'bool', 'replies-only': 'bool' });
@@ -127,6 +128,8 @@ const NET_MAX = Math.max(400, Math.ceil(maxPosts / 10));
 let timelineError = null;
 let http429 = false; // X's own rate-limit answer to a profile timeline request
 const TIMELINE_OP = /^(User[A-Za-z]*(Tweets|Timeline|Replies|Media)|SearchTimeline)$/;
+const searchTimes = [];
+page.on('request', r => { if (/^https:\/\/([a-z0-9-]+\.)*x\.com\/.*\/SearchTimeline(\?|$)/.test(r.url())) searchTimes.push(Date.now()); });
 page.on('response', async r => {
   try {
     const u = new URL(r.url());
@@ -155,7 +158,7 @@ const manifest = {
 };
 const finish = async (status, detail, code) => {
   manifest.status = status; manifest.stop_detail = detail || ''; manifest.ended_at = new Date().toISOString();
-  manifest.net_responses = netN;
+  manifest.net_responses = netN; manifest.search_requests = searchTimes.length;
   if (fs.existsSync(rawFile)) { fs.writeFileSync(rawFile + '.gz', zlib.gzipSync(fs.readFileSync(rawFile))); fs.unlinkSync(rawFile); }
   writeJson(path.join(runDir, 'run.json'), manifest);
   await browser.close();
@@ -164,6 +167,10 @@ const finish = async (status, detail, code) => {
 };
 const blockedBy = s => (s.login_flow ? 'login_flow' : s.challenge ? 'challenge' : s.rate_limited || http429 ? 'rate_limited' : '');
 const snap = () => page.evaluate(extractSrc);
+const paceSearch = async () => {
+  const ms = searchWait(searchTimes);
+  if (ms > 0) { log(`  search: ${searchTimes.length} requests so far; pausing ${Math.ceil(ms / 1000)} s to stay under X's search limit`); await sleep(ms + jitter(2000, 8000)); }
+};
 
 try {
   if (token) {
@@ -191,6 +198,7 @@ try {
     const rec = { surface, url, since: from, ...(job.until ? { until: job.until } : {}), ...(job.only ? { only: job.only } : {}), steps: 0, new_posts: 0, stop_reason: '' };
     manifest.surfaces.push(rec);
     log(`surface=${surface} ${url} since=${from}`);
+    if (surface === 'search') await paceSearch();
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
     await page.waitForSelector('article', { timeout: 30000 }).catch(() => {});
     await sleep(jitter(2500, 4500));
@@ -273,6 +281,7 @@ try {
         break;
       }
       if (rec.steps % 10 === 0) log(`  ${surface}: steps=${rec.steps} posts=${seen.size} oldest_own=${recentOwn.length ? recentOwn[recentOwn.length - 1].toISOString().slice(0, 10) : '-'}`);
+      if (surface === 'search') await paceSearch();
       // Reading pace: one partial-viewport scroll, then a pause; a longer rest every 25 steps.
       await page.mouse.wheel(0, Math.round(jitter(900, 1300)));
       await sleep(jitter(1800, 4200) * (surface === 'search' ? 1.4 : 1));
