@@ -1,10 +1,10 @@
 {
   "handle": "abudbakri",
-  "posts_total": 9291,
-  "own_total": 9291,
+  "posts_total": 9294,
+  "own_total": 9294,
   "window": {
     "oldest": "2022-04-01T01:42:16.317Z",
-    "newest": "2026-12-22T18:03:21.744Z"
+    "newest": "2026-12-23T20:41:06.567Z"
   },
   "runs": [
     {
@@ -194,14 +194,25 @@
         "posts:reached_since",
         "replies:reached_since"
       ]
+    },
+    {
+      "run_id": "20261224T070810Z",
+      "status": "ok",
+      "auth": "session",
+      "posts_captured": 41,
+      "since": "2026-12-22",
+      "stops": [
+        "posts:reached_since",
+        "replies:reached_since"
+      ]
     }
   ],
-  "latest_run": "20261223T162901Z",
+  "latest_run": "20261224T070810Z",
   "latest_auth": "session",
   "by_kind": {
     "post": 1685,
     "quote": 2517,
-    "reply": 5089
+    "reply": 5092
   },
   "by_month": {
     "2022-04": 2,
@@ -253,7 +264,7 @@
     "2026-09": 365,
     "2026-10": 269,
     "2026-11": 363,
-    "2026-12": 213
+    "2026-12": 216
   },
   "by_hour_utc": {
     "10": 4,
@@ -263,10 +274,10 @@
     "14": 716,
     "15": 813,
     "16": 793,
-    "17": 809,
-    "18": 746,
+    "17": 810,
+    "18": 747,
     "19": 702,
-    "20": 542,
+    "20": 543,
     "21": 507,
     "22": 546,
     "23": 484,
@@ -284,7 +295,7 @@
   "truncated": 0,
   "engagement_median_own": {
     "likes": 22,
-    "views": 4332,
+    "views": 4330,
     "reposts": 5
   },
   "top_mentions": [
@@ -404,11 +415,11 @@
     },
     {
       "key": "bowtiedum",
-      "n": 77
+      "n": 78
     },
     {
       "key": "berbarianwizard",
-      "n": 74
+      "n": 75
     },
     {
       "key": "pgc1a_rb",

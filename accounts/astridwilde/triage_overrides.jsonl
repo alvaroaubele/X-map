@@ -2201,3 +2201,9 @@
 {"id": "2135551963010109760", "keep": true, "reason": "own claim"}
 {"id": "2135539228759212480", "keep": false, "reason": "emoji only"}
 {"id": "2135521150189133936", "keep": true, "reason": "own comment, link"}
+{"id": "2135994034506379286", "keep": true, "reason": "endorses research claim"}
+{"id": "2135958900575002841", "keep": false, "reason": "reaction to art"}
+{"id": "2135867056759374127", "keep": true, "reason": "endorses robotics claim"}
+{"id": "2135854256376967187", "keep": false, "reason": "personal endorsement"}
+{"id": "2135838488306291141", "keep": true, "reason": "own forecast"}
+{"id": "2135805471210852843", "keep": true, "reason": "endorses surveillance claim"}
