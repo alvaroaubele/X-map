@@ -6241,3 +6241,6 @@
 {"id": "2031932035049406795", "keep": false, "reason": "points to a blog without commentary"}
 {"id": "2032154711231774832", "keep": false, "reason": "timeline remark, subject not visible"}
 {"id": "2079719554356515323", "keep": false, "reason": "caption to an image, no protocol or advice in the text"}
+{"id": "2135838129013870659", "keep": false, "reason": "bare reaction"}
+{"id": "2135805210174062862", "keep": false, "reason": "bare reaction"}
+{"id": "2135782585108472276", "keep": false, "reason": "no protocol content"}
