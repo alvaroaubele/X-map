@@ -3599,9 +3599,9 @@
 {"id":"2018825579995525381","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2018823728180961758","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"2018823721461637310","keep":false,"reason":"judged skip: reaction with no protocol content"}
-{"id":"2018821764407861718","keep":true,"reason":"auto: link with commentary"}
+{"id":"2018821764407861718","keep":false,"reason":"judged skip: a comparison with a study of eunuchs; no protocol, result or claim that stands on its own"}
 {"id":"2018821614364975348","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
-{"id":"2018821409016058095","keep":true,"reason":"auto: link with commentary"}
+{"id":"2018821409016058095","keep":false,"reason":"judged skip: a comparison with a study of eunuchs; no protocol, result or claim that stands on its own"}
 {"id":"2018820685343457645","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2018820461619220650","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2018791425924907020","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
@@ -4173,7 +4173,7 @@
 {"id":"2008336310520422440","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"2008289771504738566","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2008268400834080987","keep":true,"reason":"judged keep: rejects acetyl BPC"}
-{"id":"2008198084912955612","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"2008198084912955612","keep":true,"reason":"judged keep: own use of a light panel in the morning"}
 {"id":"2008197535866008007","keep":true,"reason":"auto: substantive length"}
 {"id":"2008017598248784036","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2008001282930544645","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
@@ -8734,7 +8734,7 @@
 {"id":"1877122332050792501","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1877121318308507800","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1877117843411472395","keep":false,"reason":"auto: bare reaction (<=2 words)"}
-{"id":"1877116834551357844","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"1877116834551357844","keep":true,"reason":"judged keep: own HIIT practice: before the Farbood session"}
 {"id":"1877113939131068859","keep":true,"reason":"auto: substantive length"}
 {"id":"1877108564881293633","keep":true,"reason":"auto: substantive length"}
 {"id":"1876869883109032107","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
@@ -10232,7 +10232,7 @@
 {"id":"1832114040971370949","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1832111632836932014","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
 {"id":"1832111541719839182","keep":false,"reason":"auto: bare reaction (<=2 words)"}
-{"id":"1832111278229524663","keep":true,"reason":"auto: substantive length"}
+{"id":"1832111278229524663","keep":false,"reason":"judged skip: the subject is not visible: answered text missing"}
 {"id":"1832110533853765862","keep":false,"reason":"judged skip: reaction or chatter; no protocol content of its own"}
 {"id":"1832110371571953740","keep":false,"reason":"judged skip: reaction or chatter; no protocol content of its own"}
 {"id":"1832110258954891706","keep":true,"reason":"auto: substantive length"}
@@ -11229,7 +11229,7 @@
 {"id":"1808281064294785282","keep":true,"reason":"auto: substantive length"}
 {"id":"1808255223527530717","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
 {"id":"1808255068229214563","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
-{"id":"1808254492741362075","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"1808254492741362075","keep":true,"reason":"judged keep: names a GH dose and timing, possibly a joke"}
 {"id":"1808246971725238364","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
 {"id":"1808246290326999202","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
 {"id":"1808244380085674012","keep":true,"reason":"auto: substantive length"}

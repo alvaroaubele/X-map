@@ -94,7 +94,7 @@ export function protocolView(L, posts, keptFn, asOf, gaps = []) {
   const byId = new Map(posts.map(p => [p.id, p]));
   const day = id => byId.get(id)?.created_at.slice(0, 10) || null;
   const author = id => byId.get(id)?.author;
-  const entries = L.entries.map((e, n) => ({ ...e, n, d: day(e.posts[0]), d2: day(e.posts[e.posts.length - 1]), a: author(e.posts[0]) }))
+  const entries = L.entries.map((e, n) => ({ ...e, n, d: day(e.posts[0]), d2: e.posts.map(day).filter(Boolean).sort().pop() || null, a: author(e.posts[0]) }))
     .sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : b.n - a.n));
   // What moved: walk his own statements oldest first and mark a first report or a new dose per item.
   const seen = {};

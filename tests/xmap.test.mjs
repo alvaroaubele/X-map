@@ -705,6 +705,8 @@ test('protocol ledger: quotes, numbers, named items, routine backing and map cov
   assert.deepEqual([z.status, z.dose.v, z.own, z.advice, z.mentions], ['break', '30mg', 3, 1, 4]);
   assert.equal(v.entries.find(e => e.posts[0] === up).items[0].was, '15mg');
   assert.deepEqual(v.unfiled.map(p => p.id), [fresh]); // newer than read_through: shown as not filed
+  const mixed = ledger(); mixed.entries = [{ ...mixed.entries[0], posts: [first, up, end] }]; mixed.routines = [];
+  assert.equal(protocolView(mixed, posts, () => true, posts[0].created_at).items[0].last, '2026-11-01'); // the newest post dates an entry, whatever the order of its ids
 });
 
 test('the committed dashboard is current with the committed account files (rebuild: bin/xmap dashboard)', async () => {
