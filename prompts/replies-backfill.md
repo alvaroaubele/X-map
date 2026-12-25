@@ -21,8 +21,9 @@ again until the operator says so. `--until-blocked` and a higher `xmap.json` bud
 4. `bin/xmap start abudbakri --search A..B --replies-only --max 2000`, then `bin/xmap status` until it ends. Commit and
    push the raw run at once, whatever the exit code. Apply the stop rule. Exit code 1 may be retried once.
 5. `normalize`. Set `capture.replies_since` in `account.json` to the end of the newest range `gaps` still prints (when it
-   prints `none`, delete the key). A query stored as `empty_search` stays in `gaps`: read that range once more the next day; if it is empty
-   again, treat it as days without replies and say so in Coverage. Then `stats` and `triage`; judge every
+   prints `none`, delete the key). A query stored as `empty_search` stays
+   in `gaps`: read that range once more in a later run. Empty again, with no stored post or quote in it, it counts as
+   days without replies and leaves `gaps` by itself (J17); say so in Coverage. Then `stats` and `triage`; judge every
    `review:` decision against `relevance` in `account.json`, reading the post and the one it answers or quotes, into
    `triage_overrides.jsonl`; read the automatic keeps too (J4). Repeat `triage` until nothing is unjudged.
 6. `bin/xmap dashboard`, `npm test`, `bin/xmap validate abudbakri --data`. Commit, push, one pull request into `main`,

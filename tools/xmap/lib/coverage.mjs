@@ -72,13 +72,39 @@ export function searchIntervals(runDir, surface = 'posts') {
     .map(s => ({ run_id: `${man.run_id}:${s.since}`, stop: s.stop_reason, lo: Date.parse(s.since + 'T00:00:00Z'), hi: Date.parse(s.until + 'T00:00:00Z') }));
 }
 
+// A replies-only query X answered with an empty page in two separate runs, over days with no stored post or quote of the
+// account either (the profile page is a second, independent source for those), found days without replies: they count
+// as read on the replies tab. One empty answer, or one over days the account did post in, stays a gap (LESSONS J10, J17).
+export function silentIntervals(dir, surface) {
+  if (surface !== 'replies') return [];
+  const rawRoot = path.join(dir, 'raw'), found = new Map();
+  for (const r of fs.existsSync(rawRoot) ? fs.readdirSync(rawRoot).sort() : []) {
+    const man = readJson(path.join(rawRoot, r, 'run.json'), null);
+    if (!man || man.auth !== 'session') continue;
+    for (const s of man.surfaces || []) {
+      if (s.surface !== 'search' || s.only !== 'replies' || s.stop_reason !== 'empty_search' || !s.since || !s.until) continue;
+      const k = `${s.since}..${s.until}`;
+      found.set(k, (found.get(k) || new Set()).add(r));
+    }
+  }
+  const twice = [...found].filter(([, runs]) => runs.size >= 2);
+  if (!twice.length) return [];
+  const file = path.join(dir, 'posts.jsonl');
+  if (!fs.existsSync(file)) return [];
+  const dates = readJsonl(file).filter(p => p.kind !== 'repost').map(p => t(p.id));
+  return twice.map(([k, runs]) => {
+    const [since, until] = k.split('..');
+    return { run_id: `${[...runs].pop()}:${since}`, stop: 'empty_search', lo: Date.parse(since + 'T00:00:00Z'), hi: Date.parse(until + 'T00:00:00Z') };
+  }).filter(iv => !dates.some(d => d >= iv.lo && d < iv.hi));
+}
+
 export function coverage(handle, surface = 'posts') {
   const dir = accountDir(handle);
   const acct = readJson(path.join(dir, 'account.json'), {}) || {};
   const rawRoot = path.join(dir, 'raw');
   const runIds = fs.existsSync(rawRoot) ? fs.readdirSync(rawRoot).sort() : [];
   const intervals = runIds.map(r => runInterval(path.join(rawRoot, r), handle, surface)).filter(Boolean);
-  if (intervals.length) intervals.push(...runIds.flatMap(r => searchIntervals(path.join(rawRoot, r), surface)));
+  if (intervals.length) intervals.push(...runIds.flatMap(r => searchIntervals(path.join(rawRoot, r), surface)), ...silentIntervals(dir, surface));
   const startStr = windowStart(acct, runIds[runIds.length - 1], surface);
   if (!intervals.length) return { window_start: startStr, runs: 0, through: null, latest_run_start: null, contiguous: false, gap: null };
   let reach = startStr ? Date.parse(startStr + 'T00:00:00Z') : Math.min(...intervals.map(i => i.lo));
@@ -105,7 +131,7 @@ export function gapsIn(dir, handle, surface = 'posts', from) {
   const rawRoot = path.join(dir, 'raw');
   const runIds = fs.existsSync(rawRoot) ? fs.readdirSync(rawRoot).sort() : [];
   const start = from || windowStart(readJson(path.join(dir, 'account.json'), {}), runIds[runIds.length - 1], surface);
-  const intervals = runIds.map(r => path.join(rawRoot, r)).flatMap(d => [runInterval(d, handle, surface), ...searchIntervals(d, surface)]).filter(Boolean);
+  const intervals = runIds.map(r => path.join(rawRoot, r)).flatMap(d => [runInterval(d, handle, surface), ...searchIntervals(d, surface)]).concat(silentIntervals(dir, surface)).filter(Boolean);
   const out = [];
   if (!start) return out;
   let reach = Date.parse(start + 'T00:00:00Z');
