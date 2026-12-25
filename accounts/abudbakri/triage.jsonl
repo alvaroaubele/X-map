@@ -4554,7 +4554,7 @@
 {"id":"2001814228475490632","keep":true,"reason":"judged keep: 100 mcg product dose"}
 {"id":"2001813283062575305","keep":true,"reason":"auto: substantive length"}
 {"id":"2001809586148536463","keep":true,"reason":"auto: substantive length"}
-{"id":"2001808604387852557","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"2001808604387852557","keep":true,"reason":"judged keep: own reply in the test thread of 2025-12-17: names the compound tested (Epithalon)"}
 {"id":"2001808503166636506","keep":true,"reason":"auto: substantive length"}
 {"id":"2001807042991001857","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"2001801716136841645","keep":true,"reason":"auto: substantive length"}
@@ -8142,7 +8142,7 @@
 {"id":"1887609498577027246","keep":true,"reason":"auto: substantive length"}
 {"id":"1887403708138348732","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"1887372067957547322","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
-{"id":"1887361738926137452","keep":true,"reason":"judged keep: own use: names the DHEA product he uses"}
+{"id":"1887361738926137452","keep":false,"reason":"judged skip: neither the compound nor the practice is visible: answered text missing, no dose or timing"}
 {"id":"1887356875903312094","keep":true,"reason":"auto: substantive length"}
 {"id":"1887355293245579746","keep":true,"reason":"auto: substantive length"}
 {"id":"1887355133824233850","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
@@ -8965,7 +8965,7 @@
 {"id":"1872806731581145425","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1872805845534425429","keep":false,"reason":"judged skip: general commentary on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1872801127731019946","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
-{"id":"1872793951956287752","keep":true,"reason":"judged keep: own use: travels with it (compound in unseen parent)"}
+{"id":"1872793951956287752","keep":false,"reason":"judged skip: neither the compound nor the practice is visible: answered text missing, no dose or timing"}
 {"id":"1872787222703030501","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1872787182307676260","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1872784546024001669","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
@@ -9364,8 +9364,8 @@
 {"id":"1859342367565938788","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1859330828360351873","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1859324830233002009","keep":true,"reason":"auto: link with commentary"}
-{"id":"1859323891031962038","keep":true,"reason":"auto: substantive length"}
-{"id":"1859323482485686341","keep":true,"reason":"judged keep: own use: red screen filter at night"}
+{"id":"1859323891031962038","keep":false,"reason":"judged skip: neither the compound nor the practice is visible: answered text missing, no dose or timing"}
+{"id":"1859323482485686341","keep":false,"reason":"judged skip: neither the compound nor the practice is visible: answered text missing, no dose or timing"}
 {"id":"1859322739678642620","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"1859322625488748728","keep":false,"reason":"judged skip: general commentary on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1859322303684936190","keep":false,"reason":"judged skip: reaction or chatter; no protocol content of its own"}
@@ -9605,7 +9605,7 @@
 {"id":"1850875447435030695","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1850735810791735559","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1850735765988241531","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
-{"id":"1850705342360858627","keep":true,"reason":"judged keep: own use: as a preworkout"}
+{"id":"1850705342360858627","keep":false,"reason":"judged skip: neither the compound nor the practice is visible: answered text missing, no dose or timing"}
 {"id":"1850692155100008566","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1850690190861271382","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
 {"id":"1850689973290205232","keep":false,"reason":"judged skip: reaction or chatter; no protocol content of its own"}
@@ -10248,7 +10248,7 @@
 {"id":"1831812877910773987","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1831803316462088338","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
 {"id":"1831789088057520560","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
-{"id":"1831787731200176545","keep":true,"reason":"judged keep: own use: names the product shown"}
+{"id":"1831787731200176545","keep":false,"reason":"judged skip: neither the compound nor the practice is visible: answered text missing, no dose or timing"}
 {"id":"1831787577558683930","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"1831787505169134006","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1831756934774653357","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
@@ -10369,7 +10369,7 @@
 {"id":"1828536089151520891","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"1828526248450290154","keep":false,"reason":"judged skip: reaction or chatter; no protocol content of its own"}
 {"id":"1828519314988920867","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
-{"id":"1828519201776271515","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
+{"id":"1828519201776271515","keep":true,"reason":"judged keep: states what he does not take: testosterone and other steroids"}
 {"id":"1828506270082703767","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1828498982899007701","keep":true,"reason":"auto: substantive length"}
 {"id":"1828498826271039881","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
@@ -10530,7 +10530,7 @@
 {"id":"1823804304358273241","keep":true,"reason":"auto: substantive length"}
 {"id":"1823803853869093011","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
 {"id":"1823803475517694406","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
-{"id":"1823803427799126135","keep":true,"reason":"auto: substantive length"}
+{"id":"1823803427799126135","keep":false,"reason":"judged skip: neither the compound nor the practice is visible: answered text missing, no dose or timing"}
 {"id":"1823802889850249516","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1823802822888239542","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1823802476732276739","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
@@ -10538,7 +10538,7 @@
 {"id":"1823783118794576014","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1823782025041731605","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1823778612820238361","keep":false,"reason":"auto: bare reaction (<=2 words)"}
-{"id":"1823754323496690147","keep":true,"reason":"auto: substantive length"}
+{"id":"1823754323496690147","keep":false,"reason":"judged skip: neither the compound nor the practice is visible: answered text missing, no dose or timing"}
 {"id":"1823751512381907103","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1823751000454521163","keep":true,"reason":"auto: substantive length"}
 {"id":"1823725101726228660","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
@@ -10765,8 +10765,8 @@
 {"id":"1817655449258467683","keep":true,"reason":"auto: substantive length"}
 {"id":"1817654662579069158","keep":true,"reason":"auto: substantive length"}
 {"id":"1817653915099578527","keep":true,"reason":"judged keep: add baking soda (bath in unseen parent)"}
-{"id":"1817653823651057847","keep":true,"reason":"auto: substantive length"}
-{"id":"1817653798162268419","keep":true,"reason":"auto: substantive length"}
+{"id":"1817653823651057847","keep":false,"reason":"judged skip: neither the compound nor the practice is visible: answered text missing, no dose or timing"}
+{"id":"1817653798162268419","keep":false,"reason":"judged skip: neither the compound nor the practice is visible: answered text missing, no dose or timing"}
 {"id":"1817653517999575357","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1817652910706315345","keep":true,"reason":"auto: substantive length"}
 {"id":"1817648768847839420","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
@@ -10901,7 +10901,7 @@
 {"id":"1813048884643700874","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
 {"id":"1813048315300487279","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1813041017815462087","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
-{"id":"1813038871753711907","keep":true,"reason":"judged keep: own use: in his post-operative protocol"}
+{"id":"1813038871753711907","keep":false,"reason":"judged skip: neither the compound nor the practice is visible: answered text missing, no dose or timing"}
 {"id":"1813038711497760973","keep":true,"reason":"auto: substantive length"}
 {"id":"1813024711162667255","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
 {"id":"1813007627351433665","keep":false,"reason":"judged skip: general commentary on health or life; no intervention, mechanism, result, study or tie"}
