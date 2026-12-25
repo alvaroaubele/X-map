@@ -5557,7 +5557,7 @@
 {"id":"1965579003814903895","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1965577154621833457","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"1965485511939944577","keep":false,"reason":"auto: stock filler phrase"}
-{"id":"1965485443774107763","keep":true,"reason":"judged keep: names the red light device he uses"}
+{"id":"1965485443774107763","keep":true,"reason":"judged keep: own use: Mirror Skin"}
 {"id":"1965484594431754265","keep":true,"reason":"auto: substantive length"}
 {"id":"1965484060333277568","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1965481795446784074","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
@@ -13574,7 +13574,7 @@
 {"id":"1763772066917122056","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
 {"id":"1763768367826219041","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1763765739373425127","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
-{"id":"1763765570552647802","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
+{"id":"1763765570552647802","keep":true,"reason":"judged keep: claim about an effect of TRT, estrogen and HCG"}
 {"id":"1763763455486767182","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1763698950748684731","keep":true,"reason":"auto: substantive length"}
 {"id":"1763697510944772485","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
