@@ -603,6 +603,19 @@ test('replies tab: the answered post is context, not a post; its window is judge
   assert.ok(!coverage(h, 'replies').contiguous);
   acct('2026-12-15');
   assert.ok(coverage(h, 'replies').contiguous);
+
+  // A replies-only query that came back empty is a gap; empty in a second run too, over days without a stored post or
+  // quote, it found silent days. Over days the account did post in, it stays a gap however often it is empty.
+  acct();
+  const { gaps } = await import('../tools/xmap/lib/coverage.mjs');
+  const emptyRun = (id, since, until) => { const d = path.join(dir, 'raw', id); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'run.json'), JSON.stringify({ run_id: id, auth: 'session', status: 'ok', started_at: '2026-12-20T09:00:00Z', surfaces: [{ surface: 'search', only: 'replies', since, until, stop_reason: 'empty_search', new_posts: 0 }] })); };
+  const silent = d => gaps(h, 'replies', d).some(g => g.since === d);
+  emptyRun('20261220T090000Z', '2024-01-20', '2024-01-25');
+  assert.ok(silent('2024-01-20'));
+  emptyRun('20261221T090000Z', '2024-01-20', '2024-01-25');
+  assert.ok(!silent('2024-01-20'));
+  emptyRun('20261220T091000Z', '2024-01-30', '2024-02-04'); emptyRun('20261221T091000Z', '2024-01-30', '2024-02-04');
+  assert.ok(silent('2024-01-30')); // the account's own post of 1 February
   fs.rmSync(dir, { recursive: true });
 });
 
