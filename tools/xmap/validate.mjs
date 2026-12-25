@@ -11,7 +11,7 @@ import path from 'node:path';
 import { accountDir, readJson, readJsonl, snowflakeDate, cmpIdDesc, parseArgs } from './lib/util.mjs';
 import { timelineOwnIds, loadNet } from './lib/net.mjs';
 import { checkProtocols } from './lib/protocols.mjs';
-import { coverage, runInterval, windowStart } from './lib/coverage.mjs';
+import { coverage, runInterval, windowStart, gaps, awaitsReread } from './lib/coverage.mjs';
 
 export const MAP_SECTIONS = ['Identity', 'Coverage', 'Themes', 'Theses and claims', 'Positions and predictions', 'Network', 'Sources and links', 'Signal posts', 'Open questions'];
 const norm = s => s.normalize('NFKC').replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/\s+/g, ' ').trim().toLowerCase();
@@ -100,9 +100,11 @@ export function validate(handle, opts = {}) {
   const apiOwn = new Set(runDirs.flatMap(d => timelineOwnIds(d, handle)));
   if (apiOwn.size) {
     const inWindow = [...apiOwn].filter(id => { const d = snowflakeDate(id); return !since || !d || d >= since; });
-    const lost = inWindow.filter(id => !byId.has(id));
-    check('xcheck.timeline_ids_captured', !lost.length, `api_own_in_window=${inWindow.length} missing_from_posts=${lost.length}${lost.length ? ' e.g. ' + lost.slice(0, 5).join(',') : ''}`);
-    const net = loadNet(runDirs); let both = 0, apiQ = 0; const diff = [];
+    const net = loadNet(runDirs), absent = inWindow.filter(id => !byId.has(id));
+    const unread = absent.length && sinceStr ? gaps(handle, 'replies', sinceStr) : [];
+    const lost = absent.filter(id => !awaitsReread(id, net.get(id), unread)), later = absent.length - lost.length;
+    check('xcheck.timeline_ids_captured', !lost.length, `api_own_in_window=${inWindow.length} missing_from_posts=${lost.length}${lost.length ? ' e.g. ' + lost.slice(0, 5).join(',') : ''}${later ? ` replies_in_unread_stretch=${later} (bin/xmap gaps ${handle} replies)` : ''}`);
+    let both = 0, apiQ = 0; const diff = [];
     for (const id of apiOwn) {
       const p = byId.get(id), n = net.get(id);
       if (!p || !n) continue;

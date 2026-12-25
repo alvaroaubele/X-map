@@ -26,6 +26,7 @@ function info(t) {
     id: t.rest_id, handle: screenName(t), urls, full_text: (note && note.text) || null,
     views: t.views && /^\d+$/.test(String(t.views.count ?? '')) ? Number(t.views.count) : null,
     in_reply_to_id: L.in_reply_to_status_id_str || null, in_reply_to: L.in_reply_to_screen_name || null,
+    conversation_id: L.conversation_id_str || null,
     quoted_id: L.quoted_status_id_str || (isTweet(q) ? q.rest_id : null),
     quoted: isTweet(q) ? info(q) : null,
   };

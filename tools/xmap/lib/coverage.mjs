@@ -116,6 +116,16 @@ export function gapsIn(dir, handle, surface = 'posts', from) {
   return out;
 }
 
+// Whether a post X served is a reply dated in a stretch gaps() still lists for replies. A search that stopped partway
+// leaves answers X had already sent; the batch that closes the gap reads them again, so they are not lost posts. Once
+// no gap holds the date, the same post counts as missing. An answer to a deleted post has no in_reply_to_id; it still
+// belongs to a conversation another post started.
+export function awaitsReread(id, rec, ranges) {
+  const d = snowflakeDate(id);
+  const reply = rec && (rec.in_reply_to_id || (rec.conversation_id && rec.conversation_id !== id));
+  return !!(reply && d) && ranges.some(g => d >= new Date(g.since + 'T00:00:00Z') && d < new Date(g.until + 'T00:00:00Z'));
+}
+
 // The --since an incremental capture uses: one day before the end of the contiguous stretch, so the run overlaps what
 // is stored and its reached_since stop joins the chain. With no contiguous stretch it is the window start: a full read.
 export function incrementalSince(cov) {

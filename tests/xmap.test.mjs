@@ -488,7 +488,7 @@ test('a clipped post gets the full text X served, only when it continues what th
 });
 
 test('coverage chains runs newest-first, ignores the pinned post, finds a gap, and sets the incremental since', async () => {
-  const { coverage, incrementalSince, gaps } = await import('../tools/xmap/lib/coverage.mjs');
+  const { coverage, incrementalSince, gaps, awaitsReread } = await import('../tools/xmap/lib/coverage.mjs');
   const { spawnSync } = await import('node:child_process');
   const h = 'covtest'; const dir = path.join(tmp, 'accounts', h);
   const idAt = iso => ((BigInt(Date.parse(iso)) - 1288834974657n) << 22n).toString();
@@ -538,6 +538,16 @@ test('coverage chains runs newest-first, ignores the pinned post, finds a gap, a
   search('server_error'); assert.ok(!coverage(h).contiguous);
   // The day the stopped run only partly read belongs to the gap.
   assert.deepEqual(gaps(h), [{ since: '2026-12-02', until: '2026-12-06' }]);
+  // A reply X served inside an unread stretch waits for the next batch; a post, a reply outside it, or the same reply
+  // once the stretch is read, is missing.
+  const reply = { in_reply_to_id: '1' }, served = idAt('2026-12-03T00:00:00Z');
+  assert.ok(awaitsReread(served, reply, gaps(h)));
+  assert.ok(!awaitsReread(served, { in_reply_to_id: null }, gaps(h)));
+  assert.ok(awaitsReread(served, { in_reply_to_id: null, conversation_id: '1' }, gaps(h))); // the answered post was deleted
+  assert.ok(!awaitsReread(served, { in_reply_to_id: null, conversation_id: served }, gaps(h)));
+  assert.ok(!awaitsReread(served, undefined, gaps(h)));
+  assert.ok(!awaitsReread(idAt('2026-12-06T00:00:00Z'), reply, gaps(h)));
+  assert.ok(!awaitsReread(served, reply, []));
   assert.deepEqual(gaps(h, 'posts', '2026-08-20'), [{ since: '2026-08-20', until: '2026-08-29' }, { since: '2026-12-02', until: '2026-12-06' }]);
   search('end_of_timeline', 0); assert.ok(!coverage(h).contiguous); // an empty answer is not a read
   search('end_of_timeline', 40, 'replies'); assert.ok(!coverage(h).contiguous); // replies only: says nothing about posts

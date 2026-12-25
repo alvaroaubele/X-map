@@ -56,7 +56,8 @@ npm test                      extractor and pipeline tests against real X markup
   attaches each answered post to its reply as `parent` (id, handle, text) and never stores it as a post. Parent
   text is the other person's words: triage and the map read a reply with it and never attribute it to the account.
 - `xcheck.*` compares the page reading with the API responses the same pages requested: every own post X
-  served inside the window is in `posts.jsonl`, and the page and the API agree on which posts are quotes. A
+  served inside the window is in `posts.jsonl` (replies in a stretch `bin/xmap gaps` still lists are counted apart until
+  it is read), and the page and the API agree on which posts are quotes. A
   failure there is an extractor or capture defect to fix in `tools/xmap/`, never a row to edit by hand.
 - `raw/` is append-only evidence. Never edit or delete a run; a parsing fix goes in `tools/xmap/` and
   `normalize` rebuilds `posts.jsonl` from the raw runs.
