@@ -3,11 +3,10 @@
   "added": "2026-12-22",
   "gate": {
     "confirmed": "2026-12-22",
-    "note": "Operator, 2026-12-22: \"Let's go up to Jan-2024, no replies (yet).\" The other drafted settings (relevance rule, endorsement clause, amplification) were offered as staying unless changed, and no change was asked for. Operator, later on 2026-12-22: \"complete de profile in one run. If you finish the post and there is still no block from X, then continue with the replies\". Operator, 2026-12-23: chose \"Allow search, this account\" for the months the profile page fails to reach. replies_since is not the operator's choice: X ended the session on 2026-12-23 04:30 UTC (run 20261223T042635Z, login_flow), so replies were complete from 2026-02-11 on, and for January to May 2024 through search. Operator, 2026-12-23, on reading the missing replies of June 2024 to February 2026: \"OK. Spread them on the next days\". replies_since moves back with every batch (prompts/replies-backfill.md)."
+    "note": "Operator, 2026-12-22: \"Let's go up to Jan-2024, no replies (yet).\" The other drafted settings (relevance rule, endorsement clause, amplification) were offered as staying unless changed, and no change was asked for. Operator, later on 2026-12-22: \"complete de profile in one run. If you finish the post and there is still no block from X, then continue with the replies\". Operator, 2026-12-23: chose \"Allow search, this account\" for the months the profile page fails to reach. replies_since is not the operator's choice: X ended the session on 2026-12-23 04:30 UTC (run 20261223T042635Z, login_flow), so replies were complete from 2026-02-11 on, and for January to May 2024 through search. Operator, 2026-12-23, on reading the missing replies of June 2024 to February 2026: \"OK. Spread them on the next days\". The last batch closed the gap on 2026-12-25 (operator, same day: \"push a bit more on replies, go until 8,000\"), so replies_since is gone and the replies window is the posts window."
   },
   "capture": {
     "since": "2024-01-01",
-    "replies_since": "2025-05-09",
     "surfaces": [
       "posts",
       "replies"
