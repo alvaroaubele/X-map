@@ -2207,3 +2207,8 @@
 {"id": "2135854256376967187", "keep": false, "reason": "personal endorsement"}
 {"id": "2135838488306291141", "keep": true, "reason": "own forecast"}
 {"id": "2135805471210852843", "keep": true, "reason": "endorses surveillance claim"}
+{"id": "2136297939949805853", "keep": true, "reason": "own remark with substance"}
+{"id": "2136175756959268890", "keep": false, "reason": "two-word quip"}
+{"id": "2136153619452096739", "keep": false, "reason": "joke, no content"}
+{"id": "2136135090644148334", "keep": false, "reason": "bare reaction"}
+{"id": "2136004608342556876", "keep": true, "reason": "own opinion claim"}
