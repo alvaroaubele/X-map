@@ -1,10 +1,10 @@
 {
   "handle": "abudbakri",
-  "posts_total": 9790,
-  "own_total": 9790,
+  "posts_total": 9794,
+  "own_total": 9794,
   "window": {
     "oldest": "2022-04-01T01:42:16.317Z",
-    "newest": "2026-12-23T20:41:06.567Z"
+    "newest": "2026-12-25T04:10:26.455Z"
   },
   "runs": [
     {
@@ -223,14 +223,25 @@
         "search:end_of_timeline",
         "search:blocked:rate_limited"
       ]
+    },
+    {
+      "run_id": "20261225T070816Z",
+      "status": "ok",
+      "auth": "session",
+      "posts_captured": 34,
+      "since": "2026-12-23",
+      "stops": [
+        "posts:reached_since",
+        "replies:reached_since"
+      ]
     }
   ],
-  "latest_run": "20261224T092337Z",
+  "latest_run": "20261225T070816Z",
   "latest_auth": "session",
   "by_kind": {
     "post": 1688,
     "quote": 2517,
-    "reply": 5585
+    "reply": 5589
   },
   "by_month": {
     "2022-04": 2,
@@ -282,18 +293,18 @@
     "2026-09": 365,
     "2026-10": 269,
     "2026-11": 363,
-    "2026-12": 216
+    "2026-12": 220
   },
   "by_hour_utc": {
     "10": 4,
-    "11": 22,
+    "11": 23,
     "12": 123,
     "13": 484,
     "14": 742,
     "15": 849,
     "16": 848,
     "17": 849,
-    "18": 789,
+    "18": 790,
     "19": 736,
     "20": 577,
     "21": 530,
@@ -301,9 +312,9 @@
     "23": 498,
     "00": 463,
     "01": 491,
-    "02": 492,
+    "02": 493,
     "03": 313,
-    "04": 217,
+    "04": 218,
     "05": 109,
     "06": 40,
     "07": 15,
@@ -313,7 +324,7 @@
   "truncated": 0,
   "engagement_median_own": {
     "likes": 20,
-    "views": 3730,
+    "views": 3723,
     "reposts": 5
   },
   "top_mentions": [
@@ -429,7 +440,7 @@
     },
     {
       "key": "drcamrx",
-      "n": 110
+      "n": 111
     },
     {
       "key": "berbarianwizard",
@@ -445,7 +456,7 @@
     },
     {
       "key": "zedzies",
-      "n": 85
+      "n": 86
     },
     {
       "key": "hubermanlab",
