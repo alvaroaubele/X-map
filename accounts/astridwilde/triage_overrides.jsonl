@@ -612,7 +612,7 @@
 {"id": "2012259406994612444", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "2011876323321590023", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "2011697532758606325", "keep": true, "reason": "position (semicap)"}
-{"id": "2011653049287405737", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
+{"id": "2011653049287405737", "keep": true, "reason": "endorsement:claim (yshan2u: VerseCrafter, explicit 4D geometric control for video world models without retraining; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "2011603051417862151", "keep": true, "reason": "forecast (unicorn)"}
 {"id": "2011595309512867952", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "2011566618845831219", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
@@ -695,7 +695,7 @@
 {"id": "1995935983880253627", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1995628844439798071", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1995485650800574744", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
-{"id": "1994995747138539972", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
+{"id": "1994995747138539972", "keep": true, "reason": "endorsement:claim (vladtenev: Harmonic's Aristotle proved Erdos Problem #124 in Lean by itself; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "1994461180883046409", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1994175510914445610", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1994057064789037222", "keep": true, "reason": "model result vs SAM3"}
@@ -751,7 +751,7 @@
 {"id": "1982464296270623041", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1982329852016668756", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1981953963009479158", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
-{"id": "1981945014336008527", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
+{"id": "1981945014336008527", "keep": true, "reason": "endorsement:claim (stash_pomichter: multi-story autonomous navigation out of the box on any robot, open source; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "1981905812114280578", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1981750715132580307", "keep": true, "reason": "claim"}
 {"id": "1981748369585590628", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
@@ -933,7 +933,7 @@
 {"id": "1919821421187866928", "keep": true, "reason": "endorsement:position"}
 {"id": "1919174038309458162", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1918439799847043291", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
-{"id": "1918350687496487090", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
+{"id": "1918350687496487090", "keep": true, "reason": "endorsement:claim (MattNiessner: Pixel3DMM, highly accurate single-image 3D face reconstruction; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "1917986151333614042", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1917760067807633886", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1917409877280055420", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
@@ -1045,7 +1045,7 @@
 {"id": "1877251140649197813", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1877115708456194048", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1877061807484907992", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
-{"id": "1876783909804867771", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
+{"id": "1876783909804867771", "keep": true, "reason": "endorsement:claim (rtnarch: transplanted islet cells survived without immunosuppression for the first time (Sana Biotechnology); approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "1876666200979087382", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1876439169146470844", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
 {"id": "1876086041947619450", "keep": false, "reason": "no claim, position, number or disclosure in own words"}
@@ -1282,7 +1282,7 @@
 {"id": "1741666513646682434", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1742384919559713260", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1742393857973903408", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "1746162024571371657", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "1746162024571371657", "keep": true, "reason": "own claim and self-disclosure: Freya's impact on it and friends who make animation tools; Shader Forge the best Unity plugin ever made (verifier round 1 of 2026-12-28)"}
 {"id": "1746283138450657774", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1746283570535207394", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1748567743824281774", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1446,7 +1446,7 @@
 {"id": "1920630779719151676", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1920655535508017581", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1921037901527163011", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id": "1921237383741141207", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id": "1921237383741141207", "keep": true, "reason": "own claim: any top-angel-investors list without Cyan Banister is measuring the wrong thing (verifier round 1 of 2026-12-28)"}
 {"id": "1921593310365315292", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1921953146647060914", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1922112537308409962", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1867,7 +1867,7 @@
 {"id": "2084897847103893636", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "2085210393329467414", "keep": false, "reason": "long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id": "1687108120991129600", "keep": false, "reason": "curiosity about another account, no claim"}
-{"id": "1882073376203923822", "keep": false, "reason": "endorses a one-line tool remark ('uv just works'), no substantive claim"}
+{"id": "1882073376203923822", "keep": true, "reason": "endorsement:claim (kalomaze: uv just works; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "1883186503565881645", "keep": true, "reason": "endorsement:forecast"}
 {"id": "1894865816681881734", "keep": true, "reason": "endorsement:position"}
 {"id": "1908881348007502311", "keep": true, "reason": "endorsement:position"}
@@ -1928,99 +1928,99 @@
 {"id": "2115235119292469400", "keep": true, "reason": "own advice with a link"}
 {"id": "2117851365288624311", "keep": true, "reason": "endorsement:claim (its own datacenter-ballot forecast unfolding)"}
 {"id": "2126204678702792894", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2123984490825646355", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2123984490825646355", "keep": true, "reason": "endorsement:claim (ginojirat: diffusion models that choose their own image tokenization; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2123127734469906661", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2121974472135889159", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2121720338316943642", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2121119080086446136", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2121091788295618672", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2120570191977529747", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2120570191977529747", "keep": true, "reason": "endorsement:position (PalatialSim: egocentric, dex-umi and tele-op data have failed for manipulation; simulation will solve it; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2120018487343255567", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2119482719856201990", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2119482719856201990", "keep": true, "reason": "endorsement:claim (GoodfireAI: mechanistic shaping turns model internals into training feedback, used against reward hacking and sycophancy; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "2118794854167904564", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2117891075402871172", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2117844083330912762", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2117696327698309505", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2117288891489382803", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2117116294160097497", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2117116294160097497", "keep": true, "reason": "endorsement:claim (tanayj: Amazon has over 1M robots and doubled its robotic arms in 2026; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2115494992445841512", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2115489349471207706", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2113306552476291149", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2113003328124981323", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2112275094513058106", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2113306552476291149", "keep": true, "reason": "endorsement:claim (kevinweil: Warp Sciences, AI and robotics for drug discovery, a $215M Series A; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id": "2113003328124981323", "keep": true, "reason": "endorsement:claim (MarathonFusion: mercury turned into stable gold, a plasma-centrifuge isotope record, a fusion reactor in San Francisco; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "2112275094513058106", "keep": true, "reason": "endorsement:claim (michellechen: clairic, a system one model for extracting and predicting values from unstructured inputs; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "2111967470634619122", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2110617916760834269", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2110506304704016649", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2110089760601723159", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2109459595588731386", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2109459595588731386", "keep": true, "reason": "endorsement:claim (bigospeedrun: a Lean-verified 3SUM record of O(n^1.962); approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2109426473170088011", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2108584474179244506", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2108214931082678328", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2108584474179244506", "keep": true, "reason": "endorsement:position (Ultraroboticsco: $62M raised; deployment is the bottleneck in robotics; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "2108214931082678328", "keep": true, "reason": "endorsement:claim (0xdoug: a further tightening of the integer-multiplication bound on OpenAI problem #109; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "2107966251624698184", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2107943864128639201", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2105331952052314495", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2107943864128639201", "keep": true, "reason": "endorsement:claim (0xdoug: a further tightening of the bound on OpenAI Problem #109 (integer multiplication); approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "2105331952052314495", "keep": true, "reason": "endorsement:claim (rclegateyang: robots are cost-competitive for 0.3% of US working hours; at past price declines 40 years to reach 10%; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "2105041803946901516", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2103536774647836784", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2102947008793161783", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2102412527468494954", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2101761255824368060", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2102947008793161783", "keep": true, "reason": "endorsement:claim (jackyk02: CLM-8B, up to 9x faster inference than Jev at comparable performance, new SOTA on agentic coding benchmarks; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id": "2102412527468494954", "keep": true, "reason": "endorsement:claim (0xSigil: Husky, an inference engine up to 4.5x faster than Apple's MLX; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id": "2101761255824368060", "keep": true, "reason": "endorsement:position (romanelli_bio: early hires you want create momentum; pitch them the biggest unsolved thing; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "2101328251691880578", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2101219937310171576", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2101215527691559327", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2101219937310171576", "keep": true, "reason": "endorsement:claim (trycua: CUA-S1, small specialized system one models for computer use, the first open-sourced; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id": "2101215527691559327", "keep": true, "reason": "endorsement:claim (taroleo: a 4B model distilled from DeepSeek V4 Flash judgments surpasses its teacher at one-twentieth the size; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "2100603910054432942", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2099831543732596931", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2097381461523644461", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2097336061592842489", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2097381461523644461", "keep": true, "reason": "endorsement:claim (OpenAI: a solution to the Navier-Stokes Millennium Prize Problem, produced by agents; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "2097336061592842489", "keep": true, "reason": "endorsement:claim (AnimaAnandkumar: a stable singularity found for 3D Euler; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2095673021805842649", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2095587238772122063", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2094863281383190800", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2094860783666794512", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2094863281383190800", "keep": true, "reason": "endorsement:claim (claudeai: Claude Fable 5.1 and Mythos 5.1, the world's most advanced models for coding and knowledge work; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id": "2094860783666794512", "keep": true, "reason": "endorsement:claim (theworldlabs: Atlas, \"the world's first multimodal world model\" with pixel-perfect camera control; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2093051607135228227", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2091286240221905359", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2089779896642126148", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2089779896642126148", "keep": true, "reason": "endorsement:claim (parmita: lease signed for an Arizona biofactory; plans for Luma over three years; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2081705406863433927", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2081652692334813320", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2080401450828751277", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2077938670586462553", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2077623722719277158", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2080401450828751277", "keep": true, "reason": "endorsement:claim (Etched: $300M Series C at $10.3B; a 10-MW production facility; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "2077938670586462553", "keep": true, "reason": "endorsement:claim (tonyzzhao: ACT-2 Preview, 99% zero-shot success in unseen homes; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "2077623722719277158", "keep": true, "reason": "endorsement:position (noah_schochet: a $115M raise; America has lost the ability to build and the company will restore it; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "2077363832817930362", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2076710230965334259", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2076218560230408235", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2075287444547948859", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2075272917458587838", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2074997767219621969", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2076710230965334259", "keep": true, "reason": "endorsement:position (parmita: AI can end disease, \"only if we give it something worth seeing\"; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "2076218560230408235", "keep": true, "reason": "endorsement:claim (willcb: continual RL is a semi-synthetic task loop mined from traces and evolving sims; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id": "2075287444547948859", "keep": true, "reason": "endorsement:claim (Precigenetics: ferroptosis recorded label-free in real time; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "2075272917458587838", "keep": true, "reason": "endorsement:position (distributionat: selling data to a big lab takes an eval, scaling plots, audits and a researcher contact; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id": "2074997767219621969", "keep": false, "reason": "teaser of a product unveiling (\"Tomorrow we're unveiling\"), no claim to endorse; skipped like 2093051607135228227 (verifier round 3)"}
 {"id": "2073902071024427391", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2069619580503552336", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2067320596661498051", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2066351133023699273", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2060023304975700296", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2058614944418222352", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2056963634233057789", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2054413476454662298", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2069619580503552336", "keep": true, "reason": "endorsement:claim (QianzhongChen: SARM2, a stage-aware reward model; folding shorts from 58% to 100%; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id": "2067320596661498051", "keep": true, "reason": "endorsement:claim (ritvik_singh9: ABC, the largest teleop dataset to date; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "2066351133023699273", "keep": true, "reason": "endorsement:claim (GZinMetaverse: a synchronized multimodal capture rig for Physical AI training; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "2060023304975700296", "keep": true, "reason": "endorsement:claim (mpan31415: touch matters for dexterous manipulation but is hard to use in sim-to-real RL; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id": "2058614944418222352", "keep": true, "reason": "endorsement:claim (jiqizhixin: OPUS selects the most impactful pre-training data at every iteration; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id": "2056963634233057789", "keep": true, "reason": "endorsement:claim (GordonWetzstein: Spectral Progressive Diffusion grows resolution during denoising; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id": "2054413476454662298", "keep": true, "reason": "endorsement:claim (ihorbeaver: Loop Model 1, 20x the throughput per unit of data of Pi06 + RLT on zip-tie insertion; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2054200179470028862", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2052833933361139984", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2052833933361139984", "keep": true, "reason": "endorsement:claim (Trinkle23897: Codex grew programmatic policies with no neural nets, max score on Breakout; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "2051163572097675408", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2046725256124227978", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2046725256124227978", "keep": true, "reason": "endorsement:claim (_OutofMemory_: sim-and-real co-training works through aligned and discernible representations; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "2041925542279311816", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2041233991991521392", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2038914399029846191", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2038856608844046694", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2034327718465245544", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2034327718465245544", "keep": true, "reason": "endorsement:claim (wildmindai: WorldCam, playable 3D worlds generated live by AI; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2033977667251540322", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2032541197332554069", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2031623043848745084", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2029402710320263346", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2029097442071986640", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2029033556031471960", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2028466137521086589", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2026747661404327944", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2028466137521086589", "keep": true, "reason": "endorsement:position (Cryptopathic: betting markets should not be allowed to exist; their rules are a tool to scam you; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id": "2026747661404327944", "keep": true, "reason": "endorsement:claim (moonlake: a world model that keeps multimodal state under actions; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2024685125729165483", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2023962982003138659", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2023630124038369425", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2022512746634588565", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2022003966985613828", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2022003966985613828", "keep": true, "reason": "endorsement:claim (chen_hongyi_: VIDEOMANIP, dexterous manipulation from monocular human video alone; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2021314181715099724", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "2016358904817713650", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "2016358904817713650", "keep": true, "reason": "endorsement:claim (issei_y: 3D point clouds and tracking from camera video without LiDAR; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2016065482445729860", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2012225292173980068", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2007356816792137811", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
@@ -2028,34 +2028,34 @@
 {"id": "2005803401767199029", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2004083357328855084", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2002740889257714089", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1999734060302893416", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1999734060302893416", "keep": true, "reason": "endorsement:position (Majumdar_Ani: generalist robots need a generalist evaluator; Gemini Robotics policies evaluated in a Veo world simulator; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "1998247266243797156", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1997501877366452722", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1997081270162194727", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1995716446261813378", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1995716446261813378", "keep": true, "reason": "endorsement:claim (carlo_sferrazza: Amazon FAR open-sources Holosoma, a full-stack sim-to-real codebase for humanoids; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "1995376401474806153", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1994934286940868882", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1994473095911059763", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1994934286940868882", "keep": true, "reason": "endorsement:claim (parmita: still label-free imaging, \"a new dimension at preci\"; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "1994473095911059763", "keep": true, "reason": "endorsement:claim (JayLEE_0301: TraceGen, a scene-centric 3D trace space shared across humans and robots; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "1988995037947130230", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1988994508470776164", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1985674437992333657", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1988994508470776164", "keep": true, "reason": "endorsement:claim (robotsdigest: Kinematify turns any image or text into a 3D model of a movable object; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "1985674437992333657", "keep": true, "reason": "endorsement:claim (Winniechen02: GenDexHand, generated dexterous-hand tasks; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "1983836718093758482", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1981128464771186730", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1979021487722885219", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1981128464771186730", "keep": true, "reason": "endorsement:claim (yigitkkorkmaz: value-based RL is usually limited to discrete actions; a paper on Q-learning for continuous control; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id": "1979021487722885219", "keep": true, "reason": "endorsement:claim (zhang_yunzhi: Ctrl-VI, video sampling with user controls; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "1976484450927263868", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1976125616589242843", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1976125616589242843", "keep": true, "reason": "endorsement:claim (sincethestudy: Bracket Bot is bringing robotics SLAM to $10 sensors; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "1975215835137618281", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1975083108975407164", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1975072564956553605", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1974992054087487962", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1974992054087487962", "keep": true, "reason": "endorsement:claim (eyelinestudios: FlashDepth, real-time high-resolution depth from streaming video; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "1973399250798043493", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1971419301279392246", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1971419301279392246", "keep": true, "reason": "endorsement:claim (SkildAI: an omni-bodied robot brain that keeps moving damaged or new bodies; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "1968814546350465512", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1965094086060507511", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1964089010764062997", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1963314162207199367", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1956038959412486230", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1952775010805817385", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1963314162207199367", "keep": true, "reason": "endorsement:claim (ExaAILabs: $85M Series B at $700M; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "1956038959412486230", "keep": true, "reason": "endorsement:claim (dwarkesh_sp: another $500,000 of donations matched for farmkind_giving; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "1952775010805817385", "keep": true, "reason": "endorsement:claim (GoogleDeepMind: Genie 3, live interactive world generation at 720p and 24 FPS; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "1947686552639078837", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1946296206155722769", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1939413866980737320", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
@@ -2072,32 +2072,32 @@
 {"id": "1877062121940222247", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1876333274106323322", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1869165059211210758", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1867365152502558968", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1867365152502558968", "keep": true, "reason": "endorsement:position (talesoflola: advice to men on choosing flowers for a date; presentation is everything; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "1856237005371298230", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1856006370278961227", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1851446930913554529", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1850684268881854710", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1846016520637309408", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1846016520637309408", "keep": true, "reason": "endorsement:claim (_marleyx: two new brain-imaging methods tested in a home-built lab; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "1843458225901117477", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1832866977985212536", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1805409587677610355", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1805409587677610355", "keep": true, "reason": "endorsement:claim (wikileaks: Julian Assange is free; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "1747824106257764522", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1746771227384086619", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1746732607440834790", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1745838789480812926", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1745196277720404274", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1745196277720404274", "keep": true, "reason": "endorsement:position (catehall: agency is a learnable skill; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "1737692413806981211", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1735447427359084977", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1727422648991559798", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1702727158295306284", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1700630404418699274", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1700630404418699274", "keep": true, "reason": "endorsement:claim (PopDataMusic: Laufey's Bewitched set the all-time record for a jazz album debut on Spotify; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "1699047106584182849", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1696923003567718724", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1695977864112533505", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1695217028813262912", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1694887645099540551", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1691508230168735744", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id": "1689532613290262528", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id": "1689532613290262528", "keep": true, "reason": "endorsement:claim (thjr19: NuScale's first customer asks the NRC to start early construction; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "1684935329680343040", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "1683939169159245828", "keep": false, "reason": "short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id": "2116690570517283203", "keep": false, "reason": "quoted post unavailable; nothing to endorse"}
@@ -2108,7 +2108,7 @@
 {"id": "2127907484983783446", "keep": false, "reason": "reaction to news"}
 {"id": "2127898967811960981", "keep": false, "reason": "reaction"}
 {"id": "2127835563772481608", "keep": true, "reason": "endorses AWS forecast"}
-{"id": "2127823423237939458", "keep": false, "reason": "stock filler phrase on a quoted announcement"}
+{"id": "2127823423237939458", "keep": true, "reason": "endorsement:claim (noah_schochet: TerraFirma $290M Series B at $2.9B; robotic construction at scale, ~$90M revenue, profitable; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2127809691535442245", "keep": false, "reason": "no own words"}
 {"id": "2127553113796313125", "keep": false, "reason": "reaction to a quoted report; endorses no forecast, claim or position"}
 {"id": "2127515628726890879", "keep": false, "reason": "reaction"}
@@ -2127,7 +2127,7 @@
 {"id": "2128367646080954490", "keep": false, "reason": "one-line preference meme"}
 {"id": "2128723573753733497", "keep": true, "reason": "endorses credit claim"}
 {"id": "2128536454728999095", "keep": true, "reason": "self-disclosure of yearly performance; parent of the 2026-12-03 book 2128536456587010111"}
-{"id": "2128494627489566754", "keep": false, "reason": "bare reaction"}
+{"id": "2128494627489566754", "keep": true, "reason": "endorsement:claim (HjRobins: recovering higher-resolution detail from aliasing by pure maths; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2128477824981856467", "keep": true, "reason": "market position call"}
 {"id": "2129260029106889131", "keep": true, "reason": "endorses quoted position"}
 {"id": "2129826223094374666", "keep": true, "reason": "endorsement:position (yoltartar: say learnable instead of skill issue)"}
@@ -2161,11 +2161,11 @@
 {"id": "2133998082518061197", "keep": false, "reason": "bare reaction"}
 {"id": "2133771858600468543", "keep": false, "reason": "bare reaction"}
 {"id": "2133746712850387205", "keep": true, "reason": "endorsement:claim"}
-{"id": "2133684765547241662", "keep": false, "reason": "bare reaction"}
+{"id": "2133684765547241662", "keep": true, "reason": "endorsement:claim (markovrobotics: M1 Preview, a dexterous-robot foundation model trained on <100 hours of data that works across embodiments; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2133624433164292137", "keep": false, "reason": "bare reaction"}
 {"id": "2133407712839102831", "keep": false, "reason": "bare reaction"}
 {"id": "2133309295794205026", "keep": false, "reason": "bare reaction"}
-{"id": "2133271133378204044", "keep": false, "reason": "bare reaction"}
+{"id": "2133271133378204044", "keep": true, "reason": "endorsement:claim (physical_int: π₁, an action-native multimodal model that follows complex prompts with dexterity; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "2133266601718042753", "keep": true, "reason": "own claim, VC analogy"}
 {"id": "2133121477188997549", "keep": false, "reason": "aphorism, no claim, position or disclosure"}
 {"id": "2133119972725699037", "keep": false, "reason": "bare reaction"}
@@ -2186,34 +2186,34 @@
 {"id": "2134100948062707974", "keep": false, "reason": "bare praise, no claim"}
 {"id": "2134515031547187655", "keep": true, "reason": "endorsement:claim (fitzyOG's account of the busted CryptoPunks contract)"}
 {"id": "2134406213148492131", "keep": false, "reason": "joke, no content"}
-{"id": "2134373955591086084", "keep": false, "reason": "stock phrase \"you absolutely love to see it\" alone; skipped like the other 25 posts whose own text is that phrase"}
+{"id": "2134373955591086084", "keep": true, "reason": "endorsement:claim (GavMcCracken: resolved the open questions on reconstructing the root bit in d-ary trees; says OpenAI solved the sister 4-state Potts problem; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2134847993543291144", "keep": false, "reason": "praise of the quoted author peter_mantas's sector record (interpretation), skipped like earlier track-record praise"}
 {"id": "2134782991243305363", "keep": true, "reason": "endorsement:position (marksoares: reject the future Anthropic wants; quoted media not interpreted)"}
 {"id": "2134767923021627417", "keep": false, "reason": "banter, no content"}
-{"id": "2134749179721503148", "keep": true, "reason": "endorsement:position (praise of Grimezsz for her post rejecting kraigadams's claim that AI music will replace human music)"}
+{"id": "2134749179721503148", "keep": true, "reason": "endorsement:position (praise of Grimezsz for her post answering a kraigadams post that was not captured)"}
 {"id": "2134790064425308229", "keep": false, "reason": "well-wish joke, no claim or position"}
 {"id": "2134749549235515402", "keep": false, "reason": "well-wish on a quoted post, no claim or position"}
 {"id": "2134378896556691927", "keep": false, "reason": "engagement question (asks followers about a film)"}
 {"id": "2134151490117996600", "keep": false, "reason": "engagement bait (asks followers to nominate accounts)"}
-{"id": "2135234114555195420", "keep": false, "reason": "bare reaction, no claim"}
-{"id": "2135096951825920100", "keep": false, "reason": "bare reaction, no endorsement"}
+{"id": "2135234114555195420", "keep": true, "reason": "endorsement:claim (ninosuke5: a cheap drift-free finger-tracking device looks possible; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "2135096951825920100", "keep": true, "reason": "endorsement:claim (ValsAI: 200 GPT-Ada instances built a 100M-parameter language model by hand in 73 hours; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2135556061474304072", "keep": false, "reason": "reaction"}
-{"id": "2135551963010109760", "keep": true, "reason": "own claim"}
+{"id": "2135551963010109760", "keep": false, "reason": "joke with its key words redacted by the account; no recoverable claim"}
 {"id": "2135539228759212480", "keep": false, "reason": "emoji only"}
 {"id": "2135521150189133936", "keep": true, "reason": "own comment, link"}
-{"id": "2135994034506379286", "keep": true, "reason": "endorses research claim"}
+{"id": "2135994034506379286", "keep": true, "reason": "endorsement:claim (GoodfireAI: sparse QK attention neurons make attention easier to interpret at modest capability cost)"}
 {"id": "2135958900575002841", "keep": false, "reason": "reaction to art"}
-{"id": "2135867056759374127", "keep": true, "reason": "endorses robotics claim"}
+{"id": "2135867056759374127", "keep": true, "reason": "endorsement:claim (PalatialSim: Dexterity 1K, \"the first sim and real dexterous manipulation dataset\", captured dexterous tasks replayed in simulation; verifier round 1 of 2026-12-28, under account.json relevance.endorsements)"}
 {"id": "2135854256376967187", "keep": false, "reason": "personal endorsement"}
 {"id": "2135838488306291141", "keep": true, "reason": "own forecast"}
-{"id": "2135805471210852843", "keep": true, "reason": "endorses surveillance claim"}
+{"id": "2135805471210852843", "keep": true, "reason": "endorsement:claim (tomdcore's Chronos tool: grid-frequency fingerprints date audio and video)"}
 {"id": "2136297939949805853", "keep": true, "reason": "own remark with substance"}
-{"id": "2136175756959268890", "keep": false, "reason": "two-word quip"}
+{"id": "2136175756959268890", "keep": false, "reason": "joke: approval of a joke bar anecdote, filler under the approval-phrase rule (verifier round 3)"}
 {"id": "2136153619452096739", "keep": false, "reason": "joke, no content"}
 {"id": "2136135090644148334", "keep": false, "reason": "bare reaction"}
 {"id": "2136004608342556876", "keep": true, "reason": "own opinion claim"}
 {"id": "2136975570315682076", "keep": false, "reason": "bare vibe reaction"}
-{"id": "2136765472821616749", "keep": true, "reason": "endorses Unpipe claim"}
+{"id": "2136765472821616749", "keep": true, "reason": "endorsement:claim (Rysana's Unpipe: Unix pipelines fused into native code, >100x lower latency)"}
 {"id": "2136742418649395546", "keep": false, "reason": "bare reaction"}
 {"id": "2136707651946139963", "keep": false, "reason": "greeting"}
 {"id": "2136693094318006761", "keep": false, "reason": "bare reaction"}
@@ -2222,3 +2222,13 @@
 {"id": "2137272197194666121", "keep": true, "reason": "own claim, curriculum learning"}
 {"id": "2137253927905304857", "keep": false, "reason": "quip, empty quote"}
 {"id": "2137104545276969325", "keep": false, "reason": "no claim quoted"}
+{"id": "2135514365852008631", "keep": false, "reason": "praise of a poster (a joke award nomination), no claim or position"}
+{"id": "2135571257362162079", "keep": false, "reason": "joke about film crushes, no claim or position"}
+{"id": "2135604245856477668", "keep": false, "reason": "Shakespeare joke about flirting, no claim or position"}
+{"id": "2135604247664431214", "keep": false, "reason": "joke continuing its own thread, no claim or position"}
+{"id": "2137262756210635125", "keep": false, "reason": "aesthetic reaction to a pictured garment with a quip, no claim or position"}
+{"id": "2131578487958090018", "keep": true, "reason": "endorsement:claim (NotTomBrown: a gift of personal Anthropic shares to nearly 20 million American children; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "2007318195691192632", "keep": true, "reason": "endorsement:claim (mazeyar: a proof linking Cauchy's surface area formula and ambient occlusion, the first correction for non-convex surfaces; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "2002203325241176247", "keep": true, "reason": "endorsement:forecast (ericschmidt: the US might run out of energy for AI data centers by 2028; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id": "2120640331087765516", "keep": true, "reason": "endorsement:claim (JungleSilicon: fable 5.2 is very good at making pixel-art gaussian splats; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id": "2095294202003542488", "keep": true, "reason": "endorsement:claim (HaochengXiUCB: Video Delta Net makes open-source video generation faster than playback, 75 to 90x over Minimax-H3; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}

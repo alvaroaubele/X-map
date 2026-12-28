@@ -2,46 +2,46 @@
 {"id":"2137425336761721294","keep":true,"reason":"auto: substantive length"}
 {"id":"2137398624493728074","keep":true,"reason":"auto: substantive length"}
 {"id":"2137272197194666121","keep":true,"reason":"judged keep: own claim, curriculum learning"}
-{"id":"2137262756210635125","keep":true,"reason":"auto: substantive length"}
+{"id":"2137262756210635125","keep":false,"reason":"judged skip: aesthetic reaction to a pictured garment with a quip, no claim or position"}
 {"id":"2137261406684889413","keep":true,"reason":"auto: substantive length"}
 {"id":"2137253927905304857","keep":false,"reason":"judged skip: quip, empty quote"}
 {"id":"2137104545276969325","keep":false,"reason":"judged skip: no claim quoted"}
 {"id":"2136975570315682076","keep":false,"reason":"judged skip: bare vibe reaction"}
-{"id":"2136765472821616749","keep":true,"reason":"judged keep: endorses Unpipe claim"}
+{"id":"2136765472821616749","keep":true,"reason":"judged keep: endorsement:claim (Rysana's Unpipe: Unix pipelines fused into native code, >100x lower latency)"}
 {"id":"2136742418649395546","keep":false,"reason":"judged skip: bare reaction"}
 {"id":"2136707651946139963","keep":false,"reason":"judged skip: greeting"}
 {"id":"2136693094318006761","keep":false,"reason":"judged skip: bare reaction"}
 {"id":"2136660212530692389","keep":true,"reason":"auto: substantive length"}
 {"id":"2136504227103133830","keep":false,"reason":"judged skip: reaction, greeting"}
 {"id":"2136297939949805853","keep":true,"reason":"judged keep: own remark with substance"}
-{"id":"2136175756959268890","keep":false,"reason":"judged skip: two-word quip"}
+{"id":"2136175756959268890","keep":false,"reason":"judged skip: joke: approval of a joke bar anecdote, filler under the approval-phrase rule (verifier round 3)"}
 {"id":"2136153619452096739","keep":false,"reason":"judged skip: joke, no content"}
 {"id":"2136135090644148334","keep":false,"reason":"judged skip: bare reaction"}
 {"id":"2136004608342556876","keep":true,"reason":"judged keep: own opinion claim"}
-{"id":"2135994034506379286","keep":true,"reason":"judged keep: endorses research claim"}
+{"id":"2135994034506379286","keep":true,"reason":"judged keep: endorsement:claim (GoodfireAI: sparse QK attention neurons make attention easier to interpret at modest capability cost)"}
 {"id":"2135985297280397794","keep":true,"reason":"auto: substantive length"}
 {"id":"2135958900575002841","keep":false,"reason":"judged skip: reaction to art"}
 {"id":"2135940285347905807","keep":true,"reason":"auto: substantive length"}
-{"id":"2135867056759374127","keep":true,"reason":"judged keep: endorses robotics claim"}
+{"id":"2135867056759374127","keep":true,"reason":"judged keep: endorsement:claim (PalatialSim: Dexterity 1K, \"the first sim and real dexterous manipulation dataset\", captured dexterous tasks replayed in simulation; verifier round 1 of 2026-12-28, under account.json relevance.endorsements)"}
 {"id":"2135854256376967187","keep":false,"reason":"judged skip: personal endorsement"}
 {"id":"2135845963273216172","keep":true,"reason":"auto: substantive length"}
 {"id":"2135844228488134673","keep":true,"reason":"auto: substantive length"}
 {"id":"2135838488306291141","keep":true,"reason":"judged keep: own forecast"}
-{"id":"2135805471210852843","keep":true,"reason":"judged keep: endorses surveillance claim"}
+{"id":"2135805471210852843","keep":true,"reason":"judged keep: endorsement:claim (tomdcore's Chronos tool: grid-frequency fingerprints date audio and video)"}
 {"id":"2135801829015646388","keep":true,"reason":"auto: substantive length"}
 {"id":"2135612784112967717","keep":true,"reason":"auto: substantive length"}
-{"id":"2135604247664431214","keep":true,"reason":"auto: substantive length"}
-{"id":"2135604245856477668","keep":true,"reason":"auto: substantive length"}
-{"id":"2135571257362162079","keep":true,"reason":"auto: substantive length"}
+{"id":"2135604247664431214","keep":false,"reason":"judged skip: joke continuing its own thread, no claim or position"}
+{"id":"2135604245856477668","keep":false,"reason":"judged skip: Shakespeare joke about flirting, no claim or position"}
+{"id":"2135571257362162079","keep":false,"reason":"judged skip: joke about film crushes, no claim or position"}
 {"id":"2135556061474304072","keep":false,"reason":"judged skip: reaction"}
-{"id":"2135551963010109760","keep":true,"reason":"judged keep: own claim"}
+{"id":"2135551963010109760","keep":false,"reason":"judged skip: joke with its key words redacted by the account; no recoverable claim"}
 {"id":"2135539228759212480","keep":false,"reason":"judged skip: emoji only"}
 {"id":"2135521150189133936","keep":true,"reason":"judged keep: own comment, link"}
-{"id":"2135514365852008631","keep":true,"reason":"auto: substantive length"}
+{"id":"2135514365852008631","keep":false,"reason":"judged skip: praise of a poster (a joke award nomination), no claim or position"}
 {"id":"2135463260623380911","keep":true,"reason":"auto: substantive length"}
 {"id":"2135246375176769748","keep":true,"reason":"auto: substantive length"}
-{"id":"2135234114555195420","keep":false,"reason":"judged skip: bare reaction, no claim"}
-{"id":"2135096951825920100","keep":false,"reason":"judged skip: bare reaction, no endorsement"}
+{"id":"2135234114555195420","keep":true,"reason":"judged keep: endorsement:claim (ninosuke5: a cheap drift-free finger-tracking device looks possible; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id":"2135096951825920100","keep":true,"reason":"judged keep: endorsement:claim (ValsAI: 200 GPT-Ada instances built a 100M-parameter language model by hand in 73 hours; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2134847993543291144","keep":false,"reason":"judged skip: praise of the quoted author peter_mantas's sector record (interpretation), skipped like earlier track-record praise"}
 {"id":"2134832493220200778","keep":true,"reason":"auto: substantive length"}
 {"id":"2134820832140791945","keep":true,"reason":"auto: substantive length"}
@@ -50,7 +50,7 @@
 {"id":"2134767923021627417","keep":false,"reason":"judged skip: banter, no content"}
 {"id":"2134753696978436212","keep":false,"reason":"auto: stock filler phrase"}
 {"id":"2134749549235515402","keep":false,"reason":"judged skip: well-wish on a quoted post, no claim or position"}
-{"id":"2134749179721503148","keep":true,"reason":"judged keep: endorsement:position (praise of Grimezsz for her post rejecting kraigadams's claim that AI music will replace human music)"}
+{"id":"2134749179721503148","keep":true,"reason":"judged keep: endorsement:position (praise of Grimezsz for her post answering a kraigadams post that was not captured)"}
 {"id":"2134729769929617534","keep":true,"reason":"auto: substantive length"}
 {"id":"2134515031547187655","keep":true,"reason":"judged keep: endorsement:claim (fitzyOG's account of the busted CryptoPunks contract)"}
 {"id":"2134479522687013283","keep":true,"reason":"auto: substantive length"}
@@ -58,7 +58,7 @@
 {"id":"2134406213148492131","keep":false,"reason":"judged skip: joke, no content"}
 {"id":"2134405040156864908","keep":true,"reason":"auto: substantive length"}
 {"id":"2134378896556691927","keep":false,"reason":"judged skip: engagement question (asks followers about a film)"}
-{"id":"2134373955591086084","keep":false,"reason":"judged skip: stock phrase \"you absolutely love to see it\" alone; skipped like the other 25 posts whose own text is that phrase"}
+{"id":"2134373955591086084","keep":true,"reason":"judged keep: endorsement:claim (GavMcCracken: resolved the open questions on reconstructing the root bit in d-ary trees; says OpenAI solved the sister 4-state Potts problem; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2134151490117996600","keep":false,"reason":"judged skip: engagement bait (asks followers to nominate accounts)"}
 {"id":"2134144427748954617","keep":true,"reason":"judged keep: own stance on two labs (Thinking Machines, Anthropic)"}
 {"id":"2134118558053671357","keep":true,"reason":"judged keep: rejection:position (dismay at Anthropic's reported R&D guards; does not dispute the report)"}
@@ -71,14 +71,14 @@
 {"id":"2133771858600468543","keep":false,"reason":"judged skip: bare reaction"}
 {"id":"2133746712850387205","keep":true,"reason":"judged keep: endorsement:claim"}
 {"id":"2133707519155650914","keep":false,"reason":"auto: stock filler phrase"}
-{"id":"2133684765547241662","keep":false,"reason":"judged skip: bare reaction"}
+{"id":"2133684765547241662","keep":true,"reason":"judged keep: endorsement:claim (markovrobotics: M1 Preview, a dexterous-robot foundation model trained on <100 hours of data that works across embodiments; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2133657818310086749","keep":false,"reason":"auto: stock filler phrase"}
 {"id":"2133624433164292137","keep":false,"reason":"judged skip: bare reaction"}
 {"id":"2133407712839102831","keep":false,"reason":"judged skip: bare reaction"}
 {"id":"2133383581863121266","keep":false,"reason":"judged skip: joke, no claim or position"}
 {"id":"2133309295794205026","keep":false,"reason":"judged skip: bare reaction"}
 {"id":"2133280194383462684","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
-{"id":"2133271133378204044","keep":false,"reason":"judged skip: bare reaction"}
+{"id":"2133271133378204044","keep":true,"reason":"judged keep: endorsement:claim (physical_int: π₁, an action-native multimodal model that follows complex prompts with dexterity; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2133267785665134803","keep":true,"reason":"auto: substantive length"}
 {"id":"2133266601718042753","keep":true,"reason":"judged keep: own claim, VC analogy"}
 {"id":"2133241220570951752","keep":false,"reason":"judged skip: song lyrics in reply to a joke about the account, no claim"}
@@ -100,7 +100,7 @@
 {"id":"2132369757861212346","keep":true,"reason":"auto: substantive length"}
 {"id":"2132302086025134421","keep":false,"reason":"judged skip: bare reaction"}
 {"id":"2132068693651943499","keep":true,"reason":"judged keep: own claim, vibecoding"}
-{"id":"2131578487958090018","keep":false,"reason":"auto: stock filler phrase"}
+{"id":"2131578487958090018","keep":true,"reason":"judged keep: endorsement:claim (NotTomBrown: a gift of personal Anthropic shares to nearly 20 million American children; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2131565288340726162","keep":false,"reason":"judged skip: aphorism, no claim, position or disclosure"}
 {"id":"2131562778255319098","keep":false,"reason":"judged skip: bare quote, no comment"}
 {"id":"2131529597133136322","keep":false,"reason":"judged skip: joke, no claim or position"}
@@ -138,7 +138,7 @@
 {"id":"2128536456587010111","keep":true,"reason":"auto: ticker"}
 {"id":"2128536454728999095","keep":true,"reason":"judged keep: self-disclosure of yearly performance; parent of the 2026-12-03 book 2128536456587010111"}
 {"id":"2128523702639976836","keep":true,"reason":"auto: ticker"}
-{"id":"2128494627489566754","keep":false,"reason":"judged skip: bare reaction"}
+{"id":"2128494627489566754","keep":true,"reason":"judged keep: endorsement:claim (HjRobins: recovering higher-resolution detail from aliasing by pure maths; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2128477824981856467","keep":true,"reason":"judged keep: market position call"}
 {"id":"2128371854478041156","keep":true,"reason":"auto: substantive length"}
 {"id":"2128368045483524395","keep":true,"reason":"auto: substantive length"}
@@ -160,7 +160,7 @@
 {"id":"2127846072584446419","keep":true,"reason":"auto: substantive length"}
 {"id":"2127840797462864179","keep":false,"reason":"judged skip: travel note, no claim"}
 {"id":"2127835563772481608","keep":true,"reason":"judged keep: endorses AWS forecast"}
-{"id":"2127823423237939458","keep":false,"reason":"judged skip: stock filler phrase on a quoted announcement"}
+{"id":"2127823423237939458","keep":true,"reason":"judged keep: endorsement:claim (noah_schochet: TerraFirma $290M Series B at $2.9B; robotic construction at scale, ~$90M revenue, profitable; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2127809691535442245","keep":false,"reason":"judged skip: no own words"}
 {"id":"2127553113796313125","keep":false,"reason":"judged skip: reaction to a quoted report; endorses no forecast, claim or position"}
 {"id":"2127551231283626156","keep":false,"reason":"judged skip: feed preference, no claim"}
@@ -222,7 +222,7 @@
 {"id":"2124217372253024336","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2124166618666455150","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2124044023262523712","keep":false,"reason":"judged skip: reaction"}
-{"id":"2123984490825646355","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2123984490825646355","keep":true,"reason":"judged keep: endorsement:claim (ginojirat: diffusion models that choose their own image tokenization; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2123946094631772619","keep":true,"reason":"auto: substantive length"}
 {"id":"2123876308488999213","keep":true,"reason":"judged keep: endorsement:claim"}
 {"id":"2123872091816751518","keep":true,"reason":"auto: substantive length"}
@@ -290,8 +290,8 @@
 {"id":"2121024330616463369","keep":false,"reason":"judged skip: reaction"}
 {"id":"2120982877827731488","keep":true,"reason":"auto: ticker"}
 {"id":"2120665228300194136","keep":false,"reason":"judged skip: joke"}
-{"id":"2120640331087765516","keep":false,"reason":"auto: stock filler phrase"}
-{"id":"2120570191977529747","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2120640331087765516","keep":true,"reason":"judged keep: endorsement:claim (JungleSilicon: fable 5.2 is very good at making pixel-art gaussian splats; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id":"2120570191977529747","keep":true,"reason":"judged keep: endorsement:position (PalatialSim: egocentric, dex-umi and tele-op data have failed for manipulation; simulation will solve it; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2120516857019130318","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2120306667208446248","keep":true,"reason":"auto: substantive length"}
 {"id":"2120284158270509163","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -307,7 +307,7 @@
 {"id":"2119626067975766420","keep":true,"reason":"auto: substantive length"}
 {"id":"2119611548440383527","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2119554539586293775","keep":false,"reason":"auto: stock filler phrase"}
-{"id":"2119482719856201990","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2119482719856201990","keep":true,"reason":"judged keep: endorsement:claim (GoodfireAI: mechanistic shaping turns model internals into training feedback, used against reward hacking and sycophancy; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2119479971752423451","keep":false,"reason":"judged skip: reaction"}
 {"id":"2119453606860792269","keep":true,"reason":"auto: substantive length"}
 {"id":"2119321163218506180","keep":true,"reason":"auto: substantive length"}
@@ -368,7 +368,7 @@
 {"id":"2117288891489382803","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id":"2117243374013198504","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2117183057874817065","keep":true,"reason":"auto: substantive length"}
-{"id":"2117116294160097497","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2117116294160097497","keep":true,"reason":"judged keep: endorsement:claim (tanayj: Amazon has over 1M robots and doubled its robotic arms in 2026; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2117084656650916124","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2117075323670155708","keep":true,"reason":"auto: substantive length"}
 {"id":"2116994611193503811","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -410,14 +410,14 @@
 {"id":"2113746825400422577","keep":false,"reason":"auto: stock filler phrase"}
 {"id":"2113465988259999801","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2113439841010782388","keep":true,"reason":"judged keep: endorsement:forecast"}
-{"id":"2113306552476291149","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2113306552476291149","keep":true,"reason":"judged keep: endorsement:claim (kevinweil: Warp Sciences, AI and robotics for drug discovery, a $215M Series A; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2113301585828933696","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2113136395103662210","keep":true,"reason":"judged keep: claim"}
 {"id":"2113113152372330520","keep":true,"reason":"judged keep: claim"}
 {"id":"2113110275511697848","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2113110273783726234","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2113057674497802716","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2113003328124981323","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2113003328124981323","keep":true,"reason":"judged keep: endorsement:claim (MarathonFusion: mercury turned into stable gold, a plasma-centrifuge isotope record, a fusion reactor in San Francisco; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2112970807270117876","keep":true,"reason":"auto: substantive length"}
 {"id":"2112964426848669795","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2112700751424454862","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -427,7 +427,7 @@
 {"id":"2112409242661785662","keep":true,"reason":"judged keep: research stance"}
 {"id":"2112379465787658381","keep":true,"reason":"auto: substantive length"}
 {"id":"2112283442138464325","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2112275094513058106","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2112275094513058106","keep":true,"reason":"judged keep: endorsement:claim (michellechen: clairic, a system one model for extracting and predicting values from unstructured inputs; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2112255751951655387","keep":true,"reason":"auto: substantive length"}
 {"id":"2112194991611101354","keep":true,"reason":"auto: substantive length"}
 {"id":"2112069299892564358","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -474,7 +474,7 @@
 {"id":"2109728336432034136","keep":true,"reason":"judged keep: self-disclosure (company type)"}
 {"id":"2109704444153897447","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2109531987476389949","keep":false,"reason":"auto: stock filler phrase"}
-{"id":"2109459595588731386","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2109459595588731386","keep":true,"reason":"judged keep: endorsement:claim (bigospeedrun: a Lean-verified 3SUM record of O(n^1.962); approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2109426473170088011","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id":"2109389950206755098","keep":true,"reason":"judged keep: endorsement:forecast"}
 {"id":"2109106561155276923","keep":true,"reason":"auto: substantive length"}
@@ -482,18 +482,18 @@
 {"id":"2108923827623432473","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2108674128647786692","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2108625307611914613","keep":true,"reason":"judged keep: endorsement:claim"}
-{"id":"2108584474179244506","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2108584474179244506","keep":true,"reason":"judged keep: endorsement:position (Ultraroboticsco: $62M raised; deployment is the bottleneck in robotics; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2108315420986048696","keep":true,"reason":"judged keep: thesis"}
 {"id":"2108300847478378542","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2108260558806077525","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2108227986256511065","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2108216345158676482","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2108214931082678328","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2108214931082678328","keep":true,"reason":"judged keep: endorsement:claim (0xdoug: a further tightening of the integer-multiplication bound on OpenAI problem #109; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2108212861663338817","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2108200587397607473","keep":true,"reason":"auto: substantive length"}
 {"id":"2108035434974687275","keep":true,"reason":"auto: substantive length"}
 {"id":"2107966251624698184","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id":"2107943864128639201","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2107943864128639201","keep":true,"reason":"judged keep: endorsement:claim (0xdoug: a further tightening of the bound on OpenAI Problem #109 (integer multiplication); approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2107907490201604338","keep":false,"reason":"judged skip: reaction"}
 {"id":"2107674385654088132","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2107667119198613992","keep":true,"reason":"judged keep: endorsement:claim"}
@@ -514,7 +514,7 @@
 {"id":"2106138258514309602","keep":true,"reason":"judged keep: claim (cloud uptime)"}
 {"id":"2106126250712715465","keep":false,"reason":"auto: stock filler phrase"}
 {"id":"2105354139089961000","keep":true,"reason":"judged keep: skeptical claim on ARR"}
-{"id":"2105331952052314495","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2105331952052314495","keep":true,"reason":"judged keep: endorsement:claim (rclegateyang: robots are cost-competitive for 0.3% of US working hours; at past price declines 40 years to reach 10%; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2105052088212594979","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2105041803946901516","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id":"2104958838332100944","keep":true,"reason":"judged keep: self-disclosure (collaboration)"}
@@ -553,7 +553,7 @@
 {"id":"2103106048915542138","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2103104786044252214","keep":true,"reason":"judged keep: endorsement:claim"}
 {"id":"2103099323093262452","keep":true,"reason":"auto: ticker"}
-{"id":"2102947008793161783","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2102947008793161783","keep":true,"reason":"judged keep: endorsement:claim (jackyk02: CLM-8B, up to 9x faster inference than Jev at comparable performance, new SOTA on agentic coding benchmarks; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2102900861273854210","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2102754160558985723","keep":false,"reason":"judged skip: filler"}
 {"id":"2102748752146509825","keep":false,"reason":"judged skip: joke"}
@@ -563,7 +563,7 @@
 {"id":"2102586986917761203","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2102585144083152951","keep":true,"reason":"judged keep: thesis"}
 {"id":"2102492640696766560","keep":true,"reason":"auto: substantive length"}
-{"id":"2102412527468494954","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2102412527468494954","keep":true,"reason":"judged keep: endorsement:claim (0xSigil: Husky, an inference engine up to 4.5x faster than Apple's MLX; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2102378539320316332","keep":true,"reason":"auto: ticker"}
 {"id":"2102203490730647889","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2102139194940219485","keep":true,"reason":"judged keep: compute demand disclosure"}
@@ -572,7 +572,7 @@
 {"id":"2102027525849321534","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2102020462171541930","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2101841728529702938","keep":true,"reason":"judged keep: research speculation"}
-{"id":"2101761255824368060","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2101761255824368060","keep":true,"reason":"judged keep: endorsement:position (romanelli_bio: early hires you want create momentum; pitch them the biggest unsolved thing; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2101753881676198192","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2101730222919836054","keep":true,"reason":"judged keep: benchmark proposal"}
 {"id":"2101708893055299980","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -587,8 +587,8 @@
 {"id":"2101294074078662755","keep":false,"reason":"judged skip: exhortation"}
 {"id":"2101243456584548782","keep":false,"reason":"judged skip: reaction"}
 {"id":"2101237299602133306","keep":true,"reason":"judged keep: claim (data honeypots)"}
-{"id":"2101219937310171576","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id":"2101215527691559327","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2101219937310171576","keep":true,"reason":"judged keep: endorsement:claim (trycua: CUA-S1, small specialized system one models for computer use, the first open-sourced; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id":"2101215527691559327","keep":true,"reason":"judged keep: endorsement:claim (taroleo: a 4B model distilled from DeepSeek V4 Flash judgments surpasses its teacher at one-twentieth the size; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2101103423575957845","keep":false,"reason":"judged skip: joke"}
 {"id":"2101086316775850488","keep":true,"reason":"judged keep: claim"}
 {"id":"2101065278188892276","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -639,10 +639,10 @@
 {"id":"2097465187658022922","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2097454874221060579","keep":true,"reason":"auto: substantive length"}
 {"id":"2097383975924945373","keep":true,"reason":"auto: substantive length"}
-{"id":"2097381461523644461","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2097381461523644461","keep":true,"reason":"judged keep: endorsement:claim (OpenAI: a solution to the Navier-Stokes Millennium Prize Problem, produced by agents; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2097350391398826402","keep":true,"reason":"auto: substantive length"}
 {"id":"2097338030965305572","keep":true,"reason":"judged keep: self-disclosure (handle)"}
-{"id":"2097336061592842489","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2097336061592842489","keep":true,"reason":"judged keep: endorsement:claim (AnimaAnandkumar: a stable singularity found for 3D Euler; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2097194788613509266","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2097024085884879334","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2096298744937664783","keep":true,"reason":"judged keep: thesis"}
@@ -661,7 +661,7 @@
 {"id":"2095587238772122063","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id":"2095453664265568391","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2095452120166318468","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2095294202003542488","keep":false,"reason":"auto: stock filler phrase"}
+{"id":"2095294202003542488","keep":true,"reason":"judged keep: endorsement:claim (HaochengXiUCB: Video Delta Net makes open-source video generation faster than playback, 75 to 90x over Minimax-H3; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2095281906229326226","keep":true,"reason":"judged keep: security claim"}
 {"id":"2095281535234760773","keep":true,"reason":"auto: substantive length"}
 {"id":"2095277737212817915","keep":true,"reason":"auto: substantive length"}
@@ -669,8 +669,8 @@
 {"id":"2094986353113244151","keep":true,"reason":"auto: substantive length"}
 {"id":"2094985827264934042","keep":true,"reason":"auto: substantive length"}
 {"id":"2094911045676707973","keep":false,"reason":"judged skip: joke"}
-{"id":"2094863281383190800","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id":"2094860783666794512","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2094863281383190800","keep":true,"reason":"judged keep: endorsement:claim (claudeai: Claude Fable 5.1 and Mythos 5.1, the world's most advanced models for coding and knowledge work; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id":"2094860783666794512","keep":true,"reason":"judged keep: endorsement:claim (theworldlabs: Atlas, \"the world's first multimodal world model\" with pixel-perfect camera control; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2094841091849925028","keep":true,"reason":"judged keep: thesis"}
 {"id":"2094840183640539360","keep":true,"reason":"auto: substantive length"}
 {"id":"2094829777257635998","keep":true,"reason":"judged keep: work disclosure"}
@@ -728,7 +728,7 @@
 {"id":"2089880838578360798","keep":false,"reason":"judged skip: praise"}
 {"id":"2089788983073202528","keep":false,"reason":"judged skip: referral"}
 {"id":"2089784615884173455","keep":false,"reason":"judged skip: joke"}
-{"id":"2089779896642126148","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2089779896642126148","keep":true,"reason":"judged keep: endorsement:claim (parmita: lease signed for an Arizona biofactory; plans for Luma over three years; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2089725679814541774","keep":true,"reason":"judged keep: market position (negative beta)"}
 {"id":"2089573827416400237","keep":true,"reason":"auto: substantive length"}
 {"id":"2089377920481378750","keep":true,"reason":"auto: substantive length"}
@@ -850,7 +850,7 @@
 {"id":"2080564579105735070","keep":true,"reason":"judged keep: endorsement:claim"}
 {"id":"2080523868595486759","keep":true,"reason":"auto: ticker"}
 {"id":"2080507655240785985","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2080401450828751277","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2080401450828751277","keep":true,"reason":"judged keep: endorsement:claim (Etched: $300M Series C at $10.3B; a 10-MW production facility; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2080124853278130344","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2080117157233590637","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2080036287273373838","keep":true,"reason":"judged keep: number (Google Cloud growth)"}
@@ -880,9 +880,9 @@
 {"id":"2078313414913658979","keep":true,"reason":"judged keep: endorsement:claim"}
 {"id":"2077975775580708940","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2077975632546578861","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2077938670586462553","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2077938670586462553","keep":true,"reason":"judged keep: endorsement:claim (tonyzzhao: ACT-2 Preview, 99% zero-shot success in unseen homes; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2077780381017964845","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2077623722719277158","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2077623722719277158","keep":true,"reason":"judged keep: endorsement:position (noah_schochet: a $115M raise; America has lost the ability to build and the company will restore it; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2077606068528832813","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2077461012958343303","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2077459676875432410","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -898,12 +898,12 @@
 {"id":"2076898755245449577","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2076767632112652720","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2076741785897111789","keep":true,"reason":"judged keep: research claim"}
-{"id":"2076710230965334259","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2076710230965334259","keep":true,"reason":"judged keep: endorsement:position (parmita: AI can end disease, \"only if we give it something worth seeing\"; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2076521444411060302","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2076519376833093889","keep":true,"reason":"judged keep: own claim: data as the layer under AI and applications"}
 {"id":"2076442061663084570","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2076417088814756089","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id":"2076218560230408235","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2076218560230408235","keep":true,"reason":"judged keep: endorsement:claim (willcb: continual RL is a semi-synthetic task loop mined from traces and evolving sims; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2076204753957327199","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2076197377334239594","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2076038962330951981","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -920,10 +920,10 @@
 {"id":"2075355823279337490","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2075331802424909905","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2075328859361406998","keep":true,"reason":"judged keep: self-disclosure (hiring evals)"}
-{"id":"2075287444547948859","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id":"2075272917458587838","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2075287444547948859","keep":true,"reason":"judged keep: endorsement:claim (Precigenetics: ferroptosis recorded label-free in real time; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
+{"id":"2075272917458587838","keep":true,"reason":"judged keep: endorsement:position (distributionat: selling data to a big lab takes an eval, scaling plots, audits and a researcher contact; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2075013862123053182","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2074997767219621969","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2074997767219621969","keep":false,"reason":"judged skip: teaser of a product unveiling (\"Tomorrow we're unveiling\"), no claim to endorse; skipped like 2093051607135228227 (verifier round 3)"}
 {"id":"2074968864539168894","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2074967566897041908","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2074726246886658447","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -980,7 +980,7 @@
 {"id":"2069846581688619123","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2069842393474683379","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2069835510428963098","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2069619580503552336","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2069619580503552336","keep":true,"reason":"judged keep: endorsement:claim (QianzhongChen: SARM2, a stage-aware reward model; folding shorts from 58% to 100%; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2069493946070507934","keep":true,"reason":"judged keep: technical claim"}
 {"id":"2069152642451058799","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2068878698212950462","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -996,14 +996,14 @@
 {"id":"2067635972423266754","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2067483112037319038","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2067483107671093343","keep":true,"reason":"auto: substantive length"}
-{"id":"2067320596661498051","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2067320596661498051","keep":true,"reason":"judged keep: endorsement:claim (ritvik_singh9: ABC, the largest teleop dataset to date; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2067262108228849870","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2067108650649584015","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2067108030127493188","keep":true,"reason":"auto: substantive length"}
 {"id":"2066724817467064650","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2066415547554922568","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2066403670225539217","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2066351133023699273","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2066351133023699273","keep":true,"reason":"judged keep: endorsement:claim (GZinMetaverse: a synchronized multimodal capture rig for Physical AI training; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2065871258777174028","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2065859746549416364","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2065718498379350261","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -1036,7 +1036,7 @@
 {"id":"2060085979172745621","keep":true,"reason":"auto: substantive length"}
 {"id":"2060062582975946816","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2060034340600594830","keep":false,"reason":"auto: stock filler phrase"}
-{"id":"2060023304975700296","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2060023304975700296","keep":true,"reason":"judged keep: endorsement:claim (mpan31415: touch matters for dexterous manipulation but is hard to use in sim-to-real RL; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2059702209936494643","keep":true,"reason":"auto: substantive length"}
 {"id":"2059381258178965762","keep":false,"reason":"auto: stock filler phrase"}
 {"id":"2059364629076422925","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1047,7 +1047,7 @@
 {"id":"2058980929234997254","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2058795158993621122","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2058634665477673302","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id":"2058614944418222352","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2058614944418222352","keep":true,"reason":"judged keep: endorsement:claim (jiqizhixin: OPUS selects the most impactful pre-training data at every iteration; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2058604152297754679","keep":true,"reason":"auto: substantive length"}
 {"id":"2058359562428887455","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2058258743582933322","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -1064,7 +1064,7 @@
 {"id":"2057345547313590362","keep":true,"reason":"judged keep: claim (SpaceX launch)"}
 {"id":"2057304689197367646","keep":true,"reason":"auto: substantive length"}
 {"id":"2057137109497176365","keep":true,"reason":"judged keep: endorsement:claim"}
-{"id":"2056963634233057789","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2056963634233057789","keep":true,"reason":"judged keep: endorsement:claim (GordonWetzstein: Spectral Progressive Diffusion grows resolution during denoising; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2056813244657099156","keep":true,"reason":"auto: substantive length"}
 {"id":"2056604886603796748","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2056560092628349336","keep":true,"reason":"judged keep: thesis"}
@@ -1088,7 +1088,7 @@
 {"id":"2054601564988613121","keep":true,"reason":"auto: substantive length"}
 {"id":"2054467598272897168","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2054416949820764372","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2054413476454662298","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2054413476454662298","keep":true,"reason":"judged keep: endorsement:claim (ihorbeaver: Loop Model 1, 20x the throughput per unit of data of Pi06 + RLT on zip-tie insertion; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2054211137139519585","keep":true,"reason":"auto: substantive length"}
 {"id":"2054209619992662299","keep":true,"reason":"auto: ticker"}
 {"id":"2054200179470028862","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
@@ -1099,7 +1099,7 @@
 {"id":"2053534148481130882","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2052902811541885204","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2052883941376610410","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2052833933361139984","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2052833933361139984","keep":true,"reason":"judged keep: endorsement:claim (Trinkle23897: Codex grew programmatic policies with no neural nets, max score on Breakout; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2052817098939015459","keep":true,"reason":"auto: ticker"}
 {"id":"2052812132610425027","keep":true,"reason":"judged keep: self-disclosure (labels)"}
 {"id":"2052571677704470678","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1156,7 +1156,7 @@
 {"id":"2046809501987434610","keep":true,"reason":"auto: substantive length"}
 {"id":"2046808760874893644","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2046736290335568178","keep":true,"reason":"judged keep: own position in few words (Anthropic still undervalued at $1.05T)"}
-{"id":"2046725256124227978","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2046725256124227978","keep":true,"reason":"judged keep: endorsement:claim (_OutofMemory_: sim-and-real co-training works through aligned and discernible representations; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2046456314654867912","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2046222525345190387","keep":true,"reason":"auto: substantive length"}
 {"id":"2045895131711295896","keep":true,"reason":"judged keep: technical claim"}
@@ -1262,7 +1262,7 @@
 {"id":"2034691659058094587","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2034681208597356914","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2034366541790425478","keep":true,"reason":"auto: substantive length"}
-{"id":"2034327718465245544","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2034327718465245544","keep":true,"reason":"judged keep: endorsement:claim (wildmindai: WorldCam, playable 3D worlds generated live by AI; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2034317168041677274","keep":true,"reason":"auto: substantive length"}
 {"id":"2034143481678245929","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2034139191207174215","keep":true,"reason":"judged keep: model result vs GEM-X"}
@@ -1318,7 +1318,7 @@
 {"id":"2028697000427020362","keep":true,"reason":"judged keep: technical claim"}
 {"id":"2028597222569660680","keep":true,"reason":"judged keep: endorsement:claim"}
 {"id":"2028557409145524643","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2028466137521086589","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2028466137521086589","keep":true,"reason":"judged keep: endorsement:position (Cryptopathic: betting markets should not be allowed to exist; their rules are a tool to scam you; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2028369364588900419","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2028369362923713001","keep":true,"reason":"auto: substantive length"}
 {"id":"2028341814009438512","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -1342,7 +1342,7 @@
 {"id":"2027120081797550269","keep":true,"reason":"auto: substantive length"}
 {"id":"2026877962679890234","keep":true,"reason":"judged keep: thesis validation claim"}
 {"id":"2026793335533482088","keep":true,"reason":"judged keep: research claim"}
-{"id":"2026747661404327944","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2026747661404327944","keep":true,"reason":"judged keep: endorsement:claim (moonlake: a world model that keeps multimodal state under actions; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2026598835355791411","keep":true,"reason":"auto: substantive length"}
 {"id":"2026525299849179542","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2026468237727379874","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -1400,7 +1400,7 @@
 {"id":"2022119355140727005","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2022060661191455106","keep":true,"reason":"auto: substantive length"}
 {"id":"2022029483453403621","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2022003966985613828","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2022003966985613828","keep":true,"reason":"judged keep: endorsement:claim (chen_hongyi_: VIDEOMANIP, dexterous manipulation from monocular human video alone; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2021685754418573629","keep":true,"reason":"judged keep: forecast"}
 {"id":"2021464815538143257","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2021439836473917735","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -1478,7 +1478,7 @@
 {"id":"2016387849915126248","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2016371547670511883","keep":true,"reason":"judged keep: research claim"}
 {"id":"2016370994081104390","keep":true,"reason":"auto: substantive length"}
-{"id":"2016358904817713650","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"2016358904817713650","keep":true,"reason":"judged keep: endorsement:claim (issei_y: 3D point clouds and tracking from camera video without LiDAR; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2016282881480646874","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2016282828879937725","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2016190356015268118","keep":true,"reason":"auto: substantive length"}
@@ -1523,7 +1523,7 @@
 {"id":"2011711979334066499","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"2011701114002161722","keep":true,"reason":"auto: substantive length"}
 {"id":"2011697532758606325","keep":true,"reason":"judged keep: position (semicap)"}
-{"id":"2011653049287405737","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
+{"id":"2011653049287405737","keep":true,"reason":"judged keep: endorsement:claim (yshan2u: VerseCrafter, explicit 4D geometric control for video world models without retraining; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"2011647743413141590","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2011603051417862151","keep":true,"reason":"judged keep: forecast (unicorn)"}
 {"id":"2011595309512867952","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -1578,7 +1578,7 @@
 {"id":"2008030737665298767","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2007640832179077165","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2007356816792137811","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id":"2007318195691192632","keep":false,"reason":"auto: stock filler phrase"}
+{"id":"2007318195691192632","keep":true,"reason":"judged keep: endorsement:claim (mazeyar: a proof linking Cauchy's surface area formula and ambient occlusion, the first correction for non-convex surfaces; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2007181145142899089","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2007180414906183808","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2007159422800605646","keep":true,"reason":"auto: substantive length"}
@@ -1640,7 +1640,7 @@
 {"id":"2002520037673087388","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"2002497594329870775","keep":true,"reason":"auto: substantive length"}
 {"id":"2002404805369647425","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"2002203325241176247","keep":false,"reason":"auto: stock filler phrase"}
+{"id":"2002203325241176247","keep":true,"reason":"judged keep: endorsement:forecast (ericschmidt: the US might run out of energy for AI data centers by 2028; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"2002181698146971686","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2002180885907447882","keep":true,"reason":"auto: substantive length"}
 {"id":"2002130421581295936","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -1666,7 +1666,7 @@
 {"id":"2000121948383453357","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"2000069616278859801","keep":false,"reason":"auto: stock filler phrase"}
 {"id":"1999906335614476407","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id":"1999734060302893416","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1999734060302893416","keep":true,"reason":"judged keep: endorsement:position (Majumdar_Ani: generalist robots need a generalist evaluator; Gemini Robotics policies evaluated in a Veo world simulator; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"1999727800392253520","keep":true,"reason":"auto: ticker"}
 {"id":"1999651936250048913","keep":true,"reason":"judged keep: competitive claim"}
 {"id":"1999651718771146798","keep":true,"reason":"auto: substantive length"}
@@ -1714,7 +1714,7 @@
 {"id":"1995988726116474978","keep":true,"reason":"judged keep: research claim"}
 {"id":"1995935983880253627","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1995742952149451237","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id":"1995716446261813378","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1995716446261813378","keep":true,"reason":"judged keep: endorsement:claim (carlo_sferrazza: Amazon FAR open-sources Holosoma, a full-stack sim-to-real codebase for humanoids; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"1995715705681920322","keep":true,"reason":"auto: substantive length"}
 {"id":"1995697192229847261","keep":true,"reason":"auto: substantive length"}
 {"id":"1995628844439798071","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -1722,11 +1722,11 @@
 {"id":"1995599316451545165","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1995485650800574744","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1995376401474806153","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id":"1994995747138539972","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"1994934286940868882","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1994995747138539972","keep":true,"reason":"judged keep: endorsement:claim (vladtenev: Harmonic's Aristotle proved Erdos Problem #124 in Lean by itself; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id":"1994934286940868882","keep":true,"reason":"judged keep: endorsement:claim (parmita: still label-free imaging, \"a new dimension at preci\"; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"1994643767291514964","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1994478892237951278","keep":true,"reason":"judged keep: endorsement:claim (kenneth0stanley on fractured vs unified representations; discloses working on it)"}
-{"id":"1994473095911059763","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1994473095911059763","keep":true,"reason":"judged keep: endorsement:claim (JayLEE_0301: TraceGen, a scene-centric 3D trace space shared across humans and robots; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"1994472488819200098","keep":true,"reason":"auto: substantive length"}
 {"id":"1994461180883046409","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1994259076084322646","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1792,7 +1792,7 @@
 {"id":"1989106766412653022","keep":true,"reason":"judged keep: claim"}
 {"id":"1989062104025010494","keep":true,"reason":"judged keep: endorsement:claim"}
 {"id":"1988995037947130230","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
-{"id":"1988994508470776164","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1988994508470776164","keep":true,"reason":"judged keep: endorsement:claim (robotsdigest: Kinematify turns any image or text into a 3D model of a movable object; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"1988973775602466998","keep":true,"reason":"auto: substantive length"}
 {"id":"1988773881424011450","keep":true,"reason":"judged keep: claim"}
 {"id":"1988694234703290725","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -1829,7 +1829,7 @@
 {"id":"1985891930841235855","keep":true,"reason":"auto: substantive length"}
 {"id":"1985740522762485830","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1985738355653689742","keep":true,"reason":"judged keep: thesis"}
-{"id":"1985674437992333657","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1985674437992333657","keep":true,"reason":"judged keep: endorsement:claim (Winniechen02: GenDexHand, generated dexterous-hand tasks; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"1985669886006468878","keep":true,"reason":"auto: substantive length"}
 {"id":"1985637156644376652","keep":true,"reason":"auto: substantive length"}
 {"id":"1985503335122956497","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -1868,14 +1868,14 @@
 {"id":"1981956566070030504","keep":true,"reason":"auto: substantive length"}
 {"id":"1981956564492886343","keep":true,"reason":"auto: substantive length"}
 {"id":"1981953963009479158","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"1981945014336008527","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
+{"id":"1981945014336008527","keep":true,"reason":"judged keep: endorsement:claim (stash_pomichter: multi-story autonomous navigation out of the box on any robot, open source; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"1981905812114280578","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1981832625343058268","keep":true,"reason":"auto: substantive length"}
 {"id":"1981750715132580307","keep":true,"reason":"judged keep: claim"}
 {"id":"1981748369585590628","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1981601897078567152","keep":true,"reason":"auto: substantive length"}
 {"id":"1981464074170093823","keep":false,"reason":"auto: stock filler phrase"}
-{"id":"1981128464771186730","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1981128464771186730","keep":true,"reason":"judged keep: endorsement:claim (yigitkkorkmaz: value-based RL is usually limited to discrete actions; a paper on Q-learning for continuous control; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"1981075091401429418","keep":true,"reason":"judged keep: position"}
 {"id":"1981018647050301799","keep":true,"reason":"auto: ticker"}
 {"id":"1980674751778664927","keep":true,"reason":"auto: substantive length"}
@@ -1889,7 +1889,7 @@
 {"id":"1979632699490066616","keep":true,"reason":"auto: substantive length"}
 {"id":"1979511682117620172","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1979245348246950054","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"1979021487722885219","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1979021487722885219","keep":true,"reason":"judged keep: endorsement:claim (zhang_yunzhi: Ctrl-VI, video sampling with user controls; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"1978981448636911650","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1978891075973714257","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1978867443012636682","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -1916,7 +1916,7 @@
 {"id":"1976351667655410022","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1976309012296761706","keep":true,"reason":"auto: ticker"}
 {"id":"1976138865191813285","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id":"1976125616589242843","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1976125616589242843","keep":true,"reason":"judged keep: endorsement:claim (sincethestudy: Bracket Bot is bringing robotics SLAM to $10 sensors; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"1975996983249862836","keep":true,"reason":"judged keep: forecast (long/short software)"}
 {"id":"1975946313243197540","keep":true,"reason":"judged keep: endorsement:forecast"}
 {"id":"1975756187422630073","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -1932,7 +1932,7 @@
 {"id":"1975072564956553605","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id":"1975072490633543944","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1975038133319487728","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"1974992054087487962","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1974992054087487962","keep":true,"reason":"judged keep: endorsement:claim (eyelinestudios: FlashDepth, real-time high-resolution depth from streaming video; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"1974988695553130718","keep":true,"reason":"judged keep: position (Japan)"}
 {"id":"1974909873155649624","keep":true,"reason":"judged keep: endorsement:claim"}
 {"id":"1974718004194890185","keep":true,"reason":"judged keep: number"}
@@ -1960,7 +1960,7 @@
 {"id":"1971438297240211846","keep":true,"reason":"judged keep: position (inference)"}
 {"id":"1971438054029263088","keep":true,"reason":"judged keep: own claim and disclosure: fourth group it knows to implement sparse hierarchical or logarithmic attention"}
 {"id":"1971423096633725058","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id":"1971419301279392246","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1971419301279392246","keep":true,"reason":"judged keep: endorsement:claim (SkildAI: an omni-bodied robot brain that keeps moving damaged or new bodies; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"1971315706039066794","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1971300247176609907","keep":true,"reason":"judged keep: endorsement:claim"}
 {"id":"1971250746298597629","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -2032,7 +2032,7 @@
 {"id":"1963757319986012340","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1963746552868123000","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1963623210684912027","keep":true,"reason":"judged keep: dated forecast"}
-{"id":"1963314162207199367","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1963314162207199367","keep":true,"reason":"judged keep: endorsement:claim (ExaAILabs: $85M Series B at $700M; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"1963071355940987315","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1963005357212729577","keep":true,"reason":"auto: substantive length"}
 {"id":"1962860419615461708","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -2067,7 +2067,7 @@
 {"id":"1956168394325287376","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1956168337970668030","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1956058306021351696","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id":"1956038959412486230","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1956038959412486230","keep":true,"reason":"judged keep: endorsement:claim (dwarkesh_sp: another $500,000 of donations matched for farmkind_giving; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"1956015587936886847","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1955849648784204054","keep":true,"reason":"judged keep: position disclosure"}
 {"id":"1955849546614894605","keep":true,"reason":"judged keep: endorsement:forecast"}
@@ -2095,7 +2095,7 @@
 {"id":"1953130697209856130","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1952855077141791214","keep":true,"reason":"judged keep: endorsement:position"}
 {"id":"1952818361295143183","keep":true,"reason":"judged keep: own disclosure: trading $FGF"}
-{"id":"1952775010805817385","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1952775010805817385","keep":true,"reason":"judged keep: endorsement:claim (GoogleDeepMind: Genie 3, live interactive world generation at 720p and 24 FPS; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"1952734297422540859","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1952478376230518850","keep":true,"reason":"judged keep: position"}
 {"id":"1952478373458169935","keep":true,"reason":"auto: ticker"}
@@ -2294,7 +2294,7 @@
 {"id":"1921953146647060914","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1921952451508285541","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1921593310365315292","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id":"1921237383741141207","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id":"1921237383741141207","keep":true,"reason":"judged keep: own claim: any top-angel-investors list without Cyan Banister is measuring the wrong thing (verifier round 1 of 2026-12-28)"}
 {"id":"1921233693676310675","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1921037901527163011","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1921024795832971526","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -2316,7 +2316,7 @@
 {"id":"1919174038309458162","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1919055723163521259","keep":true,"reason":"auto: substantive length"}
 {"id":"1918439799847043291","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"1918350687496487090","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
+{"id":"1918350687496487090","keep":true,"reason":"judged keep: endorsement:claim (MattNiessner: Pixel3DMM, highly accurate single-image 3D face reconstruction; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"1917986151333614042","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1917760067807633886","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1917449957260550275","keep":true,"reason":"auto: substantive length"}
@@ -2598,7 +2598,7 @@
 {"id":"1882559354362302608","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1882527031126302928","keep":true,"reason":"auto: substantive length"}
 {"id":"1882150684604367194","keep":true,"reason":"judged keep: claim"}
-{"id":"1882073376203923822","keep":false,"reason":"judged skip: endorses a one-line tool remark ('uv just works'), no substantive claim"}
+{"id":"1882073376203923822","keep":true,"reason":"judged keep: endorsement:claim (kalomaze: uv just works; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"1881961939049566564","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1881957184076165388","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1881956188100895223","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
@@ -2638,7 +2638,7 @@
 {"id":"1877043951464505499","keep":true,"reason":"auto: ticker"}
 {"id":"1876859610440565053","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1876832161120079958","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
-{"id":"1876783909804867771","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
+{"id":"1876783909804867771","keep":true,"reason":"judged keep: endorsement:claim (rtnarch: transplanted islet cells survived without immunosuppression for the first time (Sana Biotechnology); approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"1876666200979087382","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1876524898627334620","keep":true,"reason":"auto: substantive length"}
 {"id":"1876471936815132705","keep":true,"reason":"auto: substantive length"}
@@ -2700,7 +2700,7 @@
 {"id":"1867593633697808604","keep":true,"reason":"auto: substantive length"}
 {"id":"1867403921964372222","keep":true,"reason":"auto: substantive length"}
 {"id":"1867403920014028841","keep":true,"reason":"auto: substantive length"}
-{"id":"1867365152502558968","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1867365152502558968","keep":true,"reason":"judged keep: endorsement:position (talesoflola: advice to men on choosing flowers for a date; presentation is everything; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"1867334771254452299","keep":true,"reason":"auto: substantive length"}
 {"id":"1867334131329511749","keep":true,"reason":"auto: ticker"}
 {"id":"1867305811414069598","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -2824,7 +2824,7 @@
 {"id":"1846426070695706939","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1846402979940675974","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1846381906838896975","keep":true,"reason":"auto: ticker"}
-{"id":"1846016520637309408","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1846016520637309408","keep":true,"reason":"judged keep: endorsement:claim (_marleyx: two new brain-imaging methods tested in a home-built lab; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"1845913955837092095","keep":true,"reason":"judged keep: thesis (datacenter capex)"}
 {"id":"1845876216714178971","keep":true,"reason":"auto: substantive length"}
 {"id":"1845859441964716139","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -2950,7 +2950,7 @@
 {"id":"1812704253263426009","keep":true,"reason":"auto: substantive length"}
 {"id":"1806706191273509152","keep":true,"reason":"auto: substantive length"}
 {"id":"1806700179363651915","keep":true,"reason":"auto: substantive length"}
-{"id":"1805409587677610355","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1805409587677610355","keep":true,"reason":"judged keep: endorsement:claim (wikileaks: Julian Assange is free; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"1799671738642706458","keep":true,"reason":"auto: substantive length"}
 {"id":"1795974399343903123","keep":true,"reason":"auto: substantive length"}
 {"id":"1795974397389398420","keep":true,"reason":"auto: substantive length"}
@@ -3002,7 +3002,7 @@
 {"id":"1746242092261929331","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1746166371980091526","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"1746165610843922832","keep":true,"reason":"auto: substantive length"}
-{"id":"1746162024571371657","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
+{"id":"1746162024571371657","keep":true,"reason":"judged keep: own claim and self-disclosure: Freya's impact on it and friends who make animation tools; Shader Forge the best Unity plugin ever made (verifier round 1 of 2026-12-28)"}
 {"id":"1746144237048201645","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1745838789480812926","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
 {"id":"1745823368170094619","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -3012,7 +3012,7 @@
 {"id":"1745458169089048636","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1745256546911801809","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1745256369769652692","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"1745196277720404274","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1745196277720404274","keep":true,"reason":"judged keep: endorsement:position (catehall: agency is a learnable skill; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"1745154560421998879","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1744932591139197279","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"1744633473774792855","keep":true,"reason":"auto: substantive length"}
@@ -3128,7 +3128,7 @@
 {"id":"1701074802382164295","keep":false,"reason":"judged skip: long but no claim, position, number or disclosure (reaction, praise, joke, quotation, anecdote or request)"}
 {"id":"1701045390022525207","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
 {"id":"1700637785613647944","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
-{"id":"1700630404418699274","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1700630404418699274","keep":true,"reason":"judged keep: endorsement:claim (PopDataMusic: Laufey's Bewitched set the all-time record for a jazz album debut on Spotify; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id":"1700152747599823357","keep":true,"reason":"auto: ticker"}
 {"id":"1700138307668287879","keep":true,"reason":"judged keep: forecast"}
 {"id":"1700138063954170217","keep":false,"reason":"judged skip: no claim, position, number or disclosure in own words"}
@@ -3251,7 +3251,7 @@
 {"id":"1689723781688999937","keep":true,"reason":"auto: substantive length"}
 {"id":"1689674022945263616","keep":true,"reason":"auto: ticker"}
 {"id":"1689653035965059072","keep":true,"reason":"auto: ticker"}
-{"id":"1689532613290262528","keep":false,"reason":"judged skip: short quote: reaction, praise or filler; endorses no forecast, claim or position"}
+{"id":"1689532613290262528","keep":true,"reason":"judged keep: endorsement:claim (thjr19: NuScale's first customer asks the NRC to start early construction; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id":"1689530373771075584","keep":true,"reason":"auto: ticker"}
 {"id":"1689518685545975813","keep":true,"reason":"auto: ticker"}
 {"id":"1689490793340481536","keep":true,"reason":"judged keep: endorsement:position (the quoted Defend the Guard Act)"}
