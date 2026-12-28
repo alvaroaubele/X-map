@@ -2218,3 +2218,7 @@
 {"id": "2136707651946139963", "keep": false, "reason": "greeting"}
 {"id": "2136693094318006761", "keep": false, "reason": "bare reaction"}
 {"id": "2136504227103133830", "keep": false, "reason": "reaction, greeting"}
+{"id": "2137426778956435516", "keep": false, "reason": "one-line remark"}
+{"id": "2137272197194666121", "keep": true, "reason": "own claim, curriculum learning"}
+{"id": "2137253927905304857", "keep": false, "reason": "quip, empty quote"}
+{"id": "2137104545276969325", "keep": false, "reason": "no claim quoted"}
