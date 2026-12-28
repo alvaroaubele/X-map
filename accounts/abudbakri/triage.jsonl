@@ -15,13 +15,13 @@
 {"id":"2136988802363318764","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136985321728524509","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136977780101509238","keep":false,"reason":"judged skip: no protocol content"}
-{"id":"2136977012875292764","keep":true,"reason":"auto: substantive length"}
+{"id":"2136977012875292764","keep":false,"reason":"judged skip: personal or general chatter about residency; no intervention"}
 {"id":"2136974017307500851","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136968347229290644","keep":true,"reason":"auto: substantive length"}
 {"id":"2136965986129785144","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136953121230541123","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136949858942718425","keep":false,"reason":"judged skip: no protocol content"}
-{"id":"2136949727988174918","keep":true,"reason":"auto: substantive length"}
+{"id":"2136949727988174918","keep":false,"reason":"judged skip: general commentary on pregnancy age; no intervention, mechanism or result"}
 {"id":"2136944363527876981","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136944239502356712","keep":true,"reason":"auto: substantive length"}
 {"id":"2136942674926350522","keep":false,"reason":"auto: bare reaction (<=2 words)"}
@@ -29,57 +29,57 @@
 {"id":"2136940965055361173","keep":true,"reason":"auto: substantive length"}
 {"id":"2136940421347774873","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136938824563560878","keep":false,"reason":"judged skip: no protocol content"}
-{"id":"2136938622427558307","keep":true,"reason":"auto: substantive length"}
-{"id":"2136937701429629343","keep":true,"reason":"auto: substantive length"}
+{"id":"2136938622427558307","keep":false,"reason":"judged skip: healthcare policy or training; no intervention"}
+{"id":"2136937701429629343","keep":false,"reason":"judged skip: general commentary on fertility and society; no intervention or mechanism"}
 {"id":"2136937114210374099","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136936884823806384","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136935311506919534","keep":true,"reason":"auto: substantive length"}
-{"id":"2136933952707506514","keep":false,"reason":"judged skip: no protocol content"}
+{"id":"2136933952707506514","keep":true,"reason":"judged keep: accepts @tristan__scott_'s halogen cyan measurements"}
 {"id":"2136926461311496468","keep":true,"reason":"auto: substantive length"}
-{"id":"2136925683876295004","keep":true,"reason":"auto: substantive length"}
+{"id":"2136925683876295004","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or mechanism"}
 {"id":"2136924157749379110","keep":true,"reason":"auto: substantive length"}
 {"id":"2136923030714786079","keep":true,"reason":"auto: substantive length"}
 {"id":"2136920609703784496","keep":false,"reason":"judged skip: no protocol content"}
-{"id":"2136918229360820340","keep":true,"reason":"auto: substantive length"}
-{"id":"2136917555105378515","keep":true,"reason":"auto: substantive length"}
+{"id":"2136918229360820340","keep":false,"reason":"judged skip: clinical anecdote; no intervention of his, dose or mechanism"}
+{"id":"2136917555105378515","keep":false,"reason":"judged skip: general commentary on pregnancy age; no intervention, mechanism or result"}
 {"id":"2136912629172261146","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136909106615398785","keep":true,"reason":"auto: substantive length"}
-{"id":"2136908782148137316","keep":true,"reason":"auto: substantive length"}
-{"id":"2136906406376898939","keep":true,"reason":"auto: substantive length"}
+{"id":"2136908782148137316","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
+{"id":"2136906406376898939","keep":false,"reason":"judged skip: reply read with its parent; nothing of his on a protocol, result or mechanism"}
 {"id":"2136904040919560416","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136903842835161372","keep":false,"reason":"judged skip: no protocol content"}
-{"id":"2136903780503535721","keep":true,"reason":"auto: substantive length"}
-{"id":"2136901183784784304","keep":false,"reason":"judged skip: no protocol content"}
+{"id":"2136903780503535721","keep":false,"reason":"judged skip: personal or general chatter; no intervention"}
+{"id":"2136901183784784304","keep":true,"reason":"judged keep: endorses a GHK vendor recommendation (mirror skin), consistent with 2136877559149457860"}
 {"id":"2136901099227631974","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136898710038815155","keep":true,"reason":"auto: substantive length"}
 {"id":"2136896468569227365","keep":false,"reason":"judged skip: no protocol content"}
-{"id":"2136896282547626071","keep":true,"reason":"auto: substantive length"}
+{"id":"2136896282547626071","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2136895814727569440","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136894684329132341","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136893946408444013","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136890717754769854","keep":true,"reason":"judged keep: mechanism: estrogen COMT"}
-{"id":"2136889446117339199","keep":true,"reason":"auto: substantive length"}
+{"id":"2136889446117339199","keep":false,"reason":"judged skip: culture, religion, business or news; not protocol content"}
 {"id":"2136887625479033010","keep":true,"reason":"judged keep: light protocol: halogen + LED"}
 {"id":"2136887488597869032","keep":false,"reason":"judged skip: no protocol content"}
-{"id":"2136882061734723649","keep":true,"reason":"auto: substantive length"}
+{"id":"2136882061734723649","keep":false,"reason":"judged skip: healthcare policy or hospital IT; no intervention"}
 {"id":"2136877559149457860","keep":true,"reason":"judged keep: own use: Mirror Skin"}
 {"id":"2136873751849636192","keep":true,"reason":"auto: substantive length"}
-{"id":"2136872364898181552","keep":true,"reason":"auto: substantive length"}
+{"id":"2136872364898181552","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or mechanism"}
 {"id":"2136870143112446076","keep":false,"reason":"judged skip: no protocol content"}
 {"id":"2136863653123281389","keep":false,"reason":"judged skip: no protocol content"}
-{"id":"2136862376351953155","keep":false,"reason":"judged skip: no protocol content"}
+{"id":"2136862376351953155","keep":false,"reason":"judged skip: names @futureclinic but states no tie (no code, affiliate link or sponsorship); the profile link to futureclinic.com appears only in the run after this post"}
 {"id":"2136862234588643406","keep":false,"reason":"judged skip: no protocol content"}
-{"id":"2136861525055000997","keep":true,"reason":"auto: substantive length"}
-{"id":"2136861279059124613","keep":true,"reason":"auto: substantive length"}
+{"id":"2136861525055000997","keep":true,"reason":"judged keep: commercial tie: his private practice and the system built for it"}
+{"id":"2136861279059124613","keep":false,"reason":"judged skip: healthcare policy or hospital IT; no intervention"}
 {"id":"2136860463476699439","keep":true,"reason":"judged keep: own use: UVA lamp"}
-{"id":"2136860294718898260","keep":true,"reason":"auto: substantive length"}
-{"id":"2136859193231737326","keep":true,"reason":"auto: substantive length"}
+{"id":"2136860294718898260","keep":false,"reason":"judged skip: healthcare policy or hospital IT; no intervention"}
+{"id":"2136859193231737326","keep":false,"reason":"judged skip: healthcare policy or hospital IT; no intervention"}
 {"id":"2136857425416479070","keep":true,"reason":"judged keep: light spectrum measurement"}
-{"id":"2136856891951292640","keep":true,"reason":"auto: substantive length"}
+{"id":"2136856891951292640","keep":false,"reason":"judged skip: general commentary on late birth; no intervention, mechanism or result"}
 {"id":"2136856374445568142","keep":true,"reason":"auto: substantive length"}
 {"id":"2136855604950163662","keep":true,"reason":"auto: substantive length"}
 {"id":"2136853320753193250","keep":true,"reason":"auto: substantive length"}
-{"id":"2136489827529093494","keep":false,"reason":"judged skip: no protocol content"}
+{"id":"2136489827529093494","keep":true,"reason":"judged keep: mechanism claim: melatonin is a chronobiotic, answering a melatonin claim"}
 {"id":"2136313594845577231","keep":true,"reason":"auto: substantive length"}
 {"id":"2136287026857365898","keep":true,"reason":"auto: substantive length"}
 {"id":"2136161610960138676","keep":true,"reason":"judged keep: names intervention and route"}
@@ -2822,7 +2822,7 @@
 {"id":"2039553550188179768","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"2039553414590574907","keep":true,"reason":"auto: substantive length"}
 {"id":"2039553269299839404","keep":false,"reason":"judged skip: reply read with its parent; nothing of his on a protocol, result, mechanism or tie"}
-{"id":"2039552011830698117","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
+{"id":"2039552011830698117","keep":true,"reason":"judged keep: mechanism hypothesis: estrogen-mediated thymic atrophy, quoting his kept birth-control post"}
 {"id":"2039550840923664388","keep":false,"reason":"judged skip: science or disease commentary with no intervention"}
 {"id":"2039548369090359750","keep":false,"reason":"judged skip: reply read with its parent; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"2039542272027738555","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
@@ -2859,7 +2859,7 @@
 {"id":"2039112793635602802","keep":false,"reason":"judged skip: reply read with its parent; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"2039112666875383864","keep":true,"reason":"auto: substantive length"}
 {"id":"2039105150938399180","keep":false,"reason":"judged skip: reply read with its parent; nothing of his on a protocol, result, mechanism or tie"}
-{"id":"2039103012917170498","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"2039103012917170498","keep":false,"reason":"judged skip: Arabic prayer for the dead; no protocol content"}
 {"id":"2039101529119146184","keep":false,"reason":"judged skip: reply read with its parent; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"2039099309489271079","keep":false,"reason":"judged skip: joke; no protocol content"}
 {"id":"2039099188957556951","keep":true,"reason":"auto: substantive length"}
@@ -5052,7 +5052,7 @@
 {"id":"1988062955548881201","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1988062650333593698","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
 {"id":"1988062182261878834","keep":false,"reason":"auto: bare reaction (<=2 words)"}
-{"id":"1988062113072640118","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1988062113072640118","keep":false,"reason":"judged skip: Arabic prayer for the dead; no protocol content"}
 {"id":"1988061775028453767","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
 {"id":"1988057027223187648","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1988008824067027290","keep":false,"reason":"auto: bare reaction (<=2 words)"}
@@ -5276,7 +5276,7 @@
 {"id":"1978749174066675823","keep":true,"reason":"auto: substantive length"}
 {"id":"1978746258207469612","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1978552721721393657","keep":true,"reason":"auto: substantive length"}
-{"id":"1978552443647426882","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1978552443647426882","keep":false,"reason":"judged skip: Arabic Quran phrase; no protocol content"}
 {"id":"1978551964876116389","keep":true,"reason":"auto: substantive length"}
 {"id":"1978548048142929964","keep":true,"reason":"auto: substantive length"}
 {"id":"1978529017197146257","keep":true,"reason":"auto: substantive length"}
@@ -5320,7 +5320,7 @@
 {"id":"1977733949183971813","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"1977548783396454522","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1977426543199896041","keep":true,"reason":"auto: substantive length"}
-{"id":"1977418482611617957","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1977418482611617957","keep":false,"reason":"judged skip: Arabic joke; no protocol content"}
 {"id":"1977409987824746955","keep":true,"reason":"auto: substantive length"}
 {"id":"1977401140749967477","keep":false,"reason":"judged skip: regulation or drug approval remark; no protocol content"}
 {"id":"1977400972302512136","keep":false,"reason":"judged skip: reaction with no protocol content"}
@@ -5419,7 +5419,7 @@
 {"id":"1974154816323793222","keep":true,"reason":"auto: substantive length"}
 {"id":"1974153913185284473","keep":true,"reason":"auto: substantive length"}
 {"id":"1974153797632201160","keep":false,"reason":"auto: bare reaction (<=2 words)"}
-{"id":"1974153184051671137","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1974153184051671137","keep":false,"reason":"judged skip: Arabic remark; no protocol content"}
 {"id":"1974150721135390849","keep":false,"reason":"auto: stock filler phrase"}
 {"id":"1974141682364133531","keep":true,"reason":"auto: substantive length"}
 {"id":"1974126004064137692","keep":false,"reason":"judged skip: general reflection on health or life; no intervention, dose or biomarker"}
@@ -6390,7 +6390,7 @@
 {"id":"1931392931778511137","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1931392206449049965","keep":true,"reason":"auto: substantive length"}
 {"id":"1931391960180498461","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
-{"id":"1931388736064860278","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1931388736064860278","keep":false,"reason":"judged skip: Arabic 'yes', answered text not stored; no protocol content"}
 {"id":"1931388708399567354","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1931377126566973948","keep":true,"reason":"auto: substantive length"}
 {"id":"1931372674397384835","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
@@ -6623,7 +6623,7 @@
 {"id":"1928153678361325584","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1928152977027559481","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1928136171650957782","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
-{"id":"1928135768746127758","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1928135768746127758","keep":false,"reason":"judged skip: Arabic greeting on brotherhood; no protocol content"}
 {"id":"1928134886847828142","keep":false,"reason":"auto: stock filler phrase"}
 {"id":"1928130807576563930","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1928130225864413296","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
@@ -6701,7 +6701,7 @@
 {"id":"1927385352789983601","keep":true,"reason":"judged keep: announces his own honey/sugar diet experiment"}
 {"id":"1927383364517970038","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1927381933085868130","keep":true,"reason":"auto: substantive length"}
-{"id":"1927166591600324862","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1927166591600324862","keep":false,"reason":"judged skip: Arabic 'amen'; no protocol content"}
 {"id":"1927166337861746726","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"1927119628234318094","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1927118904133898314","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
@@ -7718,7 +7718,7 @@
 {"id":"1895268158589804635","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1895267303585108274","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"1895267234853056692","keep":false,"reason":"judged skip: healthcare policy, insurance or politics; no intervention"}
-{"id":"1895267107291726028","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1895267107291726028","keep":false,"reason":"judged skip: Arabic blessing; no protocol content"}
 {"id":"1895265056641925505","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
 {"id":"1895262849192337690","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
 {"id":"1895262576596181347","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
@@ -7819,7 +7819,7 @@
 {"id":"1893679815133114504","keep":true,"reason":"auto: substantive length"}
 {"id":"1893679250915397902","keep":true,"reason":"auto: substantive length"}
 {"id":"1893678963672674759","keep":true,"reason":"auto: substantive length"}
-{"id":"1893678693194535141","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1893678693194535141","keep":false,"reason":"judged skip: Arabic 'and to you'; no protocol content"}
 {"id":"1893678585505784289","keep":true,"reason":"auto: substantive length"}
 {"id":"1893678389820592520","keep":true,"reason":"auto: substantive length"}
 {"id":"1893678034105806934","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
@@ -8222,7 +8222,7 @@
 {"id":"1887609752034636238","keep":true,"reason":"auto: substantive length"}
 {"id":"1887609562120753584","keep":true,"reason":"judged keep: DHEA effect, answered post gives 10 mg"}
 {"id":"1887609498577027246","keep":true,"reason":"auto: substantive length"}
-{"id":"1887403708138348732","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1887403708138348732","keep":false,"reason":"judged skip: Arabic prayer; no protocol content"}
 {"id":"1887372067957547322","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
 {"id":"1887361738926137452","keep":false,"reason":"judged skip: neither the compound nor the practice is visible: answered text missing, no dose or timing"}
 {"id":"1887356875903312094","keep":true,"reason":"auto: substantive length"}
@@ -10054,7 +10054,7 @@
 {"id":"1840789769455886732","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
 {"id":"1840782070496321723","keep":false,"reason":"judged skip: general commentary on health or life; no intervention, mechanism, result, study or tie"}
 {"id":"1840487812170207266","keep":true,"reason":"auto: substantive length"}
-{"id":"1840467178254131500","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1840467178254131500","keep":false,"reason":"judged skip: Arabic thanks; no protocol content"}
 {"id":"1840439683961995626","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1840437497588744521","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1840437444946141338","keep":true,"reason":"auto: substantive length"}
@@ -10713,7 +10713,7 @@
 {"id":"1822065526061068500","keep":false,"reason":"judged skip: read in full; commentary or chatter, no protocol, dose, own result, intervention mechanism or tie of his"}
 {"id":"1822064603586757051","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1822048141279170715","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
-{"id":"1822047931488465350","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1822047931488465350","keep":false,"reason":"judged skip: Arabic prayer; no protocol content"}
 {"id":"1822039473468928060","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1822039256870875198","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1822037932116770858","keep":false,"reason":"auto: bare reaction (<=2 words)"}
@@ -11230,7 +11230,7 @@
 {"id":"1809286233253920960","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1809278734719152309","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1809273551243145589","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
-{"id":"1809273103568236797","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1809273103568236797","keep":false,"reason":"judged skip: Arabic 'Ozempic' drawn out, a bare compound name; no claim"}
 {"id":"1809270255484911854","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1809252233252647401","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
 {"id":"1809214010103095521","keep":false,"reason":"judged skip: short reply; nothing of his on a protocol, result, mechanism or tie, or the compound is not visible"}
@@ -12635,7 +12635,7 @@
 {"id":"1778419816183091585","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"1778419368919204035","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1778417858374209640","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
-{"id":"1778417507210301848","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1778417507210301848","keep":false,"reason":"judged skip: Arabic 'praise be to God'; no protocol content"}
 {"id":"1778417232449786173","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1778417186681577695","keep":true,"reason":"auto: substantive length"}
 {"id":"1778416509800546699","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
@@ -12925,8 +12925,8 @@
 {"id":"1773048302629478692","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"1773047329513206196","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"1773046574483923202","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
-{"id":"1773044520109899828","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
-{"id":"1773043503565615591","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
+{"id":"1773044520109899828","keep":true,"reason":"judged keep: Arabic; quotes Umar's letter exhorting sun exposure, riding and shooting (first pass misread it as no own words: words() is Latin-only)"}
+{"id":"1773043503565615591","keep":true,"reason":"judged keep: quotes Umar ibn al-Khattab on the sun (Arabic line introduced in English); same sun exhortation as kept 1773044520109899828"}
 {"id":"1773036311470821409","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1773036264163246151","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
 {"id":"1773029079995822152","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
@@ -13019,7 +13019,7 @@
 {"id":"1771903817761894797","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1771902377748271238","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1771895133891641639","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
-{"id":"1771727481839452194","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1771727481839452194","keep":false,"reason":"judged skip: Arabic remark on Egypt; no protocol content"}
 {"id":"1771705058628980943","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"1771677955514622377","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
 {"id":"1771676464015905159","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
@@ -13139,7 +13139,7 @@
 {"id":"1769473958968168730","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
 {"id":"1769367850731606219","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
 {"id":"1769130605239992527","keep":true,"reason":"auto: substantive length"}
-{"id":"1769129033722442136","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1769129033722442136","keep":false,"reason":"judged skip: Arabic 'no', no context; no protocol content"}
 {"id":"1769101745710321737","keep":true,"reason":"auto: substantive length"}
 {"id":"1769059851328754049","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1769048682899603776","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
@@ -13231,7 +13231,7 @@
 {"id":"1768276308075938287","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
 {"id":"1768275670789198144","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1768274884168438039","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
-{"id":"1768274461424582863","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1768274461424582863","keep":false,"reason":"judged skip: Arabic proverb on health in general; no intervention"}
 {"id":"1768271781037834593","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
 {"id":"1768271506788974655","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1768270163483529220","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
@@ -13538,7 +13538,7 @@
 {"id":"1765031632631927263","keep":true,"reason":"judged keep: recommends fermented foods"}
 {"id":"1765031145836884421","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"1765030985450877430","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
-{"id":"1765026772070895648","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1765026772070895648","keep":true,"reason":"judged keep: Arabic proverb on meal timing: lie down after lunch, walk after dinner (first pass misread it as no own words: words() is Latin-only)"}
 {"id":"1765025782282481847","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1765024769857220944","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
 {"id":"1765022273168416843","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
@@ -14543,14 +14543,14 @@
 {"id":"1750185555567235497","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1750185234556199003","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
 {"id":"1750184525098017121","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
-{"id":"1750184068816531844","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1750184068816531844","keep":false,"reason":"judged skip: Arabic remark on Egypt; no protocol content"}
 {"id":"1750183847931920609","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1750183261484273872","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1750182342327726165","keep":false,"reason":"auto: bare reaction (<=2 words)"}
 {"id":"1750182166770983177","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
 {"id":"1750182054644625779","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
 {"id":"1750182003998445705","keep":false,"reason":"judged skip: reply to another author; nothing of his on a protocol, result, mechanism or tie"}
-{"id":"1750181867859648549","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
+{"id":"1750181867859648549","keep":false,"reason":"judged skip: Quran verse on night and light; scripture, no intervention"}
 {"id":"1750181861543104758","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}
 {"id":"1750181381135888516","keep":false,"reason":"auto: no own words (media/emoji/link only)"}
 {"id":"1750180909888819490","keep":false,"reason":"judged skip: chatter or general comment; no protocol content of its own"}

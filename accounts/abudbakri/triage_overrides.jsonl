@@ -10350,12 +10350,10 @@
 {"id": "2136938824563560878", "keep": false, "reason": "no protocol content"}
 {"id": "2136937114210374099", "keep": false, "reason": "no protocol content"}
 {"id": "2136936884823806384", "keep": false, "reason": "no protocol content"}
-{"id": "2136933952707506514", "keep": false, "reason": "no protocol content"}
 {"id": "2136920609703784496", "keep": false, "reason": "no protocol content"}
 {"id": "2136912629172261146", "keep": false, "reason": "no protocol content"}
 {"id": "2136904040919560416", "keep": false, "reason": "no protocol content"}
 {"id": "2136903842835161372", "keep": false, "reason": "no protocol content"}
-{"id": "2136901183784784304", "keep": false, "reason": "no protocol content"}
 {"id": "2136901099227631974", "keep": false, "reason": "no protocol content"}
 {"id": "2136896468569227365", "keep": false, "reason": "no protocol content"}
 {"id": "2136895814727569440", "keep": false, "reason": "no protocol content"}
@@ -10367,10 +10365,55 @@
 {"id": "2136877559149457860", "keep": true, "reason": "own use: Mirror Skin"}
 {"id": "2136870143112446076", "keep": false, "reason": "no protocol content"}
 {"id": "2136863653123281389", "keep": false, "reason": "no protocol content"}
-{"id": "2136862376351953155", "keep": false, "reason": "no protocol content"}
 {"id": "2136862234588643406", "keep": false, "reason": "no protocol content"}
 {"id": "2136860463476699439", "keep": true, "reason": "own use: UVA lamp"}
 {"id": "2136857425416479070", "keep": true, "reason": "light spectrum measurement"}
-{"id": "2136489827529093494", "keep": false, "reason": "no protocol content"}
 {"id": "2137352069258621080", "keep": false, "reason": "no protocol content"}
 {"id": "2137345909931601967", "keep": false, "reason": "no protocol content"}
+{"id": "2136856891951292640", "keep": false, "reason": "general commentary on late birth; no intervention, mechanism or result"}
+{"id": "2136859193231737326", "keep": false, "reason": "healthcare policy or hospital IT; no intervention"}
+{"id": "2136860294718898260", "keep": false, "reason": "healthcare policy or hospital IT; no intervention"}
+{"id": "2136861279059124613", "keep": false, "reason": "healthcare policy or hospital IT; no intervention"}
+{"id": "2136861525055000997", "keep": true, "reason": "commercial tie: his private practice and the system built for it"}
+{"id": "2136882061734723649", "keep": false, "reason": "healthcare policy or hospital IT; no intervention"}
+{"id": "2136889446117339199", "keep": false, "reason": "culture, religion, business or news; not protocol content"}
+{"id": "2136896282547626071", "keep": false, "reason": "culture, religion, business or news; not protocol content"}
+{"id": "2136906406376898939", "keep": false, "reason": "reply read with its parent; nothing of his on a protocol, result or mechanism"}
+{"id": "2136908782148137316", "keep": false, "reason": "personal or general chatter; no intervention"}
+{"id": "2136903780503535721", "keep": false, "reason": "personal or general chatter; no intervention"}
+{"id": "2136872364898181552", "keep": false, "reason": "general reflection on health or life; no intervention, dose or mechanism"}
+{"id": "2136925683876295004", "keep": false, "reason": "general reflection on health or life; no intervention, dose or mechanism"}
+{"id": "2136917555105378515", "keep": false, "reason": "general commentary on pregnancy age; no intervention, mechanism or result"}
+{"id": "2136918229360820340", "keep": false, "reason": "clinical anecdote; no intervention of his, dose or mechanism"}
+{"id": "2136937701429629343", "keep": false, "reason": "general commentary on fertility and society; no intervention or mechanism"}
+{"id": "2136949727988174918", "keep": false, "reason": "general commentary on pregnancy age; no intervention, mechanism or result"}
+{"id": "2136938622427558307", "keep": false, "reason": "healthcare policy or training; no intervention"}
+{"id": "2136977012875292764", "keep": false, "reason": "personal or general chatter about residency; no intervention"}
+{"id": "2136489827529093494", "keep": true, "reason": "mechanism claim: melatonin is a chronobiotic, answering a melatonin claim"}
+{"id": "2136862376351953155", "keep": false, "reason": "names @futureclinic but states no tie (no code, affiliate link or sponsorship); the profile link to futureclinic.com appears only in the run after this post"}
+{"id": "2136901183784784304", "keep": true, "reason": "endorses a GHK vendor recommendation (mirror skin), consistent with 2136877559149457860"}
+{"id": "2136933952707506514", "keep": true, "reason": "accepts @tristan__scott_'s halogen cyan measurements"}
+{"id": "2039552011830698117", "keep": true, "reason": "mechanism hypothesis: estrogen-mediated thymic atrophy, quoting his kept birth-control post"}
+{"id": "1773044520109899828", "keep": true, "reason": "Arabic; quotes Umar's letter exhorting sun exposure, riding and shooting (first pass misread it as no own words: words() is Latin-only)"}
+{"id": "1765026772070895648", "keep": true, "reason": "Arabic proverb on meal timing: lie down after lunch, walk after dinner (first pass misread it as no own words: words() is Latin-only)"}
+{"id": "2039103012917170498", "keep": false, "reason": "Arabic prayer for the dead; no protocol content"}
+{"id": "1988062113072640118", "keep": false, "reason": "Arabic prayer for the dead; no protocol content"}
+{"id": "1978552443647426882", "keep": false, "reason": "Arabic Quran phrase; no protocol content"}
+{"id": "1977418482611617957", "keep": false, "reason": "Arabic joke; no protocol content"}
+{"id": "1974153184051671137", "keep": false, "reason": "Arabic remark; no protocol content"}
+{"id": "1931388736064860278", "keep": false, "reason": "Arabic 'yes', answered text not stored; no protocol content"}
+{"id": "1928135768746127758", "keep": false, "reason": "Arabic greeting on brotherhood; no protocol content"}
+{"id": "1927166591600324862", "keep": false, "reason": "Arabic 'amen'; no protocol content"}
+{"id": "1895267107291726028", "keep": false, "reason": "Arabic blessing; no protocol content"}
+{"id": "1893678693194535141", "keep": false, "reason": "Arabic 'and to you'; no protocol content"}
+{"id": "1887403708138348732", "keep": false, "reason": "Arabic prayer; no protocol content"}
+{"id": "1840467178254131500", "keep": false, "reason": "Arabic thanks; no protocol content"}
+{"id": "1822047931488465350", "keep": false, "reason": "Arabic prayer; no protocol content"}
+{"id": "1809273103568236797", "keep": false, "reason": "Arabic 'Ozempic' drawn out, a bare compound name; no claim"}
+{"id": "1778417507210301848", "keep": false, "reason": "Arabic 'praise be to God'; no protocol content"}
+{"id": "1771727481839452194", "keep": false, "reason": "Arabic remark on Egypt; no protocol content"}
+{"id": "1769129033722442136", "keep": false, "reason": "Arabic 'no', no context; no protocol content"}
+{"id": "1768274461424582863", "keep": false, "reason": "Arabic proverb on health in general; no intervention"}
+{"id": "1750184068816531844", "keep": false, "reason": "Arabic remark on Egypt; no protocol content"}
+{"id": "1750181867859648549", "keep": false, "reason": "Quran verse on night and light; scripture, no intervention"}
+{"id": "1773043503565615591", "keep": true, "reason": "quotes Umar ibn al-Khattab on the sun (Arabic line introduced in English); same sun exhortation as kept 1773044520109899828"}
