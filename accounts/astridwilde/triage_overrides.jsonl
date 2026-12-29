@@ -2232,3 +2232,7 @@
 {"id": "2002203325241176247", "keep": true, "reason": "endorsement:forecast (ericschmidt: the US might run out of energy for AI data centers by 2028; approval phrase on a quoted post that carries a claim, verifier round 2 of 2026-12-28)"}
 {"id": "2120640331087765516", "keep": true, "reason": "endorsement:claim (JungleSilicon: fable 5.2 is very good at making pixel-art gaussian splats; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
 {"id": "2095294202003542488", "keep": true, "reason": "endorsement:claim (HaochengXiUCB: Video Delta Net makes open-source video generation faster than playback, 75 to 90x over Minimax-H3; approval phrase on a quoted post that carries a claim, verifier round 3 of 2026-12-28)"}
+{"id":"2137638430389715286","keep":false,"reason":"bare reaction"}
+{"id":"2137631423859507472","keep":false,"reason":"bare reaction"}
+{"id":"2137631044727984522","keep":false,"reason":"greeting, no endorsement"}
+{"id":"2137475073846243477","keep":false,"reason":"one-line quip"}
