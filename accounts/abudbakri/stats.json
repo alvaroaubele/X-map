@@ -1,10 +1,10 @@
 {
   "handle": "abudbakri",
-  "posts_total": 14974,
-  "own_total": 14974,
+  "posts_total": 15024,
+  "own_total": 15024,
   "window": {
     "oldest": "2022-04-01T01:42:16.317Z",
-    "newest": "2026-12-28T02:09:36.657Z"
+    "newest": "2026-12-29T02:47:00.774Z"
   },
   "runs": [
     {
@@ -421,14 +421,25 @@
         "posts:reached_since",
         "replies:reached_since"
       ]
+    },
+    {
+      "run_id": "20261229T070813Z",
+      "status": "ok",
+      "auth": "session",
+      "posts_captured": 125,
+      "since": "2026-12-27",
+      "stops": [
+        "posts:reached_since",
+        "replies:reached_since"
+      ]
     }
   ],
-  "latest_run": "20261228T070803Z",
+  "latest_run": "20261229T070813Z",
   "latest_auth": "session",
   "by_kind": {
-    "post": 1886,
-    "quote": 2545,
-    "reply": 10543
+    "post": 1892,
+    "quote": 2559,
+    "reply": 10573
   },
   "by_month": {
     "2022-04": 2,
@@ -480,26 +491,26 @@
     "2026-09": 365,
     "2026-10": 269,
     "2026-11": 363,
-    "2026-12": 302
+    "2026-12": 352
   },
   "by_hour_utc": {
     "10": 6,
     "11": 29,
     "12": 151,
     "13": 623,
-    "14": 999,
-    "15": 1183,
-    "16": 1254,
-    "17": 1310,
-    "18": 1206,
-    "19": 1144,
-    "20": 945,
-    "21": 882,
-    "22": 902,
-    "23": 823,
+    "14": 1002,
+    "15": 1187,
+    "16": 1259,
+    "17": 1317,
+    "18": 1212,
+    "19": 1145,
+    "20": 952,
+    "21": 886,
+    "22": 908,
+    "23": 828,
     "00": 740,
     "01": 804,
-    "02": 764,
+    "02": 766,
     "03": 553,
     "04": 356,
     "05": 167,
@@ -521,7 +532,7 @@
     },
     {
       "key": "hubermanlab",
-      "n": 25
+      "n": 26
     },
     {
       "key": "getchroma",
@@ -619,7 +630,7 @@
   "top_reply_targets": [
     {
       "key": "abudbakri",
-      "n": 1112
+      "n": 1114
     },
     {
       "key": "aja_cortes",
@@ -627,11 +638,11 @@
     },
     {
       "key": "pgc1a_rb",
-      "n": 226
+      "n": 227
     },
     {
       "key": "hubermanlab",
-      "n": 201
+      "n": 202
     },
     {
       "key": "zaidkdahhaj",
@@ -639,7 +650,7 @@
     },
     {
       "key": "bowtiedum",
-      "n": 165
+      "n": 166
     },
     {
       "key": "drcamrx",
@@ -679,7 +690,7 @@
     },
     {
       "key": "realpeteyb123",
-      "n": 94
+      "n": 95
     },
     {
       "key": "bioavailablend",
@@ -715,22 +726,22 @@
     },
     {
       "key": "bowtiedphys",
-      "n": 68
+      "n": 69
     }
   ],
   "top_reposted_authors": [],
   "top_quoted_authors": [
     {
       "key": "abudbakri",
-      "n": 803
+      "n": 811
     },
     {
       "key": "aja_cortes",
-      "n": 65
+      "n": 66
     },
     {
       "key": "hubermanlab",
-      "n": 43
+      "n": 44
     },
     {
       "key": "zaidkdahhaj",
