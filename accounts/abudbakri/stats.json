@@ -1,10 +1,10 @@
 {
   "handle": "abudbakri",
-  "posts_total": 15047,
-  "own_total": 15047,
+  "posts_total": 15086,
+  "own_total": 15086,
   "window": {
     "oldest": "2022-04-01T01:42:16.317Z",
-    "newest": "2026-12-31T03:08:16.871Z"
+    "newest": "2027-01-01T03:07:52.879Z"
   },
   "runs": [
     {
@@ -454,14 +454,25 @@
         "posts:reached_since",
         "replies:reached_since"
       ]
+    },
+    {
+      "run_id": "20270101T070809Z",
+      "status": "ok",
+      "auth": "session",
+      "posts_captured": 103,
+      "since": "2026-12-30",
+      "stops": [
+        "posts:reached_since",
+        "replies:reached_since"
+      ]
     }
   ],
-  "latest_run": "20261231T070803Z",
+  "latest_run": "20270101T070809Z",
   "latest_auth": "session",
   "by_kind": {
-    "post": 1895,
-    "quote": 2568,
-    "reply": 10584
+    "post": 1898,
+    "quote": 2579,
+    "reply": 10609
   },
   "by_month": {
     "2022-04": 2,
@@ -513,27 +524,28 @@
     "2026-09": 365,
     "2026-10": 269,
     "2026-11": 363,
-    "2026-12": 375
+    "2026-12": 412,
+    "2027-01": 2
   },
   "by_hour_utc": {
     "10": 6,
     "11": 29,
     "12": 152,
-    "13": 624,
-    "14": 1003,
-    "15": 1188,
+    "13": 629,
+    "14": 1007,
+    "15": 1195,
     "16": 1262,
-    "17": 1318,
-    "18": 1213,
-    "19": 1145,
-    "20": 952,
+    "17": 1320,
+    "18": 1224,
+    "19": 1150,
+    "20": 954,
     "21": 890,
     "22": 910,
-    "23": 829,
-    "00": 740,
+    "23": 830,
+    "00": 741,
     "01": 805,
     "02": 769,
-    "03": 556,
+    "03": 557,
     "04": 356,
     "05": 167,
     "06": 68,
@@ -652,7 +664,7 @@
   "top_reply_targets": [
     {
       "key": "abudbakri",
-      "n": 1115
+      "n": 1116
     },
     {
       "key": "aja_cortes",
@@ -672,7 +684,7 @@
     },
     {
       "key": "bowtiedum",
-      "n": 166
+      "n": 167
     },
     {
       "key": "drcamrx",
@@ -680,7 +692,7 @@
     },
     {
       "key": "berbarianwizard",
-      "n": 125
+      "n": 126
     },
     {
       "key": "grimhood",
@@ -703,11 +715,11 @@
       "n": 104
     },
     {
-      "key": "caloriesproper2",
-      "n": 101
+      "key": "coffeeblackmd",
+      "n": 102
     },
     {
-      "key": "coffeeblackmd",
+      "key": "caloriesproper2",
       "n": 101
     },
     {
@@ -728,7 +740,7 @@
     },
     {
       "key": "eric_novack",
-      "n": 81
+      "n": 82
     },
     {
       "key": "bowtiedgatordds",
@@ -743,11 +755,11 @@
       "n": 71
     },
     {
-      "key": "bluelightdiet",
-      "n": 69
+      "key": "bowtiedphys",
+      "n": 70
     },
     {
-      "key": "bowtiedphys",
+      "key": "bluelightdiet",
       "n": 69
     }
   ],
@@ -755,7 +767,7 @@
   "top_quoted_authors": [
     {
       "key": "abudbakri",
-      "n": 812
+      "n": 816
     },
     {
       "key": "aja_cortes",
@@ -822,6 +834,10 @@
       "n": 13
     },
     {
+      "key": "bioreg_",
+      "n": 12
+    },
+    {
       "key": "bryan_johnson",
       "n": 12
     },
@@ -839,10 +855,6 @@
     },
     {
       "key": "2ampod",
-      "n": 11
-    },
-    {
-      "key": "bioreg_",
       "n": 11
     },
     {
