@@ -1,3 +1,11 @@
+{"id":"2139250177978597785","keep":true,"reason":"judged keep: investment position"}
+{"id":"2139124264058118556","keep":false,"reason":"judged skip: quip only"}
+{"id":"2139107972152512773","keep":true,"reason":"auto: substantive length"}
+{"id":"2139103665713799595","keep":false,"reason":"judged skip: no claim"}
+{"id":"2139103664145133845","keep":true,"reason":"auto: substantive length"}
+{"id":"2139085331840602383","keep":true,"reason":"judged keep: position on Grok/Elon"}
+{"id":"2139085121357762999","keep":false,"reason":"judged skip: no substantive content"}
+{"id":"2139072524772388947","keep":true,"reason":"auto: substantive length"}
 {"id":"2138864655753945575","keep":false,"reason":"judged skip: greeting joke"}
 {"id":"2138686026600337618","keep":false,"reason":"judged skip: quip, no endorsement"}
 {"id":"2138442535953653807","keep":true,"reason":"auto: substantive length"}
