@@ -1,10 +1,10 @@
 {
   "handle": "abudbakri",
-  "posts_total": 15086,
-  "own_total": 15086,
+  "posts_total": 15100,
+  "own_total": 15100,
   "window": {
     "oldest": "2022-04-01T01:42:16.317Z",
-    "newest": "2027-01-01T03:07:52.879Z"
+    "newest": "2027-01-02T04:32:33.516Z"
   },
   "runs": [
     {
@@ -465,14 +465,25 @@
         "posts:reached_since",
         "replies:reached_since"
       ]
+    },
+    {
+      "run_id": "20270102T070801Z",
+      "status": "ok",
+      "auth": "session",
+      "posts_captured": 110,
+      "since": "2026-12-31",
+      "stops": [
+        "posts:reached_since",
+        "replies:reached_since"
+      ]
     }
   ],
-  "latest_run": "20270101T070809Z",
+  "latest_run": "20270102T070801Z",
   "latest_auth": "session",
   "by_kind": {
-    "post": 1898,
-    "quote": 2579,
-    "reply": 10609
+    "post": 1899,
+    "quote": 2582,
+    "reply": 10619
   },
   "by_month": {
     "2022-04": 2,
@@ -525,7 +536,7 @@
     "2026-10": 269,
     "2026-11": 363,
     "2026-12": 412,
-    "2027-01": 2
+    "2027-01": 16
   },
   "by_hour_utc": {
     "10": 6,
@@ -536,17 +547,17 @@
     "15": 1195,
     "16": 1262,
     "17": 1320,
-    "18": 1224,
-    "19": 1150,
-    "20": 954,
-    "21": 890,
+    "18": 1226,
+    "19": 1151,
+    "20": 957,
+    "21": 891,
     "22": 910,
-    "23": 830,
+    "23": 831,
     "00": 741,
-    "01": 805,
+    "01": 807,
     "02": 769,
     "03": 557,
-    "04": 356,
+    "04": 360,
     "05": 167,
     "06": 68,
     "07": 28,
@@ -645,6 +656,10 @@
       "n": 7
     },
     {
+      "key": "berbarianwizard",
+      "n": 6
+    },
+    {
       "key": "bioavailablend",
       "n": 6
     },
@@ -655,16 +670,12 @@
     {
       "key": "geneticlifehack",
       "n": 6
-    },
-    {
-      "key": "realpeteyb123",
-      "n": 6
     }
   ],
   "top_reply_targets": [
     {
       "key": "abudbakri",
-      "n": 1116
+      "n": 1119
     },
     {
       "key": "aja_cortes",
@@ -715,12 +726,12 @@
       "n": 104
     },
     {
-      "key": "coffeeblackmd",
+      "key": "caloriesproper2",
       "n": 102
     },
     {
-      "key": "caloriesproper2",
-      "n": 101
+      "key": "coffeeblackmd",
+      "n": 102
     },
     {
       "key": "realpeteyb123",
@@ -815,7 +826,7 @@
     },
     {
       "key": "dralextatem",
-      "n": 15
+      "n": 16
     },
     {
       "key": "marionawfal",
